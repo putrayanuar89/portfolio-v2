@@ -1,0 +1,1596 @@
+{
+  "brand": "ATPY.",
+  "profile": {
+    "name": "ADITYA TRIAS PUTRA YANUAR",
+    "role": "INSTRUMENT & CONTROL ENGINEER",
+    "motto": "\"Turning ideas into reliable, real-world engineering solutions.\"",
+    "photo": "/images/portrait-8bit-trim.png",
+    "location": "Pasuruan–Surabaya, East Java, Indonesia",
+    "availability": "Available for Engineering Roles",
+    "email": "putrayanuar89@gmail.com",
+    "website": "https://nganuneanu.github.io/portfolio/",
+    "address": "Pasuruan–Surabaya, East Java, Indonesia",
+    "bio": [
+      "I am an Instrument Control Engineer focused on electrical and mechanical systems, with experience in automation, embedded systems, and CAD design. My work includes electrical panel and PCB design, mechanical modeling with SolidWorks, and system integration using microcontrollers and PLCs to build efficient, real-world engineering solutions.",
+      "I bring strong hands-on experience in electrical and control systems, with a proven ability to turn ideas into reliable, real-world solutions. I’m ready to contribute immediately, solve problems efficiently, and add measurable value to your team."
+    ],
+    "highlights": [
+      "Electrical design, panel building, PCB layout, and wiring",
+      "3D mechanical design and SolidWorks modeling",
+      "Automation with PLCs, microcontrollers, and control logic",
+      "IoT systems with sensors, communication, and monitoring",
+      "AI for computer vision and predictive modeling",
+      "CAM for 3D printing and CNC milling"
+    ],
+    "socials": [
+      {
+        "label": "Email",
+        "href": "mailto:putrayanuar89@gmail.com"
+      },
+      {
+        "label": "LinkedIn",
+        "href": "https://www.linkedin.com/in/aditya-trias-putra/"
+      },
+      {
+        "label": "GitHub",
+        "href": "https://github.com/nganunEanu"
+      },
+      {
+        "label": "Instagram",
+        "href": "https://www.instagram.com/atpy_98/"
+      },
+      {
+        "label": "Spotify",
+        "href": "https://open.spotify.com/user/e18i5923g5mwg591xjto8avxm"
+      },
+      {
+        "label": "Portfolio Archive",
+        "href": "https://nganuneanu.github.io/portfolio/"
+      }
+    ]
+  },
+  "experience": [],
+  "education": [
+    {
+      "period": "UNDERGRADUATE",
+      "degree": "Instrumentation & Control Engineering",
+      "institution": "Undergraduate Thesis Project",
+      "description": "Completed an undergraduate final thesis on a cashless battery exchange system with NFC & IoT, integrating embedded hardware, CAN bus communication, HMI design, and a backend transaction system.",
+      "highlights": [
+        "NFC & IoT",
+        "Embedded Systems",
+        "CAN Bus",
+        "HMI Design"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "electrical-design",
+      "title": "Electrical Design & Assembly",
+      "theme": "pink",
+      "icon": "instrument",
+      "level": "SERVICE",
+      "description": "Ability to design, build, and test electronic circuits and control panels by creating schematics, selecting components, performing PCB layout, assembling hardware, and ensuring proper wiring, functionality, and safety compliance.",
+      "summary": "I design and build electronic circuits, control panels, and PCB layouts that are safe, testable, and production-ready.",
+      "tools": [
+        "EPLAN",
+        "Eagle",
+        "EasyEDA",
+        "Proteus",
+        "Tinkercad",
+        "Digital Multimeter",
+        "Clamp Meter",
+        "Megger (Insulation Resistance Tester)",
+        "Loop Calibrator",
+        "HART Communicator",
+        "Oscilloscope",
+        "Logic Analyzer",
+        "DC Bench Power Supply",
+        "Soldering / Hot Air Rework Station",
+        "Siemens S7-1200",
+        "Siemens S7-200 SMART",
+        "Omron NJ/NX Series",
+        "SIMATIC TP1200 Comfort",
+        "Smart 700 IE",
+        "Shift Register (74HC595)",
+        "Counter (74LS93)",
+        "I/O Expander (PCF8574)",
+        "LED Driver (MAX7219)",
+        "RFID/NFC Reader",
+        "BMS Module",
+        "Windows"
+      ]
+    },
+    {
+      "id": "mechanical-design",
+      "title": "3D Mechanical Design",
+      "theme": "yellow",
+      "icon": "cad",
+      "level": "SERVICE",
+      "description": "Ability to design, model, and optimize mechanical components and assemblies using SolidWorks, including part modeling, assembly creation, and technical drawings, with attention to functionality, manufacturability, and structural integrity.",
+      "summary": "I model and optimize mechanical parts and assemblies with attention to fit, function, and manufacturability.",
+      "tools": [
+        "SolidWorks",
+        "Tinkercad"
+      ]
+    },
+    {
+      "id": "automation-development",
+      "title": "Automation Development",
+      "theme": "white",
+      "icon": "plc",
+      "level": "SERVICE",
+      "description": "Ability to design and implement automation systems using programmable logic controllers (PLC) and microcontrollers, including control logic development, hardware interfacing, sensor and actuator integration, and system testing for reliable and efficient operation.",
+      "summary": "I build PLC- and microcontroller-based control systems from control logic through sensor integration and testing.",
+      "tools": [
+        "TIA Portal",
+        "GX Works",
+        "CX-One",
+        "EasyBuilder",
+        "Nextion Editor",
+        "Arduino IDE",
+        "VS Code",
+        "Digital Multimeter",
+        "Loop Calibrator",
+        "HART Communicator",
+        "Oscilloscope",
+        "Logic Analyzer",
+        "DC Bench Power Supply",
+        "Siemens S7-1200",
+        "Siemens S7-200 SMART",
+        "Omron NJ/NX Series",
+        "SIMATIC TP1200 Comfort",
+        "Smart 700 IE",
+        "Nextion HMI",
+        "ESP32 / ESP32-S3",
+        "ESP8266 (NodeMCU)",
+        "STM32",
+        "Arduino (Nano, Uno, Mega, Giga)",
+        "Shift Register (74HC595)",
+        "Counter (74LS93)",
+        "I/O Expander (PCF8574)",
+        "LED Driver (MAX7219)",
+        "RFID/NFC Reader",
+        "BMS Module",
+        "Windows",
+        "Ubuntu"
+      ]
+    },
+    {
+      "id": "iot-development",
+      "title": "IoT Development",
+      "theme": "pink",
+      "icon": "iiot",
+      "level": "SERVICE",
+      "description": "Ability to design and develop Internet of Things (IoT) systems by integrating microcontrollers, sensors, and communication protocols to collect, transmit, and process data, including hardware interfacing, embedded programming, and cloud or server connectivity for monitoring and control.",
+      "summary": "I connect sensors, microcontrollers, and cloud services into monitoring systems that collect and act on real data.",
+      "tools": [
+        "Arduino IDE",
+        "Raspberry Pi",
+        "Firebase",
+        "Nextion Editor",
+        "VS Code",
+        "Python",
+        "C++",
+        "Digital Multimeter",
+        "Oscilloscope",
+        "Logic Analyzer",
+        "DC Bench Power Supply",
+        "Soldering / Hot Air Rework Station",
+        "Siemens S7-1200",
+        "ESP32 / ESP32-S3",
+        "ESP8266 (NodeMCU)",
+        "STM32",
+        "Arduino (Nano, Uno, Mega, Giga)",
+        "Shift Register (74HC595)",
+        "I/O Expander (PCF8574)",
+        "LED Driver (MAX7219)",
+        "RFID/NFC Reader",
+        "BMS Module",
+        "Ubuntu",
+        "Debian",
+        "Red Hat"
+      ]
+    },
+    {
+      "id": "ai-development",
+      "title": "AI Development",
+      "theme": "yellow",
+      "icon": "vision",
+      "level": "SERVICE",
+      "description": "Ability to develop artificial intelligence systems focused on computer vision and predictive modeling, including data preprocessing, model training, evaluation, and deployment for tasks such as image detection, classification, and data-driven prediction.",
+      "summary": "I train and deploy computer-vision and predictive models that turn raw data into reliable decisions.",
+      "tools": [
+        "Python",
+        "OpenCV",
+        "PyTorch",
+        "TensorFlow",
+        "Keras",
+        "Ultralytics",
+        "Google Colab",
+        "Jupyter",
+        "Windows",
+        "Ubuntu",
+        "Debian"
+      ]
+    },
+    {
+      "id": "cam",
+      "title": "CAM",
+      "theme": "white",
+      "icon": "cad",
+      "level": "SERVICE",
+      "description": "Ability to prepare and generate manufacturing processes using CAM software for both 3D printing and CNC milling, including slicing, toolpath generation, machine setup, and parameter optimization to ensure accurate, efficient, and high-quality production.",
+      "summary": "I prepare 3D-print and CNC jobs with optimized toolpaths, machine setup, and manufacturing parameters.",
+      "tools": [
+        "SolidWorks",
+        "Tinkercad"
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "name": "Arduino IDE",
+      "category": "Embedded",
+      "icon": "arduino",
+      "note": "Microcontroller prototyping and sensor testing",
+      "theme": "pink",
+      "kind": "Software"
+    },
+    {
+      "name": "C++",
+      "category": "Embedded",
+      "icon": "cpp",
+      "note": "Embedded and object-oriented programming",
+      "theme": "yellow",
+      "kind": "Programming Language"
+    },
+    {
+      "name": "Android",
+      "category": "Software & AI",
+      "icon": "android",
+      "note": "Android app development for connected devices",
+      "theme": "white",
+      "kind": "Software"
+    },
+    {
+      "name": "Google Colab",
+      "category": "AI & Vision",
+      "icon": "colab",
+      "note": "Cloud notebooks for machine-learning experiments",
+      "theme": "pink",
+      "kind": "Software"
+    },
+    {
+      "name": "Eagle",
+      "category": "PCB Design",
+      "icon": "eagle",
+      "note": "Schematic capture and PCB layout",
+      "theme": "yellow",
+      "kind": "Software"
+    },
+    {
+      "name": "EasyEDA",
+      "category": "PCB Design",
+      "icon": "easyeda",
+      "note": "Quick PCB design and prototyping",
+      "theme": "white",
+      "kind": "Software"
+    },
+    {
+      "name": "EasyBuilder",
+      "category": "PLC / SCADA",
+      "icon": "easybuilder",
+      "note": "HMI screen design and configuration",
+      "theme": "pink",
+      "kind": "Software"
+    },
+    {
+      "name": "Firebase",
+      "category": "Backend / IIoT",
+      "icon": "firebase",
+      "note": "Realtime database and cloud backend",
+      "theme": "yellow",
+      "kind": "Software"
+    },
+    {
+      "name": "GX Works",
+      "category": "PLC / SCADA",
+      "icon": "gxworks",
+      "note": "Mitsubishi PLC programming",
+      "theme": "white",
+      "kind": "Software"
+    },
+    {
+      "name": "Jupyter",
+      "category": "AI & Vision",
+      "icon": "jupyter",
+      "note": "Python data analysis and notebooks",
+      "theme": "pink",
+      "kind": "Software"
+    },
+    {
+      "name": "VS Code",
+      "category": "Dev IDE",
+      "icon": "vscode",
+      "note": "Embedded, web, and Python development",
+      "theme": "yellow",
+      "kind": "Software"
+    },
+    {
+      "name": "EPLAN",
+      "category": "P&ID / Wiring",
+      "icon": "eplan",
+      "note": "Electrical panel and wiring design",
+      "theme": "white",
+      "kind": "Software"
+    },
+    {
+      "name": "SolidWorks",
+      "category": "CAD / 3D",
+      "icon": "solidworks",
+      "note": "3D mechanical modeling and assemblies",
+      "theme": "pink",
+      "kind": "Software"
+    },
+    {
+      "name": "Kotlin",
+      "category": "Software & AI",
+      "icon": "kotlin",
+      "note": "Android development with Kotlin",
+      "theme": "yellow",
+      "kind": "Programming Language"
+    },
+    {
+      "name": "Nextion Editor",
+      "category": "Embedded",
+      "icon": "nextion",
+      "note": "HMI display interface design",
+      "theme": "white",
+      "kind": "Software"
+    },
+    {
+      "name": "OpenCV",
+      "category": "AI & Vision",
+      "icon": "opencv",
+      "note": "Computer vision and image processing",
+      "theme": "pink",
+      "kind": "Software"
+    },
+    {
+      "name": "TIA Portal",
+      "category": "PLC / SCADA",
+      "icon": "tia",
+      "note": "Siemens PLC, HMI, and drive configuration",
+      "theme": "yellow",
+      "kind": "Software"
+    },
+    {
+      "name": "Raspberry Pi",
+      "category": "Embedded",
+      "icon": "raspberrypi",
+      "note": "Linux-based embedded computing",
+      "theme": "white",
+      "kind": "Hardware",
+      "group": "Microcontrollers & Embedded"
+    },
+    {
+      "name": "Tinkercad",
+      "category": "CAD / 3D",
+      "icon": "tinkercad",
+      "note": "3D design and circuit simulation",
+      "theme": "pink",
+      "kind": "Software"
+    },
+    {
+      "name": "Ultralytics",
+      "category": "AI & Vision",
+      "icon": "ultralytics",
+      "note": "YOLO model training and deployment",
+      "theme": "yellow",
+      "kind": "Software"
+    },
+    {
+      "name": "Keras",
+      "category": "AI & Vision",
+      "icon": "keras",
+      "note": "Deep-learning model development",
+      "theme": "white",
+      "kind": "Software"
+    },
+    {
+      "name": "PyTorch",
+      "category": "AI & Vision",
+      "icon": "pytorch",
+      "note": "Deep-learning experimentation",
+      "theme": "pink",
+      "kind": "Software"
+    },
+    {
+      "name": "TensorFlow",
+      "category": "AI & Vision",
+      "icon": "tensorflow",
+      "note": "Machine-learning model deployment",
+      "theme": "yellow",
+      "kind": "Software"
+    },
+    {
+      "name": "CX-One",
+      "category": "PLC / SCADA",
+      "icon": "cxone",
+      "note": "Omron PLC and automation software",
+      "theme": "white",
+      "kind": "Software"
+    },
+    {
+      "name": "Python",
+      "category": "AI & Vision",
+      "icon": "python",
+      "note": "Automation, data, and computer vision",
+      "theme": "pink",
+      "kind": "Programming Language"
+    },
+    {
+      "name": "Proteus",
+      "category": "Embedded",
+      "icon": "proteus",
+      "note": "Circuit simulation and PCB validation",
+      "theme": "yellow",
+      "kind": "Software"
+    },
+    {
+      "name": "Digital Multimeter",
+      "category": "Field & Panel Diagnostics",
+      "kind": "Equipment",
+      "group": "Field & Panel Diagnostics",
+      "icon": "generic",
+      "note": "Voltage, current, continuity, and component testing",
+      "theme": "pink"
+    },
+    {
+      "name": "Clamp Meter",
+      "category": "Field & Panel Diagnostics",
+      "kind": "Equipment",
+      "group": "Field & Panel Diagnostics",
+      "icon": "generic",
+      "note": "Non-contact current measurement for panels and motors",
+      "theme": "yellow"
+    },
+    {
+      "name": "Megger (Insulation Resistance Tester)",
+      "category": "Field & Panel Diagnostics",
+      "kind": "Equipment",
+      "group": "Field & Panel Diagnostics",
+      "icon": "generic",
+      "note": "Insulation resistance testing for motors, cables, and panels",
+      "theme": "white"
+    },
+    {
+      "name": "Loop Calibrator",
+      "category": "Field & Panel Diagnostics",
+      "kind": "Equipment",
+      "group": "Field & Panel Diagnostics",
+      "icon": "generic",
+      "note": "4–20 mA signal injection and loop verification",
+      "theme": "pink"
+    },
+    {
+      "name": "HART Communicator",
+      "category": "Field & Panel Diagnostics",
+      "kind": "Equipment",
+      "group": "Field & Panel Diagnostics",
+      "icon": "generic",
+      "note": "Transmitter configuration and field diagnostics",
+      "theme": "yellow"
+    },
+    {
+      "name": "Oscilloscope",
+      "category": "Electronics Workbench",
+      "kind": "Equipment",
+      "group": "Electronics Workbench",
+      "icon": "generic",
+      "note": "Waveform capture and signal integrity checks",
+      "theme": "white"
+    },
+    {
+      "name": "Logic Analyzer",
+      "category": "Electronics Workbench",
+      "kind": "Equipment",
+      "group": "Electronics Workbench",
+      "icon": "generic",
+      "note": "Digital bus and protocol debugging",
+      "theme": "pink"
+    },
+    {
+      "name": "DC Bench Power Supply",
+      "category": "Electronics Workbench",
+      "kind": "Equipment",
+      "group": "Electronics Workbench",
+      "icon": "generic",
+      "note": "Controlled power for prototyping and bench tests",
+      "theme": "yellow"
+    },
+    {
+      "name": "Soldering / Hot Air Rework Station",
+      "category": "Electronics Workbench",
+      "kind": "Equipment",
+      "group": "Electronics Workbench",
+      "icon": "generic",
+      "note": "Hand soldering, SMD rework, and reflow",
+      "theme": "white"
+    },
+    {
+      "name": "Siemens S7-1200",
+      "category": "PLCs & HMIs",
+      "kind": "Hardware",
+      "group": "PLCs & HMIs",
+      "icon": "generic",
+      "note": "Compact PLC for machine and process control",
+      "theme": "pink"
+    },
+    {
+      "name": "Siemens S7-200 SMART",
+      "category": "PLCs & HMIs",
+      "kind": "Hardware",
+      "group": "PLCs & HMIs",
+      "icon": "generic",
+      "note": "Entry-level PLC for small automation systems",
+      "theme": "yellow"
+    },
+    {
+      "name": "Omron NJ/NX Series",
+      "category": "PLCs & HMIs",
+      "kind": "Hardware",
+      "group": "PLCs & HMIs",
+      "icon": "generic",
+      "note": "Machine automation controllers and motion control",
+      "theme": "white"
+    },
+    {
+      "name": "SIMATIC TP1200 Comfort",
+      "category": "PLCs & HMIs",
+      "kind": "Hardware",
+      "group": "PLCs & HMIs",
+      "icon": "generic",
+      "note": "Panel HMI for operator control and monitoring",
+      "theme": "pink"
+    },
+    {
+      "name": "Smart 700 IE",
+      "category": "PLCs & HMIs",
+      "kind": "Hardware",
+      "group": "PLCs & HMIs",
+      "icon": "generic",
+      "note": "Compact HMI for basic machine operation",
+      "theme": "yellow"
+    },
+    {
+      "name": "Nextion HMI",
+      "category": "PLCs & HMIs",
+      "kind": "Hardware",
+      "group": "PLCs & HMIs",
+      "icon": "generic",
+      "note": "Serial HMI for embedded control interfaces",
+      "theme": "white"
+    },
+    {
+      "name": "ESP32 / ESP32-S3",
+      "category": "Microcontrollers & Embedded",
+      "kind": "Hardware",
+      "group": "Microcontrollers & Embedded",
+      "icon": "generic",
+      "note": "WiFi/BLE microcontroller for connected devices",
+      "theme": "pink"
+    },
+    {
+      "name": "ESP8266 (NodeMCU)",
+      "category": "Microcontrollers & Embedded",
+      "kind": "Hardware",
+      "group": "Microcontrollers & Embedded",
+      "icon": "generic",
+      "note": "Low-cost WiFi module for IoT nodes",
+      "theme": "yellow"
+    },
+    {
+      "name": "STM32",
+      "category": "Microcontrollers & Embedded",
+      "kind": "Hardware",
+      "group": "Microcontrollers & Embedded",
+      "icon": "generic",
+      "note": "ARM Cortex-M microcontrollers for real-time control",
+      "theme": "white"
+    },
+    {
+      "name": "Arduino (Nano, Uno, Mega, Giga)",
+      "category": "Microcontrollers & Embedded",
+      "kind": "Hardware",
+      "group": "Microcontrollers & Embedded",
+      "icon": "generic",
+      "note": "Prototyping boards for sensors and actuators",
+      "theme": "pink"
+    },
+    {
+      "name": "Shift Register (74HC595)",
+      "category": "Discrete & Interface ICs",
+      "kind": "Hardware",
+      "group": "Discrete & Interface ICs",
+      "icon": "generic",
+      "note": "Serial-to-parallel output expansion",
+      "theme": "yellow"
+    },
+    {
+      "name": "Counter (74LS93)",
+      "category": "Discrete & Interface ICs",
+      "kind": "Hardware",
+      "group": "Discrete & Interface ICs",
+      "icon": "generic",
+      "note": "4-bit binary counter for logic circuits",
+      "theme": "white"
+    },
+    {
+      "name": "I/O Expander (PCF8574)",
+      "category": "Discrete & Interface ICs",
+      "kind": "Hardware",
+      "group": "Discrete & Interface ICs",
+      "icon": "generic",
+      "note": "I2C-based digital I/O expansion",
+      "theme": "pink"
+    },
+    {
+      "name": "LED Driver (MAX7219)",
+      "category": "Discrete & Interface ICs",
+      "kind": "Hardware",
+      "group": "Discrete & Interface ICs",
+      "icon": "generic",
+      "note": "Multiplexed LED and 7-segment display driver",
+      "theme": "yellow"
+    },
+    {
+      "name": "RFID/NFC Reader",
+      "category": "Discrete & Interface ICs",
+      "kind": "Hardware",
+      "group": "Discrete & Interface ICs",
+      "icon": "generic",
+      "note": "MFRC522/PN532 card and tag interfaces",
+      "theme": "white"
+    },
+    {
+      "name": "BMS Module",
+      "category": "Discrete & Interface ICs",
+      "kind": "Hardware",
+      "group": "Discrete & Interface ICs",
+      "icon": "generic",
+      "note": "Battery monitoring, balancing, and protection",
+      "theme": "pink"
+    },
+    {
+      "name": "Windows",
+      "category": "Operating Systems",
+      "kind": "Operating System",
+      "group": "Operating Systems",
+      "icon": "generic",
+      "note": "Engineering software, PLC IDEs, and CAD workstation",
+      "theme": "yellow"
+    },
+    {
+      "name": "Ubuntu",
+      "category": "Operating Systems",
+      "kind": "Operating System",
+      "group": "Operating Systems",
+      "icon": "generic",
+      "note": "Development, AI training, and embedded toolchains",
+      "theme": "white"
+    },
+    {
+      "name": "Debian",
+      "category": "Operating Systems",
+      "kind": "Operating System",
+      "group": "Operating Systems",
+      "icon": "generic",
+      "note": "Stable Linux for servers and edge devices",
+      "theme": "pink"
+    },
+    {
+      "name": "Red Hat",
+      "category": "Operating Systems",
+      "kind": "Operating System",
+      "group": "Operating Systems",
+      "icon": "generic",
+      "note": "Enterprise Linux administration and deployment",
+      "theme": "yellow"
+    }
+  ],
+  "projects": [
+    {
+      "id": "cashless-battery-exchange",
+      "featured": true,
+      "title": "Cashless Battery Exchange System with NFC & IoT",
+      "subtitle": "Building a Smart Energy Transaction System for My Undergraduate Thesis 🔋",
+      "theme": "yellow",
+      "badge": "SMART ENERGY",
+      "pill": "NFC & IoT",
+      "icon": "battery",
+      "year": "2025",
+      "readTime": "3 min read",
+      "category": "Embedded & Smart Energy",
+      "status": "Completed",
+      "summary": "Building a Smart Energy Transaction System for My Undergraduate Thesis 🔋",
+      "image": "/images/projects/cashless-battery-exchange/skripsi26.png",
+      "gallery": [
+        "/images/projects/cashless-battery-exchange/skripsi1.jpg",
+        "/images/projects/cashless-battery-exchange/skripsi2.jpg",
+        "/images/projects/cashless-battery-exchange/skripsi3.jpg",
+        "/images/projects/cashless-battery-exchange/skripsi4.jpg",
+        "/images/projects/cashless-battery-exchange/skripsi5.png",
+        "/images/projects/cashless-battery-exchange/skripsi6.png",
+        "/images/projects/cashless-battery-exchange/skripsi7.png",
+        "/images/projects/cashless-battery-exchange/skripsi8.png",
+        "/images/projects/cashless-battery-exchange/skripsi9.png",
+        "/images/projects/cashless-battery-exchange/skripsi10.png",
+        "/images/projects/cashless-battery-exchange/skripsi11.png",
+        "/images/projects/cashless-battery-exchange/skripsi12.png",
+        "/images/projects/cashless-battery-exchange/skripsi13.jpg",
+        "/images/projects/cashless-battery-exchange/skripsi14.jpg",
+        "/images/projects/cashless-battery-exchange/skripsi15.jpg",
+        "/images/projects/cashless-battery-exchange/skripsi16.jpg",
+        "/images/projects/cashless-battery-exchange/skripsi17.jpg",
+        "/images/projects/cashless-battery-exchange/skripsi18.jpeg",
+        "/images/projects/cashless-battery-exchange/skripsi19.jpeg",
+        "/images/projects/cashless-battery-exchange/skripsi20.jpeg",
+        "/images/projects/cashless-battery-exchange/skripsi21.jpeg",
+        "/images/projects/cashless-battery-exchange/skripsi22.jpeg",
+        "/images/projects/cashless-battery-exchange/skripsi23.jpeg",
+        "/images/projects/cashless-battery-exchange/skripsi24.jpeg",
+        "/images/projects/cashless-battery-exchange/skripsi25.jpeg"
+      ],
+      "architecture": [
+        "ESP32 System Programming",
+        "NFC Transaction System",
+        "CAN Bus Communication",
+        "HMI Design (Nextion)",
+        "Backend Integration"
+      ],
+      "stack": [
+        "ESP32",
+        "MFRC522 NFC",
+        "Nextion HMI",
+        "CAN Bus",
+        "PHP Backend"
+      ],
+      "capabilities": [
+        "electrical-design",
+        "automation-development",
+        "iot-development"
+      ]
+    },
+    {
+      "id": "reyrolle-relay-demo",
+      "featured": true,
+      "title": "Reyrolle Relay Protection Demo Module",
+      "subtitle": "Menjelaskan Sistem Proteksi Listrik dengan Cara yang Lebih Visual ⚡",
+      "theme": "pink",
+      "badge": "PANEL DEMO",
+      "pill": "Protection Relay",
+      "icon": "pid",
+      "year": "2025",
+      "readTime": "3 min read",
+      "category": "Electrical Protection & Panel Design",
+      "status": "Completed",
+      "summary": "Menjelaskan Sistem Proteksi Listrik dengan Cara yang Lebih Visual ⚡",
+      "image": "/images/projects/reyrolle-relay-demo/reyrole-2.png",
+      "gallery": [
+        "/images/projects/reyrolle-relay-demo/reyrole-1.png",
+        "/images/projects/reyrolle-relay-demo/reyrole1.png",
+        "/images/projects/reyrolle-relay-demo/reyrole2.jpg",
+        "/images/projects/reyrolle-relay-demo/reyrole3.jpg",
+        "/images/projects/reyrolle-relay-demo/reyrole4.png",
+        "/images/projects/reyrolle-relay-demo/reyrole5.png",
+        "/images/projects/reyrolle-relay-demo/reyrole6.png",
+        "/images/projects/reyrolle-relay-demo/reyrole7.png",
+        "/images/projects/reyrolle-relay-demo/reyrole8.png",
+        "/images/projects/reyrolle-relay-demo/reyrole9.png",
+        "/images/projects/reyrolle-relay-demo/reyrole10.png",
+        "/images/projects/reyrolle-relay-demo/reyrole11.png",
+        "/images/projects/reyrolle-relay-demo/reyrole12.png"
+      ],
+      "architecture": [
+        "Desain Wiring (EPLAN)",
+        "Manufaktur Modul",
+        "Pengujian & Validasi Sistem"
+      ],
+      "stack": [
+        "EPLAN Electric P8",
+        "Reyrolle Relay",
+        "Overcurrent 50/51",
+        "Panel Wiring"
+      ],
+      "capabilities": [
+        "electrical-design",
+        "automation-development"
+      ]
+    },
+    {
+      "id": "siemens-s7-1500-demo",
+      "featured": false,
+      "title": "Membawa Otomasi Industri ke Demo Nyata dengan PLC",
+      "subtitle": "Visualisasi Sistem Kontrol Real-Time dengan Siemens S7-1500 🤖",
+      "theme": "white",
+      "badge": "PLC DEMO",
+      "pill": "Siemens PLC",
+      "icon": "pid",
+      "year": "2025",
+      "readTime": "3 min read",
+      "category": "PLC & Industrial Automation",
+      "status": "Completed",
+      "summary": "Visualisasi Sistem Kontrol Real-Time dengan Siemens S7-1500 🤖",
+      "image": "/images/projects/siemens-s7-1500-demo/s7-15006.jpeg",
+      "gallery": [
+        "/images/projects/siemens-s7-1500-demo/s7-15001.png",
+        "/images/projects/siemens-s7-1500-demo/s7-15002.jpg",
+        "/images/projects/siemens-s7-1500-demo/s7-15003.jpg",
+        "/images/projects/siemens-s7-1500-demo/s7-15004.jpg",
+        "/images/projects/siemens-s7-1500-demo/s7-15005.jpg",
+        "/images/projects/siemens-s7-1500-demo/s7-15007.jpeg",
+        "/images/projects/siemens-s7-1500-demo/s7-15008.jpeg"
+      ],
+      "architecture": [
+        "Desain Wiring (EPLAN)",
+        "Manufaktur Modul",
+        "Pengujian & Validasi Sistem"
+      ],
+      "stack": [
+        "Siemens S7-1500",
+        "EPLAN",
+        "TIA Portal",
+        "Panel Wiring"
+      ],
+      "capabilities": [
+        "electrical-design",
+        "automation-development"
+      ]
+    },
+    {
+      "id": "simocode-motor-control",
+      "featured": false,
+      "title": "From Wiring to Intelligence: SIMOCODE-Based Motor Control Demo",
+      "subtitle": "Visualizing Industrial Motor Control in a Hands-On Demo ⚙️",
+      "theme": "pink",
+      "badge": "MOTOR CONTROL",
+      "pill": "SIMOCODE",
+      "icon": "pid",
+      "year": "2025",
+      "readTime": "3 min read",
+      "category": "Motor Control & Automation",
+      "status": "Completed",
+      "summary": "Visualizing Industrial Motor Control in a Hands-On Demo ⚙️",
+      "image": "/images/projects/simocode-motor-control/simocode7.png",
+      "gallery": [
+        "/images/projects/simocode-motor-control/simocode1.png",
+        "/images/projects/simocode-motor-control/simocode2.png",
+        "/images/projects/simocode-motor-control/simocode3.png",
+        "/images/projects/simocode-motor-control/simocode4.png",
+        "/images/projects/simocode-motor-control/simocode5.png",
+        "/images/projects/simocode-motor-control/simocode6.png"
+      ],
+      "architecture": [
+        "Electrical Design & 3D Panel Modeling",
+        "Assembly & Wiring",
+        "SIMOCODE Integration",
+        "Testing, Troubleshooting & Validation"
+      ],
+      "stack": [
+        "SIMOCODE",
+        "EPLAN",
+        "3D Panel Design",
+        "Motor Control"
+      ],
+      "capabilities": [
+        "electrical-design",
+        "automation-development"
+      ]
+    },
+    {
+      "id": "smelling-durian",
+      "featured": true,
+      "title": "Smelling Durian with Machines",
+      "subtitle": "A Smarter Way to Detect Ripeness 🍃",
+      "theme": "pink",
+      "badge": "SENSOR ARRAY",
+      "pill": "Fuzzy Logic",
+      "icon": "sensor",
+      "year": "2025",
+      "readTime": "3 min read",
+      "category": "Electronic Nose & Fuzzy Logic",
+      "status": "Completed",
+      "summary": "A Smarter Way to Detect Ripeness 🍃",
+      "image": "/images/projects/smelling-durian/dian1.png",
+      "gallery": [
+        "/images/projects/smelling-durian/dian2.png",
+        "/images/projects/smelling-durian/dian3.jpeg",
+        "/images/projects/smelling-durian/dian4.jpeg",
+        "/images/projects/smelling-durian/dian5.jpeg"
+      ],
+      "architecture": [
+        "PCB Design",
+        "Wiring & Hardware Integration",
+        "Fuzzy Logic Programming"
+      ],
+      "stack": [
+        "MQ-3 / MQ-4 / MQ-134",
+        "Fuzzy Logic",
+        "PCB Design",
+        "Embedded System"
+      ],
+      "capabilities": [
+        "electrical-design",
+        "iot-development",
+        "ai-development"
+      ]
+    },
+    {
+      "id": "smart-ebike-assist",
+      "featured": false,
+      "title": "Smart E-Bike Assist Kit with ESP32",
+      "subtitle": "Intelligent Pedal Assistance for a Smoother Ride 🚴‍♂️",
+      "theme": "yellow",
+      "badge": "ESP32 E-BIKE",
+      "pill": "PID Control",
+      "icon": "battery",
+      "year": "2025",
+      "readTime": "3 min read",
+      "category": "Embedded & E-Bike",
+      "status": "Completed",
+      "summary": "Intelligent Pedal Assistance for a Smoother Ride 🚴‍♂️",
+      "image": "/images/projects/smart-ebike-assist/nina5.png",
+      "gallery": [
+        "/images/projects/smart-ebike-assist/nina1.png",
+        "/images/projects/smart-ebike-assist/nina2.png",
+        "/images/projects/smart-ebike-assist/nina3.png",
+        "/images/projects/smart-ebike-assist/nina4.png"
+      ],
+      "architecture": [
+        "Mechanical Design (CAD)",
+        "Fabrication & Assembly",
+        "Embedded System Development",
+        "System Integration & Testing"
+      ],
+      "stack": [
+        "ESP32",
+        "PID Control",
+        "CAD",
+        "Embedded Firmware"
+      ],
+      "capabilities": [
+        "electrical-design",
+        "automation-development",
+        "iot-development"
+      ]
+    },
+    {
+      "id": "shoe-drying-pid",
+      "featured": false,
+      "title": "Smarter Shoe Care: Anti-Bacterial Drying System with PID Control",
+      "subtitle": "Combining Controlled Heating and Ozone Sterilization for Better Hygiene 👟",
+      "theme": "white",
+      "badge": "PID CONTROL",
+      "pill": "Hygiene System",
+      "icon": "pid",
+      "year": "2025",
+      "readTime": "3 min read",
+      "category": "PID Control & Hygiene",
+      "status": "Completed",
+      "summary": "Combining Controlled Heating and Ozone Sterilization for Better Hygiene 👟",
+      "image": "/images/projects/shoe-drying-pid/shoes1.png",
+      "gallery": [
+        "/images/projects/shoe-drying-pid/shoes2.png",
+        "/images/projects/shoe-drying-pid/shoes3.png",
+        "/images/projects/shoe-drying-pid/shoes4.png",
+        "/images/projects/shoe-drying-pid/shoes5.png"
+      ],
+      "architecture": [
+        "PID Control Programming",
+        "Electrical Design & Wiring",
+        "Hardware Integration",
+        "Testing & Calibration"
+      ],
+      "stack": [
+        "PID Control",
+        "Ozone Sterilization",
+        "Heating Control",
+        "Electrical Wiring"
+      ],
+      "capabilities": [
+        "automation-development",
+        "iot-development"
+      ]
+    },
+    {
+      "id": "sensor-vision-game",
+      "featured": true,
+      "title": "Membangun Game Interaktif Berbasis Sensor & Computer Vision",
+      "subtitle": "Dari Gerakan Tubuh ke Gameplay Real-Time 🎮",
+      "theme": "white",
+      "badge": "COMPUTER VISION",
+      "pill": "OpenCV",
+      "icon": "visiongame",
+      "year": "2025",
+      "readTime": "3 min read",
+      "category": "Computer Vision & HCI",
+      "status": "Completed",
+      "summary": "Dari Gerakan Tubuh ke Gameplay Real-Time 🎮",
+      "image": "/images/projects/sensor-vision-game/urban-sport9.jpg",
+      "gallery": [
+        "/images/projects/sensor-vision-game/urban-sport1.jpg",
+        "/images/projects/sensor-vision-game/urban-sport2.jpg",
+        "/images/projects/sensor-vision-game/urban-sport3.jpg",
+        "/images/projects/sensor-vision-game/urban-sport4.jpg",
+        "/images/projects/sensor-vision-game/urban-sport5.jpg",
+        "/images/projects/sensor-vision-game/urban-sport6.jpg",
+        "/images/projects/sensor-vision-game/urban-sport7.jpg",
+        "/images/projects/sensor-vision-game/urban-sport8.jpg"
+      ],
+      "architecture": [
+        "Program Deteksi Bola",
+        "Komunikasi antara Deteksi dan Game"
+      ],
+      "stack": [
+        "Python",
+        "OpenCV",
+        "Object Detection",
+        "Game Integration"
+      ],
+      "capabilities": [
+        "iot-development",
+        "ai-development"
+      ]
+    },
+    {
+      "id": "iot-flexible-pv",
+      "featured": false,
+      "title": "Smarter Solar: Building an IoT-Based Flexible PV System",
+      "subtitle": "Mengoptimalkan Energi Surya dengan Tracking dan Monitoring Real-Time ☀️",
+      "theme": "yellow",
+      "badge": "IoT SOLAR",
+      "pill": "Solar Tracking",
+      "icon": "sensor",
+      "year": "2025",
+      "readTime": "3 min read",
+      "category": "IoT & Solar Energy",
+      "status": "Completed",
+      "summary": "Mengoptimalkan Energi Surya dengan Tracking dan Monitoring Real-Time ☀️",
+      "image": "/images/projects/iot-flexible-pv/pv6.jpeg",
+      "gallery": [
+        "/images/projects/iot-flexible-pv/pv1.png",
+        "/images/projects/iot-flexible-pv/pv2.jpg",
+        "/images/projects/iot-flexible-pv/pv3.jpg",
+        "/images/projects/iot-flexible-pv/pv4.jpeg",
+        "/images/projects/iot-flexible-pv/pv5.jpeg",
+        "/images/projects/iot-flexible-pv/pv7.jpeg",
+        "/images/projects/iot-flexible-pv/pv8.jpeg",
+        "/images/projects/iot-flexible-pv/pv9.jpeg",
+        "/images/projects/iot-flexible-pv/pv10.jpeg",
+        "/images/projects/iot-flexible-pv/pv11.jpeg",
+        "/images/projects/iot-flexible-pv/pv12.jpeg"
+      ],
+      "architecture": [
+        "Electrical & Wiring Design",
+        "Integrasi Sensor dengan ADC",
+        "Komunikasi Microcontroller"
+      ],
+      "stack": [
+        "Solar Tracking",
+        "Sensors",
+        "ADC",
+        "Microcontroller"
+      ],
+      "capabilities": [
+        "electrical-design",
+        "automation-development",
+        "iot-development"
+      ]
+    },
+    {
+      "id": "swallow-nest-ai-vision",
+      "featured": false,
+      "title": "Automating Swallow Nest Quality with AI Vision",
+      "subtitle": "Bringing Consistency to Traditional Inspection Using Computer Vision 🐦",
+      "theme": "pink",
+      "badge": "YOLO VISION",
+      "pill": "Jetson Nano",
+      "icon": "visiongame",
+      "year": "2025",
+      "readTime": "3 min read",
+      "category": "AI Vision & Edge Computing",
+      "status": "Completed",
+      "summary": "Bringing Consistency to Traditional Inspection Using Computer Vision 🐦",
+      "image": "/images/projects/swallow-nest-ai-vision/walet2.png",
+      "gallery": [
+        "/images/projects/swallow-nest-ai-vision/walet1.png"
+      ],
+      "architecture": [
+        "Computer Vision Development (YOLO)",
+        "System Setup on Jetson Nano",
+        "Human-Machine Interface (HMI)"
+      ],
+      "stack": [
+        "YOLO",
+        "Jetson Nano",
+        "Python",
+        "HMI"
+      ],
+      "capabilities": [
+        "iot-development",
+        "ai-development"
+      ]
+    },
+    {
+      "id": "stunting-3d-ai",
+      "featured": false,
+      "title": "Smart Stunting Detection with 3D Scanning & AI",
+      "subtitle": "Transforming Health Screening with Computer Vision and Machine Learning 🧍‍♂️",
+      "theme": "yellow",
+      "badge": "3D SCAN + AI",
+      "pill": "Kinect",
+      "icon": "visiongame",
+      "year": "2025",
+      "readTime": "3 min read",
+      "category": "AI & Health Screening",
+      "status": "Completed",
+      "summary": "Transforming Health Screening with Computer Vision and Machine Learning 🧍‍♂️",
+      "image": "/images/projects/stunting-3d-ai/mas-ang1.png",
+      "gallery": [
+        "/images/projects/stunting-3d-ai/mas-ang2.png",
+        "/images/projects/stunting-3d-ai/mas-ang3.png",
+        "/images/projects/stunting-3d-ai/mas-ang4.png"
+      ],
+      "architecture": [
+        "GUI Development",
+        "Serial Communication",
+        "Kinect Integration",
+        "Machine Learning Development",
+        "System Integration",
+        "Data Logging & Visualization",
+        "Testing & Validation"
+      ],
+      "stack": [
+        "Kinect",
+        "Machine Learning",
+        "GUI",
+        "Serial Communication"
+      ],
+      "capabilities": [
+        "iot-development",
+        "ai-development"
+      ]
+    },
+    {
+      "id": "reaction-time-iot",
+      "featured": false,
+      "title": "Measuring Human Reaction Time with IoT",
+      "subtitle": "From Simple Stimulus to Real-Time Insight ⚡",
+      "theme": "white",
+      "badge": "IoT MEASUREMENT",
+      "pill": "Reaction Test",
+      "icon": "telemetry",
+      "year": "2025",
+      "readTime": "3 min read",
+      "category": "IoT & Measurement",
+      "status": "Completed",
+      "summary": "From Simple Stimulus to Real-Time Insight ⚡",
+      "image": "/images/projects/reaction-time-iot/fatigue1.png",
+      "gallery": [
+        "/images/projects/reaction-time-iot/fatigue2.png"
+      ],
+      "architecture": [
+        "Hardware Assembly & Wiring",
+        "Ensuring Electrical Stability",
+        "Calibration & Accuracy Testing",
+        "Integration Support",
+        "Troubleshooting & Maintenance"
+      ],
+      "stack": [
+        "Sensors",
+        "Microcontroller",
+        "Wiring",
+        "Calibration"
+      ],
+      "capabilities": [
+        "iot-development",
+        "ai-development"
+      ]
+    },
+    {
+      "id": "underwater-rov",
+      "featured": false,
+      "title": "Drabala: Engineering an Underwater Drone from Scratch",
+      "subtitle": "From CAD Design to a Fully Functional ROV 🌊",
+      "theme": "yellow",
+      "badge": "UNDERWATER ROV",
+      "pill": "Mechanical Design",
+      "icon": "sensor",
+      "year": "2025",
+      "readTime": "3 min read",
+      "category": "Mechanical Design & ROV",
+      "status": "Completed",
+      "summary": "From CAD Design to a Fully Functional ROV 🌊",
+      "image": "/images/projects/underwater-rov/drabala3.png",
+      "gallery": [
+        "/images/projects/underwater-rov/drabala1.png",
+        "/images/projects/underwater-rov/drabala2.png",
+        "/images/projects/underwater-rov/drabala4.png",
+        "/images/projects/underwater-rov/drabala5.png",
+        "/images/projects/underwater-rov/drabala6.png",
+        "/images/projects/underwater-rov/drabala7.png",
+        "/images/projects/underwater-rov/drabala8.png"
+      ],
+      "architecture": [
+        "3D Design for Manufacturing",
+        "Manufacturing (CNC & 3D Printing)",
+        "Full System Assembly"
+      ],
+      "stack": [
+        "SolidWorks",
+        "CNC",
+        "3D Printing",
+        "Assembly"
+      ],
+      "capabilities": [
+        "electrical-design",
+        "mechanical-design",
+        "automation-development",
+        "iot-development"
+      ]
+    },
+    {
+      "id": "tomatoes-smart-monitoring",
+      "featured": false,
+      "title": "Tomatoes Smart Monitoring",
+      "subtitle": "Building an Automated Plant Care System",
+      "theme": "pink",
+      "badge": "SMART FARM",
+      "pill": "Plant Care",
+      "icon": "sensor",
+      "year": "2025",
+      "readTime": "3 min read",
+      "category": "IoT & Agriculture",
+      "status": "Completed",
+      "summary": "Building an Automated Plant Care System",
+      "image": "/images/projects/tomatoes-smart-monitoring/tomat5.jpeg",
+      "gallery": [
+        "/images/projects/tomatoes-smart-monitoring/tomat1.jpeg",
+        "/images/projects/tomatoes-smart-monitoring/tomat2.jpeg",
+        "/images/projects/tomatoes-smart-monitoring/tomat3.jpeg",
+        "/images/projects/tomatoes-smart-monitoring/tomat4.jpeg",
+        "/images/projects/tomatoes-smart-monitoring/tomat6.jpeg"
+      ],
+      "architecture": [
+        "Electronics Design",
+        "Component Selection",
+        "PCB Assembly",
+        "Hardware Testing and Troubleshooting",
+        "Casing and Enclosure Design"
+      ],
+      "stack": [
+        "PCB Design",
+        "Sensors",
+        "Enclosure Design",
+        "Embedded System"
+      ],
+      "capabilities": [
+        "electrical-design",
+        "automation-development",
+        "iot-development"
+      ]
+    },
+    {
+      "id": "battery-charge-discharge-test",
+      "featured": false,
+      "title": "Evaluating Battery Performance: 72V 25Ah SLA Charge–Discharge Test",
+      "subtitle": "Understanding Real-World Battery Behavior Under Load 🔋",
+      "theme": "yellow",
+      "badge": "BATTERY TEST",
+      "pill": "72V SLA",
+      "icon": "battery",
+      "year": "2025",
+      "readTime": "3 min read",
+      "category": "Battery Testing & Electrical Safety",
+      "status": "Completed",
+      "summary": "Understanding Real-World Battery Behavior Under Load 🔋",
+      "image": "/images/projects/battery-charge-discharge-test/sepeda1.png",
+      "gallery": [
+        "/images/projects/battery-charge-discharge-test/sepeda2.png"
+      ],
+      "architecture": [
+        "DC Load Operation",
+        "Safety Circuit Preparation",
+        "Test Monitoring",
+        "Hardware Setup & Verification"
+      ],
+      "stack": [
+        "72V 25Ah SLA",
+        "Rigol DC Load",
+        "Safety Wiring",
+        "Data Monitoring"
+      ],
+      "capabilities": [
+        "electrical-design",
+        "automation-development",
+        "iot-development"
+      ]
+    },
+    {
+      "id": "pid-ebike-control",
+      "featured": false,
+      "title": "Smoother Ride with Smart Control: PID-Based E-Bike System",
+      "subtitle": "Enhancing Motor Response Without Modifying the Controller ⚡",
+      "theme": "white",
+      "badge": "PID + PCB",
+      "pill": "BLDC",
+      "icon": "pid",
+      "year": "2025",
+      "readTime": "3 min read",
+      "category": "PID Control & E-Bike",
+      "status": "Completed",
+      "summary": "Enhancing Motor Response Without Modifying the Controller ⚡",
+      "image": "/images/projects/pid-ebike-control/sepeda5.png",
+      "gallery": [
+        "/images/projects/pid-ebike-control/sepeda3.png",
+        "/images/projects/pid-ebike-control/sepeda4.png"
+      ],
+      "architecture": [
+        "PCB Design",
+        "PCB Assembly",
+        "Wiring & Integration",
+        "PID Programming"
+      ],
+      "stack": [
+        "PID",
+        "PCB Design",
+        "BLDC",
+        "Embedded Firmware"
+      ],
+      "capabilities": [
+        "electrical-design",
+        "automation-development",
+        "iot-development"
+      ]
+    },
+    {
+      "id": "robotics-seminar",
+      "featured": false,
+      "title": "Inspiring the Next Generation: Robotics Seminar for High School Students",
+      "subtitle": "Making Robotics Accessible, Engaging, and Future-Focused 🤖",
+      "theme": "pink",
+      "badge": "SEMINAR",
+      "pill": "Robotics Education",
+      "icon": "cad",
+      "year": "2025",
+      "readTime": "3 min read",
+      "category": "Robotics Education",
+      "status": "Completed",
+      "summary": "Making Robotics Accessible, Engaging, and Future-Focused 🤖",
+      "image": "/images/projects/robotics-seminar/ngajar2.jpg",
+      "gallery": [
+        "/images/projects/robotics-seminar/ngajar1.jpg",
+        "/images/projects/robotics-seminar/ngajar3.jpg",
+        "/images/projects/robotics-seminar/ngajar4.jpg",
+        "/images/projects/robotics-seminar/ngajar5.JPG"
+      ],
+      "architecture": [
+        "Presentation Design",
+        "Main Presenter",
+        "Concept Explanation",
+        "Discussion & Q&A"
+      ],
+      "stack": [
+        "Robotics",
+        "Public Speaking",
+        "Presentation",
+        "STEM Education"
+      ],
+      "capabilities": [
+        "automation-development",
+        "iot-development"
+      ]
+    },
+    {
+      "id": "soccer-robot-cad",
+      "featured": false,
+      "title": "Designing a KRSBiB Soccer Robot in CAD",
+      "subtitle": "From Concept to Manufacturing-Ready Design ⚽",
+      "theme": "yellow",
+      "badge": "CAD DESIGN",
+      "pill": "SolidWorks",
+      "icon": "cad",
+      "year": "2025",
+      "readTime": "3 min read",
+      "category": "CAD & Robot Design",
+      "status": "Completed",
+      "summary": "From Concept to Manufacturing-Ready Design ⚽",
+      "image": "/images/projects/soccer-robot-cad/amuros4.png",
+      "gallery": [
+        "/images/projects/soccer-robot-cad/amuros1.jpg",
+        "/images/projects/soccer-robot-cad/amuros2.jpg",
+        "/images/projects/soccer-robot-cad/amuros3.jpg",
+        "/images/projects/soccer-robot-cad/amuros5.png",
+        "/images/projects/soccer-robot-cad/amuros6.png",
+        "/images/projects/soccer-robot-cad/amuros7.png",
+        "/images/projects/soccer-robot-cad/amuros8.png",
+        "/images/projects/soccer-robot-cad/amuros9.png",
+        "/images/projects/soccer-robot-cad/amuros10.png"
+      ],
+      "architecture": [
+        "Mechanical Design & 3D Modeling",
+        "Assembly Design",
+        "Technical (Engineering) Drawings"
+      ],
+      "stack": [
+        "SolidWorks",
+        "3D Modeling",
+        "Technical Drawings",
+        "Assembly"
+      ],
+      "capabilities": [
+        "mechanical-design",
+        "cam"
+      ]
+    },
+    {
+      "id": "soccer-robot-yolo",
+      "featured": false,
+      "title": "Teaching a Soccer Robot to See: YOLO on Amuros KRSBi-B",
+      "subtitle": "Real-Time Vision for Autonomous Robot Soccer ⚽🤖",
+      "theme": "pink",
+      "badge": "YOLO ROBOTICS",
+      "pill": "Jetson Nano",
+      "icon": "visiongame",
+      "year": "2025",
+      "readTime": "3 min read",
+      "category": "AI Vision & Robotics",
+      "status": "Completed",
+      "summary": "Real-Time Vision for Autonomous Robot Soccer ⚽🤖",
+      "image": "/images/projects/soccer-robot-yolo/amuros12.jpg",
+      "gallery": [
+        "/images/projects/soccer-robot-yolo/amuros11.jpg",
+        "/images/projects/soccer-robot-yolo/amuros13.jpg"
+      ],
+      "architecture": [
+        "Dataset Preparation & Annotation",
+        "Model Training & Optimization",
+        "Deployment on Jetson Nano",
+        "Python Vision Pipeline",
+        "System Integration"
+      ],
+      "stack": [
+        "YOLO",
+        "Jetson Nano",
+        "Python",
+        "Dataset Annotation"
+      ],
+      "capabilities": [
+        "mechanical-design",
+        "automation-development",
+        "ai-development"
+      ]
+    },
+    {
+      "id": "robotic-arm-learning",
+      "featured": false,
+      "title": "Building a Robotic Arm for Hands-On Learning",
+      "subtitle": "Turning Simple Inputs into Real Mechanical Motion 🤖",
+      "theme": "white",
+      "badge": "ROBOTIC ARM",
+      "pill": "CAD & Assembly",
+      "icon": "cad",
+      "year": "2025",
+      "readTime": "3 min read",
+      "category": "Mechanical Design & Robotics",
+      "status": "Completed",
+      "summary": "Turning Simple Inputs into Real Mechanical Motion 🤖",
+      "image": "/images/projects/robotic-arm-learning/arm2.jpg",
+      "gallery": [
+        "/images/projects/robotic-arm-learning/arm1.png",
+        "/images/projects/robotic-arm-learning/arm3.jpg",
+        "/images/projects/robotic-arm-learning/arm4.jpg"
+      ],
+      "architecture": [
+        "Mechanical Design (CAD)",
+        "Technical Drawings",
+        "Assembly",
+        "Design Optimization"
+      ],
+      "stack": [
+        "CAD",
+        "Technical Drawings",
+        "Assembly",
+        "Design Optimization"
+      ],
+      "capabilities": [
+        "mechanical-design",
+        "automation-development",
+        "ai-development"
+      ]
+    },
+    {
+      "id": "bod-water-quality-ai",
+      "featured": false,
+      "title": "Predicting Water Quality with AI: BOD Estimation System",
+      "subtitle": "Turning Environmental Data into Instant Insight with Machine Learning 💧",
+      "theme": "yellow",
+      "badge": "BOD PREDICTION",
+      "pill": "Keras",
+      "icon": "telemetry",
+      "year": "2025",
+      "readTime": "3 min read",
+      "category": "AI & Environmental Monitoring",
+      "status": "Completed",
+      "summary": "Turning Environmental Data into Instant Insight with Machine Learning 💧",
+      "image": "/images/projects/bod-water-quality-ai/bod1.png",
+      "gallery": [
+        "/images/projects/bod-water-quality-ai/bod2.png",
+        "/images/projects/bod-water-quality-ai/bod3.png"
+      ],
+      "architecture": [
+        "Dataset Preparation & Preprocessing",
+        "Model Development (Keras)",
+        "Model Evaluation & Optimization",
+        "Model Deployment",
+        "GUI Development",
+        "System Integration",
+        "Testing & Validation"
+      ],
+      "stack": [
+        "Keras",
+        "Python",
+        "GUI",
+        "Machine Learning"
+      ],
+      "capabilities": [
+        "iot-development",
+        "ai-development"
+      ]
+    },
+    {
+      "id": "scara-ai-kinematics",
+      "featured": false,
+      "title": "Learning Inverse Kinematics with AI: SCARA Angle Prediction",
+      "subtitle": "Replacing Complex Math with Fast Neural Network Predictions 🤖",
+      "theme": "pink",
+      "badge": "NEURAL KINEMATICS",
+      "pill": "Keras",
+      "icon": "pid",
+      "year": "2025",
+      "readTime": "3 min read",
+      "category": "AI & Robotics Kinematics",
+      "status": "Completed",
+      "summary": "Replacing Complex Math with Fast Neural Network Predictions 🤖",
+      "image": "/images/projects/scara-ai-kinematics/SCARA3.png",
+      "gallery": [
+        "/images/projects/scara-ai-kinematics/SCARA1.png",
+        "/images/projects/scara-ai-kinematics/SCARA2.png"
+      ],
+      "architecture": [
+        "Dataset Collection & Preparation",
+        "Data Preprocessing",
+        "Model Development (Keras)",
+        "Model Evaluation & Optimization",
+        "Model Deployment",
+        "System Integration",
+        "Testing & Validation"
+      ],
+      "stack": [
+        "Keras",
+        "Python",
+        "SCARA",
+        "Model Deployment"
+      ],
+      "capabilities": [
+        "mechanical-design",
+        "automation-development",
+        "ai-development",
+        "cam"
+      ]
+    }
+  ]
+}
