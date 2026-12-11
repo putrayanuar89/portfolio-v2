@@ -1,0 +1,71 @@
+Kinematika invers tradisional untuk robot SCARA dapat diselesaikan secara analitis—tetapi sering melibatkan trigonometri kompleks, banyak solusi valid, dan kasus khusus. Proyek ini mengeksplorasi alternatif modern dengan menggunakan deep learning untuk mempelajari pemetaan dari posisi ke sudut joint.
+
+Dengan neural network yang dibangun menggunakan Keras, sistem dapat memprediksi sudut joint dengan cepat dan efisien, memungkinkan kontrol robotik real-time tanpa sepenuhnya bergantung pada persamaan matematis.
+
+## ⚙️ Dari Posisi (X, Y) ke Sudut Joint
+
+Robot SCARA biasanya menggunakan dua joint rotasional:
+
+- θ1 → joint dasar
+- θ2 → joint lengan kedua
+
+Tujuannya adalah menentukan sudut-sudut ini berdasarkan posisi end-effector yang diinginkan (X, Y). Alih-alih menyelesaikan persamaan secara manual, neural network mengaproksimasi fungsi kinematika invers ini.
+
+## 🧠 Mengapa Menggunakan Neural Network?
+
+Kinematika invers bisa:
+
+- Kompleks untuk sistem nonlinier
+- Ambigu karena banyak solusi valid
+- Sensitif terhadap singularitas
+
+Model yang terlatih menawarkan beberapa keunggulan:
+
+- Mempelajari hubungan nonlinier langsung dari data
+- Memberikan prediksi cepat untuk kontrol real-time
+- Mudah diintegrasikan ke simulasi atau sistem embedded
+
+## 🛠️ Peran Saya dalam Proyek
+
+Saya menangani pipeline machine learning secara penuh, dari pembuatan dataset hingga deployment dan pengujian.
+
+### 📊 Pengumpulan &amp; Persiapan Dataset
+
+Menghasilkan dan menyusun konfigurasi SCARA, memetakan sudut joint (θ1, θ2) ke posisi (X, Y) yang sesuai untuk supervised learning.
+
+### 🔄 Prapemrosesan Data
+
+Menormalisasi input dan output, memastikan skala yang konsisten, dan membagi data menjadi set pelatihan dan validasi.
+
+### 🤖 Pengembangan Model (Keras)
+
+Merancang dan melatih neural network regresi, menyetel arsitektur dan parameter untuk performa optimal.
+
+### 📈 Evaluasi &amp; Optimasi Model
+
+Mengevaluasi performa menggunakan metrik error seperti MSE dan menyempurnakan model untuk meningkatkan akurasi dan stabilitas.
+
+### 💾 Deployment Model
+
+Menyimpan model terlatih dan menyiapkannya untuk integrasi ke lingkungan kontrol dan simulasi.
+
+### 🔗 Integrasi Sistem
+
+Mengintegrasikan model ke sistem real-time untuk memprediksi sudut joint dan menggerakkan gerakan robotik.
+
+### 🧪 Pengujian &amp; Validasi
+
+Menguji akurasi dan responsivitas model dalam simulasi, memastikan pergerakan robot yang mulus dan presisi.
+
+## 🚀 Mengapa Proyek Ini Penting
+
+- ✅ Menyederhanakan kinematika invers menggunakan AI
+- ✅ Memungkinkan kontrol robotik real-time yang cepat
+- ✅ Mengurangi ketergantungan pada model matematis yang kompleks
+- ✅ Mendemonstrasikan aplikasi ML praktis dalam robotika
+
+## 🌟 Penutup
+
+Proyek ini menyoroti bagaimana machine learning dapat melengkapi pendekatan robotika tradisional. Alih-alih menggantikan model berbasis fisika, ia menyediakan alternatif yang cepat dan fleksibel untuk menyelesaikan masalah kompleks.
+
+Dalam aplikasi seperti simulasi, pendidikan, dan kontrol adaptif, kinematika invers berbasis AI membuka kemungkinan baru—mengubah persamaan kompleks menjadi perilaku yang dipelajari.

@@ -5,6 +5,7 @@ import { useState, type KeyboardEvent, type ReactNode } from 'react';
 import { CapabilitiesGrid } from '@/components/CapabilitiesGrid';
 import { ContactForm } from '@/components/ContactForm';
 import { ProjectIllustration } from '@/components/Icon';
+import { useI18n } from '@/components/LocaleProvider';
 import { Modal } from '@/components/Modal';
 import { SiteNav } from '@/components/SiteNav';
 import { TitleBar } from '@/components/TitleBar';
@@ -22,6 +23,7 @@ interface HomeViewProps {
 }
 
 export function HomeView({ data }: HomeViewProps) {
+  const { m } = useI18n();
   const [detail, setDetail] = useState<DetailState | null>(null);
   const [hireOpen, setHireOpen] = useState(false);
 
@@ -46,7 +48,7 @@ export function HomeView({ data }: HomeViewProps) {
           ) : null}
           {project.architecture.length ? (
             <>
-              <h4 className="modal-subhead">System Architecture &amp; Implementation</h4>
+              <h4 className="modal-subhead">{m.home.architecture}</h4>
               <ul className="modal-list">
                 {project.architecture.map((line, index) => (
                   <li key={`${line}-${index}`}>{line}</li>
@@ -66,7 +68,7 @@ export function HomeView({ data }: HomeViewProps) {
             className="btn-submit"
             style={{ display: 'inline-block' }}
           >
-            Read Full Blog Post →
+            {m.home.readFullPost}
           </Link>
         </>
       )
@@ -83,7 +85,7 @@ export function HomeView({ data }: HomeViewProps) {
   return (
     <>
       <div className="page-backdrop">
-        <main className="os-window" aria-label="ATPY Portfolio Window">
+        <main className="os-window" aria-label={m.home.windowAria}>
           <TitleBar label="ATPY_PORTFOLIO.EXE" />
 
           <div className="window-canvas">
@@ -93,7 +95,7 @@ export function HomeView({ data }: HomeViewProps) {
               introHref="#section-1"
             />
 
-            <section id="section-1" className="hero-minimal" aria-label="Profile Intro">
+            <section id="section-1" className="hero-minimal" aria-label={m.home.introAria}>
               <div className="hero-minimal-text">
                 <h1 className="hero-title">
                   <span className="name-line">{profile.name}</span>
@@ -102,7 +104,7 @@ export function HomeView({ data }: HomeViewProps) {
                 <p className="hero-motto">{profile.motto}</p>
                 <div className="hero-actions">
                   <Link href="/about" className="btn-about-me">
-                    <span>More About Me</span>
+                    <span>{m.home.aboutCta}</span>
                     <span aria-hidden="true">→</span>
                   </Link>
                 </div>
@@ -121,16 +123,16 @@ export function HomeView({ data }: HomeViewProps) {
             <section id="section-2" className="portfolio-section" aria-labelledby="skills-heading">
               <div className="section-bar">
                 <h2 id="skills-heading" className="section-code">
-                  02 // MY SERVICES
+                  {m.home.servicesTitle}
                 </h2>
-                <span className="section-tag">CORE CAPABILITIES</span>
+                <span className="section-tag">{m.home.servicesTag}</span>
               </div>
 
               <CapabilitiesGrid skills={skills} tools={data.tools ?? []} />
 
               <div className="projects-cta-bar">
                 <Link href="/skills" className="btn-full-table">
-                  <span>Explore Tools &amp; Software</span>
+                  <span>{m.home.exploreTools}</span>
                   <span className="btn-arrow" aria-hidden="true">
                     →
                   </span>
@@ -145,9 +147,9 @@ export function HomeView({ data }: HomeViewProps) {
             >
               <div className="section-bar">
                 <h2 id="projects-heading" className="section-code">
-                  03 // FEATURED PROJECTS
+                  {m.home.projectsTitle}
                 </h2>
-                <span className="section-tag">TOP 4 HIGHLIGHTS</span>
+                <span className="section-tag">{m.home.projectsTag}</span>
               </div>
 
               <div className="featured-four-grid">
@@ -163,7 +165,7 @@ export function HomeView({ data }: HomeViewProps) {
                     <div className="project-top">
                       <span className="project-badge">{project.badge || project.year}</span>
                       <svg className="project-star" viewBox="0 0 24 24" aria-hidden="true">
-                        <g stroke="#111" strokeWidth={2} strokeLinecap="round">
+                        <g stroke="var(--ink)" strokeWidth={2} strokeLinecap="round">
                           <line x1="12" y1="3" x2="12" y2="21" />
                           <line x1="3" y1="12" x2="21" y2="12" />
                           <line x1="5.5" y1="5.5" x2="18.5" y2="18.5" />
@@ -187,7 +189,7 @@ export function HomeView({ data }: HomeViewProps) {
                     <h3 className="project-title">{project.title}</h3>
                     <div className="project-footer">
                       <span className="project-pill">{project.pill}</span>
-                      <span className="project-link">View Project</span>
+                      <span className="project-link">{m.home.viewProject}</span>
                     </div>
                   </article>
                 ))}
@@ -195,7 +197,7 @@ export function HomeView({ data }: HomeViewProps) {
 
               <div className="projects-cta-bar">
                 <Link href="/projects" className="btn-full-table">
-                  <span>Read All Project Blog Posts</span>
+                  <span>{m.home.readAllPosts}</span>
                   <span className="btn-arrow" aria-hidden="true">
                     →
                   </span>
@@ -204,7 +206,7 @@ export function HomeView({ data }: HomeViewProps) {
             </section>
 
             <footer className="window-footer">
-              <span>© 2026 ATPY. — Aditya Trias Putra Yanuar</span>
+              <span>{m.home.footer}</span>
               <div className="footer-links">
                 {profile.email ? (
                   <a href={`mailto:${profile.email}`}>{profile.email}</a>
@@ -226,7 +228,7 @@ export function HomeView({ data }: HomeViewProps) {
       <Modal
         open={detail !== null}
         onClose={() => setDetail(null)}
-        barLabel="DETAILS"
+        barLabel={m.home.detailBar}
         title={detail?.title ?? ''}
         description={detail?.description ?? ''}
       >
@@ -236,17 +238,17 @@ export function HomeView({ data }: HomeViewProps) {
       <Modal
         open={hireOpen}
         onClose={() => setHireOpen(false)}
-        barLabel="HIRE_ADITYA.EXE"
+        barLabel={m.home.hireBar}
         barClassName="pink-bar"
-        title="Let’s Build Control & Smart Systems Together"
-        description="Send a direct inquiry for Instrument & Control Engineering roles, PLC/SCADA automation, or embedded IoT prototyping."
+        title={m.home.hireTitle}
+        description={m.home.hireDesc}
       >
         <ContactForm
-          submitLabel="Dispatch Inquiry →"
+          submitLabel={m.home.hireSubmit}
           messageRows={4}
-          subjectPlaceholder="Engineering Role / Project Brief"
-          messagePlaceholder="Share scope, timeline, or role details..."
-          networkError="Network error. Is the Next.js server running?"
+          subjectPlaceholder={m.home.hireSubject}
+          messagePlaceholder={m.home.hireMessage}
+          networkError={m.home.hireNetworkError}
           onSuccess={() => setHireOpen(false)}
         />
       </Modal>

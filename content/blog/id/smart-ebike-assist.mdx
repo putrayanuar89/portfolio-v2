@@ -1,0 +1,64 @@
+Mengayuh sepeda dari posisi diam—terutama saat menanjak—bisa menjadi bagian paling melelahkan dari bersepeda. Proyek ini menjawab tantangan tersebut dengan mengembangkan kit bantuan E-Bike berbasis ESP32 yang memberikan bantuan motor otomatis selama fase awal mengayuh.
+
+Sistem ini secara cerdas mendeteksi input pengendara dan memberikan dorongan yang mulus, membuat bersepeda lebih nyaman dan mudah diakses.
+
+## ⚙️ Cara Kerja Sistem
+
+Sistem ini terus memantau kecepatan kayuhan menggunakan rotary encoder dan merespons secara dinamis:
+
+- RPM &lt; 5 → Motor aktif untuk memberikan bantuan awal
+- RPM ≥ 40 → Motor berhenti karena kayuhan normal sudah tercapai
+
+Hal ini menciptakan transisi yang mulus antara bersepeda berbantuan dan manual, memastikan efisiensi dan kontrol yang natural.
+
+## 🔌 Komponen Utama
+
+- Mikrokontroler → ESP32 untuk kontrol sistem
+- Motor Driver → BTS7960 untuk kontrol motor arus tinggi
+- Motor → motor DC geared PG45 untuk torsi
+- Modul Daya → regulator step-down XL7015
+- Display → OLED untuk status RPM dan baterai
+- Sensor → rotary encoder untuk pengukuran kecepatan
+
+## 🧠 Kontrol Cerdas dengan PID
+
+Untuk memastikan bantuan yang mulus dan responsif, motor dikendalikan menggunakan algoritma PID (Proportional–Integral–Derivative).
+
+- Akselerasi motor bertahap (tanpa sentakan mendadak)
+- Output yang stabil dan terkontrol
+- Respons dinamis terhadap perubahan RPM
+
+Ini memastikan pengalaman berkendara yang natural dan terasa intuitif, bukan mekanis.
+
+## 🛠️ Peran Saya dalam Proyek
+
+Saya bertanggung jawab atas desain mekanikal sekaligus pengembangan sistem embedded, menjadikan ini proyek engineering yang terintegrasi penuh.
+
+### 📐 Desain Mekanikal (CAD)
+
+Menggunakan SolidWorks, saya merancang dudukan motor, enclosure, dan penopang struktural yang dioptimalkan untuk kekuatan, keselarasan, dan kemudahan pemasangan.
+
+### 🏭 Fabrikasi &amp; Perakitan
+
+Saya memproduksi komponen menggunakan 3D printing, merakit semua bagian, dan memasang sistem pada sepeda.
+
+### 💻 Pengembangan Sistem Embedded
+
+Saya mengembangkan firmware untuk pengukuran RPM, pemantauan baterai melalui ADC, dan kontrol motor berbasis PID dengan logika bantuan otomatis.
+
+### 🔗 Integrasi &amp; Pengujian Sistem
+
+Saya menangani pengkabelan, integrasi sistem penuh, dan melakukan pengujian dunia nyata untuk mengoptimalkan responsivitas dan stabilitas.
+
+## 🚀 Mengapa Proyek Ini Penting
+
+- ✅ Membantu pengendara saat mulai bergerak dan menanjak
+- ✅ Meningkatkan kenyamanan dan aksesibilitas
+- ✅ Mendemonstrasikan sistem kontrol embedded real-time
+- ✅ Mengintegrasikan engineering mekanikal, elektrikal, dan perangkat lunak
+
+## 🌟 Penutup
+
+Proyek ini menunjukkan bagaimana ide sederhana—membantu sepeda saat mulai bergerak—dapat berkembang menjadi sistem yang cerdas dan responsif melalui engineering. Dengan menggabungkan sensor, algoritma kontrol, dan desain mekanikal, proyek ini menghadirkan solusi praktis untuk mobilitas sehari-hari.
+
+Ini adalah contoh kuat bagaimana sistem embedded dapat mengubah mesin konvensional menjadi perangkat yang cerdas dan adaptif.

@@ -1,11 +1,11 @@
 import { NextResponse } from 'next/server';
-import { getPortfolio } from '@/lib/portfolio';
+import { getLocalizedPortfolio } from '@/lib/portfolio';
 
 export const dynamic = 'force-dynamic';
 
 export async function GET() {
   try {
-    const data = await getPortfolio();
+    const data = await getLocalizedPortfolio();
     return NextResponse.json(data);
   } catch {
     return NextResponse.json(

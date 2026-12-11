@@ -1,0 +1,81 @@
+Dalam sepak bola robot, visi adalah segalanya. Robot harus mendeteksi bola, menemukan gawang, menghindari lawan, dan memahami lapangan—semuanya secara real-time. Proyek ini mewujudkan kemampuan tersebut dengan mengimplementasikan sistem deteksi objek berbasis deep learning menggunakan YOLO pada robot Amuros KRSBi-B.
+
+## 👁️ Visi Real-Time di Lapangan
+
+Sistem ini menggunakan YOLO (You Only Look Once) untuk mendeteksi elemen-elemen kunci dalam satu proses, memungkinkan pemrosesan yang cepat dan efisien:
+
+- ⚽ Bola
+- 🥅 Tiang gawang
+- 🤖 Robot lawan
+- 📏 Batas lapangan
+
+Hal ini membuat YOLO ideal untuk lingkungan dinamis di mana kecepatan dan akurasi menjadi kritis.
+
+## 🧠 Dari Dataset ke Deteksi Cerdas
+
+Model dikembangkan menggunakan framework Ultralytics YOLO dan dilatih pada dataset kustom:
+
+- Gambar yang diambil dalam berbagai kondisi pencahayaan
+- Jarak dan sudut kamera yang berbeda
+- Skenario yang menyerupai pertandingan nyata
+
+Ini memastikan performa deteksi yang robust selama gameplay sebenarnya.
+
+## 🖥️ Deployment Edge AI
+
+Model di-deploy pada NVIDIA Jetson Nano, memungkinkan:
+
+- Inferensi real-time tanpa ketergantungan cloud
+- Latensi rendah untuk pengambilan keputusan cepat
+- Integrasi ringkas di dalam robot
+
+## 🔗 Integrasi dengan Kontrol Robot
+
+Hasil deteksi diproses menjadi data yang dapat ditindaklanjuti:
+
+- Koordinat objek (posisi)
+- Arah gerakan
+- Tingkat keyakinan deteksi (confidence)
+
+Output ini diintegrasikan ke sistem kontrol robot, memungkinkan:
+
+- Pelacakan bola
+- Navigasi menuju gawang
+- Penghindaran rintangan
+
+## 🛠️ Peran Saya dalam Proyek
+
+Saya bertanggung jawab mengembangkan pipeline computer vision secara penuh—dari pembuatan dataset hingga deployment dan integrasi.
+
+### 📊 Persiapan &amp; Anotasi Dataset
+
+Mengumpulkan gambar, memberi label objek, dan menyiapkan dataset untuk pelatihan.
+
+### 🤖 Pelatihan &amp; Optimasi Model
+
+Melatih dan mengoptimalkan model YOLO untuk akurasi dan performa real-time.
+
+### 🖥️ Deployment di Jetson Nano
+
+Mengonfigurasi lingkungan, memasang dependensi, dan men-deploy model terlatih untuk inferensi edge.
+
+### 💻 Pipeline Visi Python
+
+Mengembangkan skrip untuk memproses input kamera, mengekstraksi data objek, dan berkomunikasi dengan sistem kontrol.
+
+### 🔄 Integrasi Sistem
+
+Mengintegrasikan persepsi dengan navigasi robot, memungkinkan pengambilan keputusan real-time.
+
+## 🚀 Mengapa Proyek Ini Penting
+
+- ✅ Memungkinkan gameplay sepak bola robot otonom
+- ✅ Menyediakan kesadaran lingkungan real-time
+- ✅ Mendemonstrasikan deployment AI pada sistem embedded
+- ✅ Menjembatani deep learning dengan kontrol robotika
+
+## 🌟 Penutup
+
+Proyek ini mengubah robot dari mesin sederhana menjadi pemain yang peka dan responsif. Dengan menggabungkan deep learning, sistem embedded, dan robotika, sistem ini memungkinkan robot memahami dan bereaksi terhadap lingkungannya secara real-time.
+
+Dalam kompetisi seperti KRSBi, kecepatan dan akurasi menjadi kritis—dan dengan visi berbasis YOLO, robot tidak lagi sekadar bergerak—ia memahami permainan.

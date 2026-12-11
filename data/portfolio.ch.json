@@ -1,0 +1,1596 @@
+{
+  "brand": "ATPY.",
+  "profile": {
+    "name": "ADITYA TRIAS PUTRA YANUAR",
+    "role": "仪器与控制工程师",
+    "motto": "“将想法转化为可靠、可落地的工程解决方案。”",
+    "photo": "/images/portrait-8bit-trim.png",
+    "location": "印度尼西亚东爪哇，Pasuruan–Surabaya",
+    "availability": "可接受工程岗位",
+    "email": "putrayanuar89@gmail.com",
+    "website": "https://nganuneanu.github.io/portfolio/",
+    "address": "印度尼西亚东爪哇，Pasuruan–Surabaya",
+    "bio": [
+      "我是一名专注于电气与机械系统的仪器控制工程师，在自动化、嵌入式系统和 CAD 设计方面拥有丰富经验。我的工作涵盖电气柜与 PCB 设计、使用 SolidWorks 进行机械建模，以及通过微控制器和 PLC 进行系统集成，以构建高效、可落地的工程解决方案。",
+      "我在电气与控制系统方面拥有扎实的实践经验，善于将想法转化为可靠、可落地的解决方案。我能够立即投入工作，高效解决问题，并为团队创造可衡量的价值。"
+    ],
+    "highlights": [
+      "电气设计、配电柜制作、PCB 布局与接线",
+      "3D 机械设计与 SolidWorks 建模",
+      "基于 PLC、微控制器与控制逻辑的自动化",
+      "基于传感器、通信与监测的 IoT 系统",
+      "用于计算机视觉与预测建模的 AI",
+      "用于 3D 打印与 CNC 铣削的 CAM"
+    ],
+    "socials": [
+      {
+        "label": "Email",
+        "href": "mailto:putrayanuar89@gmail.com"
+      },
+      {
+        "label": "LinkedIn",
+        "href": "https://www.linkedin.com/in/aditya-trias-putra/"
+      },
+      {
+        "label": "GitHub",
+        "href": "https://github.com/nganunEanu"
+      },
+      {
+        "label": "Instagram",
+        "href": "https://www.instagram.com/atpy_98/"
+      },
+      {
+        "label": "Spotify",
+        "href": "https://open.spotify.com/user/e18i5923g5mwg591xjto8avxm"
+      },
+      {
+        "label": "作品集存档",
+        "href": "https://nganuneanu.github.io/portfolio/"
+      }
+    ]
+  },
+  "experience": [],
+  "education": [
+    {
+      "period": "本科",
+      "degree": "仪器与控制工程",
+      "institution": "本科毕业论文项目",
+      "description": "完成了关于基于 NFC 与 IoT 的无现金电池更换系统的本科毕业论文，整合了嵌入式硬件、CAN 总线通信、HMI 设计与后端交易系统。",
+      "highlights": [
+        "NFC 与 IoT",
+        "嵌入式系统",
+        "CAN 总线",
+        "HMI 设计"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "electrical-design",
+      "title": "电气设计与装配",
+      "theme": "pink",
+      "icon": "instrument",
+      "level": "服务",
+      "description": "能够通过绘制原理图、选型元器件、进行 PCB 布局、组装硬件并确保接线正确、功能正常且符合安全规范，来设计、搭建和测试电子电路与控制柜。",
+      "summary": "我设计并搭建安全、可测试、可直接投产的电子电路、控制柜与 PCB 布局。",
+      "tools": [
+        "EPLAN",
+        "Eagle",
+        "EasyEDA",
+        "Proteus",
+        "Tinkercad",
+        "Digital Multimeter",
+        "Clamp Meter",
+        "Megger (Insulation Resistance Tester)",
+        "Loop Calibrator",
+        "HART Communicator",
+        "Oscilloscope",
+        "Logic Analyzer",
+        "DC Bench Power Supply",
+        "Soldering / Hot Air Rework Station",
+        "Siemens S7-1200",
+        "Siemens S7-200 SMART",
+        "Omron NJ/NX Series",
+        "SIMATIC TP1200 Comfort",
+        "Smart 700 IE",
+        "Shift Register (74HC595)",
+        "Counter (74LS93)",
+        "I/O Expander (PCF8574)",
+        "LED Driver (MAX7219)",
+        "RFID/NFC Reader",
+        "BMS Module",
+        "Windows"
+      ]
+    },
+    {
+      "id": "mechanical-design",
+      "title": "3D 机械设计",
+      "theme": "yellow",
+      "icon": "cad",
+      "level": "服务",
+      "description": "能够使用 SolidWorks 设计、建模并优化机械零件与装配体，包括零件建模、装配体创建和技术图纸，并兼顾功能性、可制造性与结构完整性。",
+      "summary": "我对机械零件与装配体进行建模和优化，兼顾配合、功能与可制造性。",
+      "tools": [
+        "SolidWorks",
+        "Tinkercad"
+      ]
+    },
+    {
+      "id": "automation-development",
+      "title": "自动化开发",
+      "theme": "white",
+      "icon": "plc",
+      "level": "服务",
+      "description": "能够使用可编程逻辑控制器（PLC）和微控制器设计和实现自动化系统，包括控制逻辑开发、硬件接口、传感器与执行器集成，以及系统测试，确保运行可靠高效。",
+      "summary": "我构建基于 PLC 和微控制器的控制系统，涵盖控制逻辑、传感器集成到测试的全过程。",
+      "tools": [
+        "TIA Portal",
+        "GX Works",
+        "CX-One",
+        "EasyBuilder",
+        "Nextion Editor",
+        "Arduino IDE",
+        "VS Code",
+        "Digital Multimeter",
+        "Loop Calibrator",
+        "HART Communicator",
+        "Oscilloscope",
+        "Logic Analyzer",
+        "DC Bench Power Supply",
+        "Siemens S7-1200",
+        "Siemens S7-200 SMART",
+        "Omron NJ/NX Series",
+        "SIMATIC TP1200 Comfort",
+        "Smart 700 IE",
+        "Nextion HMI",
+        "ESP32 / ESP32-S3",
+        "ESP8266 (NodeMCU)",
+        "STM32",
+        "Arduino (Nano, Uno, Mega, Giga)",
+        "Shift Register (74HC595)",
+        "Counter (74LS93)",
+        "I/O Expander (PCF8574)",
+        "LED Driver (MAX7219)",
+        "RFID/NFC Reader",
+        "BMS Module",
+        "Windows",
+        "Ubuntu"
+      ]
+    },
+    {
+      "id": "iot-development",
+      "title": "IoT 开发",
+      "theme": "pink",
+      "icon": "iiot",
+      "level": "服务",
+      "description": "能够通过集成微控制器、传感器和通信协议来设计和开发物联网（IoT）系统，实现数据的采集、传输与处理，包括硬件接口、嵌入式编程，以及用于监测与控制的云端或服务器连接。",
+      "summary": "我将传感器、微控制器与云服务连接成监测系统，让真实数据驱动监测与控制。",
+      "tools": [
+        "Arduino IDE",
+        "Raspberry Pi",
+        "Firebase",
+        "Nextion Editor",
+        "VS Code",
+        "Python",
+        "C++",
+        "Digital Multimeter",
+        "Oscilloscope",
+        "Logic Analyzer",
+        "DC Bench Power Supply",
+        "Soldering / Hot Air Rework Station",
+        "Siemens S7-1200",
+        "ESP32 / ESP32-S3",
+        "ESP8266 (NodeMCU)",
+        "STM32",
+        "Arduino (Nano, Uno, Mega, Giga)",
+        "Shift Register (74HC595)",
+        "I/O Expander (PCF8574)",
+        "LED Driver (MAX7219)",
+        "RFID/NFC Reader",
+        "BMS Module",
+        "Ubuntu",
+        "Debian",
+        "Red Hat"
+      ]
+    },
+    {
+      "id": "ai-development",
+      "title": "AI 开发",
+      "theme": "yellow",
+      "icon": "vision",
+      "level": "服务",
+      "description": "能够开发以计算机视觉和预测建模为核心的人工智能系统，包括数据预处理、模型训练、评估与部署，用于图像检测、分类和数据驱动预测等任务。",
+      "summary": "我训练并部署计算机视觉与预测模型，将原始数据转化为可靠的决策依据。",
+      "tools": [
+        "Python",
+        "OpenCV",
+        "PyTorch",
+        "TensorFlow",
+        "Keras",
+        "Ultralytics",
+        "Google Colab",
+        "Jupyter",
+        "Windows",
+        "Ubuntu",
+        "Debian"
+      ]
+    },
+    {
+      "id": "cam",
+      "title": "CAM",
+      "theme": "white",
+      "icon": "cad",
+      "level": "服务",
+      "description": "能够使用 CAM 软件为 3D 打印和 CNC 铣削准备并生成制造流程，包括切片、刀路生成、机床设置和参数优化，以确保生产精准、高效且高质量。",
+      "summary": "我为 3D 打印和 CNC 加工准备优化刀路、机床设置与制造参数。",
+      "tools": [
+        "SolidWorks",
+        "Tinkercad"
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "name": "Arduino IDE",
+      "category": "Embedded",
+      "icon": "arduino",
+      "note": "微控制器原型开发与传感器测试",
+      "theme": "pink",
+      "kind": "Software"
+    },
+    {
+      "name": "C++",
+      "category": "Embedded",
+      "icon": "cpp",
+      "note": "嵌入式与面向对象编程",
+      "theme": "yellow",
+      "kind": "Programming Language"
+    },
+    {
+      "name": "Android",
+      "category": "Software & AI",
+      "icon": "android",
+      "note": "面向联网设备的 Android 应用开发",
+      "theme": "white",
+      "kind": "Software"
+    },
+    {
+      "name": "Google Colab",
+      "category": "AI & Vision",
+      "icon": "colab",
+      "note": "用于机器学习实验的云端 Notebook",
+      "theme": "pink",
+      "kind": "Software"
+    },
+    {
+      "name": "Eagle",
+      "category": "PCB Design",
+      "icon": "eagle",
+      "note": "原理图绘制与 PCB 布局",
+      "theme": "yellow",
+      "kind": "Software"
+    },
+    {
+      "name": "EasyEDA",
+      "category": "PCB Design",
+      "icon": "easyeda",
+      "note": "快速 PCB 设计与原型验证",
+      "theme": "white",
+      "kind": "Software"
+    },
+    {
+      "name": "EasyBuilder",
+      "category": "PLC / SCADA",
+      "icon": "easybuilder",
+      "note": "HMI 画面设计与组态",
+      "theme": "pink",
+      "kind": "Software"
+    },
+    {
+      "name": "Firebase",
+      "category": "Backend / IIoT",
+      "icon": "firebase",
+      "note": "实时数据库与云端后端",
+      "theme": "yellow",
+      "kind": "Software"
+    },
+    {
+      "name": "GX Works",
+      "category": "PLC / SCADA",
+      "icon": "gxworks",
+      "note": "三菱 PLC 编程",
+      "theme": "white",
+      "kind": "Software"
+    },
+    {
+      "name": "Jupyter",
+      "category": "AI & Vision",
+      "icon": "jupyter",
+      "note": "Python 数据分析与 Notebook",
+      "theme": "pink",
+      "kind": "Software"
+    },
+    {
+      "name": "VS Code",
+      "category": "Dev IDE",
+      "icon": "vscode",
+      "note": "嵌入式、Web 与 Python 开发",
+      "theme": "yellow",
+      "kind": "Software"
+    },
+    {
+      "name": "EPLAN",
+      "category": "P&ID / Wiring",
+      "icon": "eplan",
+      "note": "电气柜与接线设计",
+      "theme": "white",
+      "kind": "Software"
+    },
+    {
+      "name": "SolidWorks",
+      "category": "CAD / 3D",
+      "icon": "solidworks",
+      "note": "3D 机械建模与装配",
+      "theme": "pink",
+      "kind": "Software"
+    },
+    {
+      "name": "Kotlin",
+      "category": "Software & AI",
+      "icon": "kotlin",
+      "note": "使用 Kotlin 进行 Android 开发",
+      "theme": "yellow",
+      "kind": "Programming Language"
+    },
+    {
+      "name": "Nextion Editor",
+      "category": "Embedded",
+      "icon": "nextion",
+      "note": "HMI 显示界面设计",
+      "theme": "white",
+      "kind": "Software"
+    },
+    {
+      "name": "OpenCV",
+      "category": "AI & Vision",
+      "icon": "opencv",
+      "note": "计算机视觉与图像处理",
+      "theme": "pink",
+      "kind": "Software"
+    },
+    {
+      "name": "TIA Portal",
+      "category": "PLC / SCADA",
+      "icon": "tia",
+      "note": "Siemens PLC、HMI 与驱动器组态",
+      "theme": "yellow",
+      "kind": "Software"
+    },
+    {
+      "name": "Raspberry Pi",
+      "category": "Embedded",
+      "icon": "raspberrypi",
+      "note": "基于 Linux 的嵌入式计算",
+      "theme": "white",
+      "kind": "Hardware",
+      "group": "Microcontrollers & Embedded"
+    },
+    {
+      "name": "Tinkercad",
+      "category": "CAD / 3D",
+      "icon": "tinkercad",
+      "note": "3D 设计与电路仿真",
+      "theme": "pink",
+      "kind": "Software"
+    },
+    {
+      "name": "Ultralytics",
+      "category": "AI & Vision",
+      "icon": "ultralytics",
+      "note": "YOLO 模型训练与部署",
+      "theme": "yellow",
+      "kind": "Software"
+    },
+    {
+      "name": "Keras",
+      "category": "AI & Vision",
+      "icon": "keras",
+      "note": "深度学习模型开发",
+      "theme": "white",
+      "kind": "Software"
+    },
+    {
+      "name": "PyTorch",
+      "category": "AI & Vision",
+      "icon": "pytorch",
+      "note": "深度学习实验",
+      "theme": "pink",
+      "kind": "Software"
+    },
+    {
+      "name": "TensorFlow",
+      "category": "AI & Vision",
+      "icon": "tensorflow",
+      "note": "机器学习模型部署",
+      "theme": "yellow",
+      "kind": "Software"
+    },
+    {
+      "name": "CX-One",
+      "category": "PLC / SCADA",
+      "icon": "cxone",
+      "note": "Omron PLC 与自动化软件",
+      "theme": "white",
+      "kind": "Software"
+    },
+    {
+      "name": "Python",
+      "category": "AI & Vision",
+      "icon": "python",
+      "note": "自动化、数据与计算机视觉",
+      "theme": "pink",
+      "kind": "Programming Language"
+    },
+    {
+      "name": "Proteus",
+      "category": "Embedded",
+      "icon": "proteus",
+      "note": "电路仿真与 PCB 验证",
+      "theme": "yellow",
+      "kind": "Software"
+    },
+    {
+      "name": "Digital Multimeter",
+      "category": "Field & Panel Diagnostics",
+      "kind": "Equipment",
+      "group": "Field & Panel Diagnostics",
+      "icon": "generic",
+      "note": "电压、电流、通断与元器件测试",
+      "theme": "pink"
+    },
+    {
+      "name": "Clamp Meter",
+      "category": "Field & Panel Diagnostics",
+      "kind": "Equipment",
+      "group": "Field & Panel Diagnostics",
+      "icon": "generic",
+      "note": "配电柜与电机的非接触式电流测量",
+      "theme": "yellow"
+    },
+    {
+      "name": "Megger (Insulation Resistance Tester)",
+      "category": "Field & Panel Diagnostics",
+      "kind": "Equipment",
+      "group": "Field & Panel Diagnostics",
+      "icon": "generic",
+      "note": "电机、电缆与配电柜的绝缘电阻测试",
+      "theme": "white"
+    },
+    {
+      "name": "Loop Calibrator",
+      "category": "Field & Panel Diagnostics",
+      "kind": "Equipment",
+      "group": "Field & Panel Diagnostics",
+      "icon": "generic",
+      "note": "4–20 mA 信号注入与回路校验",
+      "theme": "pink"
+    },
+    {
+      "name": "HART Communicator",
+      "category": "Field & Panel Diagnostics",
+      "kind": "Equipment",
+      "group": "Field & Panel Diagnostics",
+      "icon": "generic",
+      "note": "变送器组态与现场诊断",
+      "theme": "yellow"
+    },
+    {
+      "name": "Oscilloscope",
+      "category": "Electronics Workbench",
+      "kind": "Equipment",
+      "group": "Electronics Workbench",
+      "icon": "generic",
+      "note": "波形捕获与信号完整性检查",
+      "theme": "white"
+    },
+    {
+      "name": "Logic Analyzer",
+      "category": "Electronics Workbench",
+      "kind": "Equipment",
+      "group": "Electronics Workbench",
+      "icon": "generic",
+      "note": "数字总线与协议调试",
+      "theme": "pink"
+    },
+    {
+      "name": "DC Bench Power Supply",
+      "category": "Electronics Workbench",
+      "kind": "Equipment",
+      "group": "Electronics Workbench",
+      "icon": "generic",
+      "note": "为原型开发与实验台测试提供可控电源",
+      "theme": "yellow"
+    },
+    {
+      "name": "Soldering / Hot Air Rework Station",
+      "category": "Electronics Workbench",
+      "kind": "Equipment",
+      "group": "Electronics Workbench",
+      "icon": "generic",
+      "note": "手工焊接、SMD 返修与回流焊",
+      "theme": "white"
+    },
+    {
+      "name": "Siemens S7-1200",
+      "category": "PLCs & HMIs",
+      "kind": "Hardware",
+      "group": "PLCs & HMIs",
+      "icon": "generic",
+      "note": "用于机器与过程控制的紧凑型 PLC",
+      "theme": "pink"
+    },
+    {
+      "name": "Siemens S7-200 SMART",
+      "category": "PLCs & HMIs",
+      "kind": "Hardware",
+      "group": "PLCs & HMIs",
+      "icon": "generic",
+      "note": "面向小型自动化系统的入门级 PLC",
+      "theme": "yellow"
+    },
+    {
+      "name": "Omron NJ/NX Series",
+      "category": "PLCs & HMIs",
+      "kind": "Hardware",
+      "group": "PLCs & HMIs",
+      "icon": "generic",
+      "note": "机器自动化控制器与运动控制",
+      "theme": "white"
+    },
+    {
+      "name": "SIMATIC TP1200 Comfort",
+      "category": "PLCs & HMIs",
+      "kind": "Hardware",
+      "group": "PLCs & HMIs",
+      "icon": "generic",
+      "note": "用于操作员控制与监视的面板 HMI",
+      "theme": "pink"
+    },
+    {
+      "name": "Smart 700 IE",
+      "category": "PLCs & HMIs",
+      "kind": "Hardware",
+      "group": "PLCs & HMIs",
+      "icon": "generic",
+      "note": "用于基础机器操作的紧凑型 HMI",
+      "theme": "yellow"
+    },
+    {
+      "name": "Nextion HMI",
+      "category": "PLCs & HMIs",
+      "kind": "Hardware",
+      "group": "PLCs & HMIs",
+      "icon": "generic",
+      "note": "用于嵌入式控制界面的串口 HMI",
+      "theme": "white"
+    },
+    {
+      "name": "ESP32 / ESP32-S3",
+      "category": "Microcontrollers & Embedded",
+      "kind": "Hardware",
+      "group": "Microcontrollers & Embedded",
+      "icon": "generic",
+      "note": "用于联网设备的 WiFi/BLE 微控制器",
+      "theme": "pink"
+    },
+    {
+      "name": "ESP8266 (NodeMCU)",
+      "category": "Microcontrollers & Embedded",
+      "kind": "Hardware",
+      "group": "Microcontrollers & Embedded",
+      "icon": "generic",
+      "note": "用于 IoT 节点的低成本 WiFi 模块",
+      "theme": "yellow"
+    },
+    {
+      "name": "STM32",
+      "category": "Microcontrollers & Embedded",
+      "kind": "Hardware",
+      "group": "Microcontrollers & Embedded",
+      "icon": "generic",
+      "note": "用于实时控制的 ARM Cortex-M 微控制器",
+      "theme": "white"
+    },
+    {
+      "name": "Arduino (Nano, Uno, Mega, Giga)",
+      "category": "Microcontrollers & Embedded",
+      "kind": "Hardware",
+      "group": "Microcontrollers & Embedded",
+      "icon": "generic",
+      "note": "用于传感器与执行器的原型开发板",
+      "theme": "pink"
+    },
+    {
+      "name": "Shift Register (74HC595)",
+      "category": "Discrete & Interface ICs",
+      "kind": "Hardware",
+      "group": "Discrete & Interface ICs",
+      "icon": "generic",
+      "note": "串行转并行输出扩展",
+      "theme": "yellow"
+    },
+    {
+      "name": "Counter (74LS93)",
+      "category": "Discrete & Interface ICs",
+      "kind": "Hardware",
+      "group": "Discrete & Interface ICs",
+      "icon": "generic",
+      "note": "用于逻辑电路的 4 位二进制计数器",
+      "theme": "white"
+    },
+    {
+      "name": "I/O Expander (PCF8574)",
+      "category": "Discrete & Interface ICs",
+      "kind": "Hardware",
+      "group": "Discrete & Interface ICs",
+      "icon": "generic",
+      "note": "基于 I2C 的数字 I/O 扩展",
+      "theme": "pink"
+    },
+    {
+      "name": "LED Driver (MAX7219)",
+      "category": "Discrete & Interface ICs",
+      "kind": "Hardware",
+      "group": "Discrete & Interface ICs",
+      "icon": "generic",
+      "note": "多路复用 LED 与七段数码管驱动",
+      "theme": "yellow"
+    },
+    {
+      "name": "RFID/NFC Reader",
+      "category": "Discrete & Interface ICs",
+      "kind": "Hardware",
+      "group": "Discrete & Interface ICs",
+      "icon": "generic",
+      "note": "MFRC522/PN532 卡片与标签接口",
+      "theme": "white"
+    },
+    {
+      "name": "BMS Module",
+      "category": "Discrete & Interface ICs",
+      "kind": "Hardware",
+      "group": "Discrete & Interface ICs",
+      "icon": "generic",
+      "note": "电池监测、均衡与保护",
+      "theme": "pink"
+    },
+    {
+      "name": "Windows",
+      "category": "Operating Systems",
+      "kind": "Operating System",
+      "group": "Operating Systems",
+      "icon": "generic",
+      "note": "工程软件、PLC IDE 与 CAD 工作站",
+      "theme": "yellow"
+    },
+    {
+      "name": "Ubuntu",
+      "category": "Operating Systems",
+      "kind": "Operating System",
+      "group": "Operating Systems",
+      "icon": "generic",
+      "note": "开发、AI 训练与嵌入式工具链",
+      "theme": "white"
+    },
+    {
+      "name": "Debian",
+      "category": "Operating Systems",
+      "kind": "Operating System",
+      "group": "Operating Systems",
+      "icon": "generic",
+      "note": "用于服务器与边缘设备的稳定 Linux",
+      "theme": "pink"
+    },
+    {
+      "name": "Red Hat",
+      "category": "Operating Systems",
+      "kind": "Operating System",
+      "group": "Operating Systems",
+      "icon": "generic",
+      "note": "企业级 Linux 管理与部署",
+      "theme": "yellow"
+    }
+  ],
+  "projects": [
+    {
+      "id": "cashless-battery-exchange",
+      "featured": true,
+      "title": "基于 NFC 与 IoT 的无现金电池更换系统",
+      "subtitle": "为我的本科毕业论文打造智能能源交易系统 🔋",
+      "theme": "yellow",
+      "badge": "智能能源",
+      "pill": "NFC 与 IoT",
+      "icon": "battery",
+      "year": "2025",
+      "readTime": "阅读约 3 分钟",
+      "category": "嵌入式与智能能源",
+      "status": "已完成",
+      "summary": "为我的本科毕业论文打造智能能源交易系统 🔋",
+      "image": "/images/projects/cashless-battery-exchange/skripsi26.png",
+      "gallery": [
+        "/images/projects/cashless-battery-exchange/skripsi1.jpg",
+        "/images/projects/cashless-battery-exchange/skripsi2.jpg",
+        "/images/projects/cashless-battery-exchange/skripsi3.jpg",
+        "/images/projects/cashless-battery-exchange/skripsi4.jpg",
+        "/images/projects/cashless-battery-exchange/skripsi5.png",
+        "/images/projects/cashless-battery-exchange/skripsi6.png",
+        "/images/projects/cashless-battery-exchange/skripsi7.png",
+        "/images/projects/cashless-battery-exchange/skripsi8.png",
+        "/images/projects/cashless-battery-exchange/skripsi9.png",
+        "/images/projects/cashless-battery-exchange/skripsi10.png",
+        "/images/projects/cashless-battery-exchange/skripsi11.png",
+        "/images/projects/cashless-battery-exchange/skripsi12.png",
+        "/images/projects/cashless-battery-exchange/skripsi13.jpg",
+        "/images/projects/cashless-battery-exchange/skripsi14.jpg",
+        "/images/projects/cashless-battery-exchange/skripsi15.jpg",
+        "/images/projects/cashless-battery-exchange/skripsi16.jpg",
+        "/images/projects/cashless-battery-exchange/skripsi17.jpg",
+        "/images/projects/cashless-battery-exchange/skripsi18.jpeg",
+        "/images/projects/cashless-battery-exchange/skripsi19.jpeg",
+        "/images/projects/cashless-battery-exchange/skripsi20.jpeg",
+        "/images/projects/cashless-battery-exchange/skripsi21.jpeg",
+        "/images/projects/cashless-battery-exchange/skripsi22.jpeg",
+        "/images/projects/cashless-battery-exchange/skripsi23.jpeg",
+        "/images/projects/cashless-battery-exchange/skripsi24.jpeg",
+        "/images/projects/cashless-battery-exchange/skripsi25.jpeg"
+      ],
+      "architecture": [
+        "ESP32 系统编程",
+        "NFC 交易系统",
+        "CAN 总线通信",
+        "HMI 设计（Nextion）",
+        "后端集成"
+      ],
+      "stack": [
+        "ESP32",
+        "MFRC522 NFC",
+        "Nextion HMI",
+        "CAN Bus",
+        "PHP Backend"
+      ],
+      "capabilities": [
+        "electrical-design",
+        "automation-development",
+        "iot-development"
+      ]
+    },
+    {
+      "id": "reyrolle-relay-demo",
+      "featured": true,
+      "title": "Reyrolle 继电保护演示模块",
+      "subtitle": "以更直观的方式讲解电力保护系统 ⚡",
+      "theme": "pink",
+      "badge": "配电柜演示",
+      "pill": "保护继电器",
+      "icon": "pid",
+      "year": "2025",
+      "readTime": "阅读约 3 分钟",
+      "category": "电气保护与配电柜设计",
+      "status": "已完成",
+      "summary": "以更直观的方式讲解电力保护系统 ⚡",
+      "image": "/images/projects/reyrolle-relay-demo/reyrole-2.png",
+      "gallery": [
+        "/images/projects/reyrolle-relay-demo/reyrole-1.png",
+        "/images/projects/reyrolle-relay-demo/reyrole1.png",
+        "/images/projects/reyrolle-relay-demo/reyrole2.jpg",
+        "/images/projects/reyrolle-relay-demo/reyrole3.jpg",
+        "/images/projects/reyrolle-relay-demo/reyrole4.png",
+        "/images/projects/reyrolle-relay-demo/reyrole5.png",
+        "/images/projects/reyrolle-relay-demo/reyrole6.png",
+        "/images/projects/reyrolle-relay-demo/reyrole7.png",
+        "/images/projects/reyrolle-relay-demo/reyrole8.png",
+        "/images/projects/reyrolle-relay-demo/reyrole9.png",
+        "/images/projects/reyrolle-relay-demo/reyrole10.png",
+        "/images/projects/reyrolle-relay-demo/reyrole11.png",
+        "/images/projects/reyrolle-relay-demo/reyrole12.png"
+      ],
+      "architecture": [
+        "接线设计（EPLAN）",
+        "模块制造",
+        "系统测试与验证"
+      ],
+      "stack": [
+        "EPLAN Electric P8",
+        "Reyrolle Relay",
+        "Overcurrent 50/51",
+        "Panel Wiring"
+      ],
+      "capabilities": [
+        "electrical-design",
+        "automation-development"
+      ]
+    },
+    {
+      "id": "siemens-s7-1500-demo",
+      "featured": false,
+      "title": "用 PLC 将工业自动化带入真实演示",
+      "subtitle": "基于 Siemens S7-1500 的实时控制系统可视化 🤖",
+      "theme": "white",
+      "badge": "PLC 演示",
+      "pill": "Siemens PLC",
+      "icon": "pid",
+      "year": "2025",
+      "readTime": "阅读约 3 分钟",
+      "category": "PLC 与工业自动化",
+      "status": "已完成",
+      "summary": "基于 Siemens S7-1500 的实时控制系统可视化 🤖",
+      "image": "/images/projects/siemens-s7-1500-demo/s7-15006.jpeg",
+      "gallery": [
+        "/images/projects/siemens-s7-1500-demo/s7-15001.png",
+        "/images/projects/siemens-s7-1500-demo/s7-15002.jpg",
+        "/images/projects/siemens-s7-1500-demo/s7-15003.jpg",
+        "/images/projects/siemens-s7-1500-demo/s7-15004.jpg",
+        "/images/projects/siemens-s7-1500-demo/s7-15005.jpg",
+        "/images/projects/siemens-s7-1500-demo/s7-15007.jpeg",
+        "/images/projects/siemens-s7-1500-demo/s7-15008.jpeg"
+      ],
+      "architecture": [
+        "接线设计（EPLAN）",
+        "模块制造",
+        "系统测试与验证"
+      ],
+      "stack": [
+        "Siemens S7-1500",
+        "EPLAN",
+        "TIA Portal",
+        "Panel Wiring"
+      ],
+      "capabilities": [
+        "electrical-design",
+        "automation-development"
+      ]
+    },
+    {
+      "id": "simocode-motor-control",
+      "featured": false,
+      "title": "从接线到智能：基于 SIMOCODE 的电机控制演示",
+      "subtitle": "在动手演示中直观呈现工业电机控制 ⚙️",
+      "theme": "pink",
+      "badge": "电机控制",
+      "pill": "SIMOCODE",
+      "icon": "pid",
+      "year": "2025",
+      "readTime": "阅读约 3 分钟",
+      "category": "电机控制与自动化",
+      "status": "已完成",
+      "summary": "在动手演示中直观呈现工业电机控制 ⚙️",
+      "image": "/images/projects/simocode-motor-control/simocode7.png",
+      "gallery": [
+        "/images/projects/simocode-motor-control/simocode1.png",
+        "/images/projects/simocode-motor-control/simocode2.png",
+        "/images/projects/simocode-motor-control/simocode3.png",
+        "/images/projects/simocode-motor-control/simocode4.png",
+        "/images/projects/simocode-motor-control/simocode5.png",
+        "/images/projects/simocode-motor-control/simocode6.png"
+      ],
+      "architecture": [
+        "电气设计与 3D 配电柜建模",
+        "装配与接线",
+        "SIMOCODE 集成",
+        "测试、故障排查与验证"
+      ],
+      "stack": [
+        "SIMOCODE",
+        "EPLAN",
+        "3D Panel Design",
+        "Motor Control"
+      ],
+      "capabilities": [
+        "electrical-design",
+        "automation-development"
+      ]
+    },
+    {
+      "id": "smelling-durian",
+      "featured": true,
+      "title": "用机器“闻”榴莲",
+      "subtitle": "更智能的成熟度检测方式 🍃",
+      "theme": "pink",
+      "badge": "传感器阵列",
+      "pill": "模糊逻辑",
+      "icon": "sensor",
+      "year": "2025",
+      "readTime": "阅读约 3 分钟",
+      "category": "电子鼻与模糊逻辑",
+      "status": "已完成",
+      "summary": "更智能的成熟度检测方式 🍃",
+      "image": "/images/projects/smelling-durian/dian1.png",
+      "gallery": [
+        "/images/projects/smelling-durian/dian2.png",
+        "/images/projects/smelling-durian/dian3.jpeg",
+        "/images/projects/smelling-durian/dian4.jpeg",
+        "/images/projects/smelling-durian/dian5.jpeg"
+      ],
+      "architecture": [
+        "PCB 设计",
+        "接线与硬件集成",
+        "模糊逻辑编程"
+      ],
+      "stack": [
+        "MQ-3 / MQ-4 / MQ-134",
+        "Fuzzy Logic",
+        "PCB Design",
+        "Embedded System"
+      ],
+      "capabilities": [
+        "electrical-design",
+        "iot-development",
+        "ai-development"
+      ]
+    },
+    {
+      "id": "smart-ebike-assist",
+      "featured": false,
+      "title": "基于 ESP32 的智能电动自行车助力套件",
+      "subtitle": "智能踏板助力，让骑行更顺畅 🚴‍♂️",
+      "theme": "yellow",
+      "badge": "ESP32 电动自行车",
+      "pill": "PID 控制",
+      "icon": "battery",
+      "year": "2025",
+      "readTime": "阅读约 3 分钟",
+      "category": "嵌入式与电动自行车",
+      "status": "已完成",
+      "summary": "智能踏板助力，让骑行更顺畅 🚴‍♂️",
+      "image": "/images/projects/smart-ebike-assist/nina5.png",
+      "gallery": [
+        "/images/projects/smart-ebike-assist/nina1.png",
+        "/images/projects/smart-ebike-assist/nina2.png",
+        "/images/projects/smart-ebike-assist/nina3.png",
+        "/images/projects/smart-ebike-assist/nina4.png"
+      ],
+      "architecture": [
+        "机械设计（CAD）",
+        "加工与装配",
+        "嵌入式系统开发",
+        "系统集成与测试"
+      ],
+      "stack": [
+        "ESP32",
+        "PID Control",
+        "CAD",
+        "Embedded Firmware"
+      ],
+      "capabilities": [
+        "electrical-design",
+        "automation-development",
+        "iot-development"
+      ]
+    },
+    {
+      "id": "shoe-drying-pid",
+      "featured": false,
+      "title": "更智能的鞋履护理：基于 PID 控制的抗菌烘干系统",
+      "subtitle": "结合可控加热与臭氧杀菌，提升卫生水平 👟",
+      "theme": "white",
+      "badge": "PID 控制",
+      "pill": "卫生系统",
+      "icon": "pid",
+      "year": "2025",
+      "readTime": "阅读约 3 分钟",
+      "category": "PID 控制与卫生",
+      "status": "已完成",
+      "summary": "结合可控加热与臭氧杀菌，提升卫生水平 👟",
+      "image": "/images/projects/shoe-drying-pid/shoes1.png",
+      "gallery": [
+        "/images/projects/shoe-drying-pid/shoes2.png",
+        "/images/projects/shoe-drying-pid/shoes3.png",
+        "/images/projects/shoe-drying-pid/shoes4.png",
+        "/images/projects/shoe-drying-pid/shoes5.png"
+      ],
+      "architecture": [
+        "PID 控制编程",
+        "电气设计与接线",
+        "硬件集成",
+        "测试与校准"
+      ],
+      "stack": [
+        "PID Control",
+        "Ozone Sterilization",
+        "Heating Control",
+        "Electrical Wiring"
+      ],
+      "capabilities": [
+        "automation-development",
+        "iot-development"
+      ]
+    },
+    {
+      "id": "sensor-vision-game",
+      "featured": true,
+      "title": "打造基于传感器与计算机视觉的互动游戏",
+      "subtitle": "从身体动作到实时游戏玩法 🎮",
+      "theme": "white",
+      "badge": "计算机视觉",
+      "pill": "OpenCV",
+      "icon": "visiongame",
+      "year": "2025",
+      "readTime": "阅读约 3 分钟",
+      "category": "计算机视觉与人机交互",
+      "status": "已完成",
+      "summary": "从身体动作到实时游戏玩法 🎮",
+      "image": "/images/projects/sensor-vision-game/urban-sport9.jpg",
+      "gallery": [
+        "/images/projects/sensor-vision-game/urban-sport1.jpg",
+        "/images/projects/sensor-vision-game/urban-sport2.jpg",
+        "/images/projects/sensor-vision-game/urban-sport3.jpg",
+        "/images/projects/sensor-vision-game/urban-sport4.jpg",
+        "/images/projects/sensor-vision-game/urban-sport5.jpg",
+        "/images/projects/sensor-vision-game/urban-sport6.jpg",
+        "/images/projects/sensor-vision-game/urban-sport7.jpg",
+        "/images/projects/sensor-vision-game/urban-sport8.jpg"
+      ],
+      "architecture": [
+        "球体检测程序",
+        "检测与游戏之间的通信"
+      ],
+      "stack": [
+        "Python",
+        "OpenCV",
+        "Object Detection",
+        "Game Integration"
+      ],
+      "capabilities": [
+        "iot-development",
+        "ai-development"
+      ]
+    },
+    {
+      "id": "iot-flexible-pv",
+      "featured": false,
+      "title": "更智能的太阳能：构建基于 IoT 的柔性光伏系统",
+      "subtitle": "通过跟踪与实时监测优化太阳能 ☀️",
+      "theme": "yellow",
+      "badge": "IoT 太阳能",
+      "pill": "太阳能跟踪",
+      "icon": "sensor",
+      "year": "2025",
+      "readTime": "阅读约 3 分钟",
+      "category": "IoT 与太阳能",
+      "status": "已完成",
+      "summary": "通过跟踪与实时监测优化太阳能 ☀️",
+      "image": "/images/projects/iot-flexible-pv/pv6.jpeg",
+      "gallery": [
+        "/images/projects/iot-flexible-pv/pv1.png",
+        "/images/projects/iot-flexible-pv/pv2.jpg",
+        "/images/projects/iot-flexible-pv/pv3.jpg",
+        "/images/projects/iot-flexible-pv/pv4.jpeg",
+        "/images/projects/iot-flexible-pv/pv5.jpeg",
+        "/images/projects/iot-flexible-pv/pv7.jpeg",
+        "/images/projects/iot-flexible-pv/pv8.jpeg",
+        "/images/projects/iot-flexible-pv/pv9.jpeg",
+        "/images/projects/iot-flexible-pv/pv10.jpeg",
+        "/images/projects/iot-flexible-pv/pv11.jpeg",
+        "/images/projects/iot-flexible-pv/pv12.jpeg"
+      ],
+      "architecture": [
+        "电气与接线设计",
+        "传感器与 ADC 集成",
+        "微控制器通信"
+      ],
+      "stack": [
+        "Solar Tracking",
+        "Sensors",
+        "ADC",
+        "Microcontroller"
+      ],
+      "capabilities": [
+        "electrical-design",
+        "automation-development",
+        "iot-development"
+      ]
+    },
+    {
+      "id": "swallow-nest-ai-vision",
+      "featured": false,
+      "title": "用 AI 视觉实现燕窝品质检测自动化",
+      "subtitle": "用计算机视觉为传统检测带来一致性 🐦",
+      "theme": "pink",
+      "badge": "YOLO 视觉",
+      "pill": "Jetson Nano",
+      "icon": "visiongame",
+      "year": "2025",
+      "readTime": "阅读约 3 分钟",
+      "category": "AI 视觉与边缘计算",
+      "status": "已完成",
+      "summary": "用计算机视觉为传统检测带来一致性 🐦",
+      "image": "/images/projects/swallow-nest-ai-vision/walet2.png",
+      "gallery": [
+        "/images/projects/swallow-nest-ai-vision/walet1.png"
+      ],
+      "architecture": [
+        "计算机视觉开发（YOLO）",
+        "Jetson Nano 系统部署",
+        "人机界面（HMI）"
+      ],
+      "stack": [
+        "YOLO",
+        "Jetson Nano",
+        "Python",
+        "HMI"
+      ],
+      "capabilities": [
+        "iot-development",
+        "ai-development"
+      ]
+    },
+    {
+      "id": "stunting-3d-ai",
+      "featured": false,
+      "title": "基于 3D 扫描与 AI 的智能发育迟缓检测",
+      "subtitle": "用计算机视觉与机器学习革新健康筛查 🧍‍♂️",
+      "theme": "yellow",
+      "badge": "3D 扫描 + AI",
+      "pill": "Kinect",
+      "icon": "visiongame",
+      "year": "2025",
+      "readTime": "阅读约 3 分钟",
+      "category": "AI 与健康筛查",
+      "status": "已完成",
+      "summary": "用计算机视觉与机器学习革新健康筛查 🧍‍♂️",
+      "image": "/images/projects/stunting-3d-ai/mas-ang1.png",
+      "gallery": [
+        "/images/projects/stunting-3d-ai/mas-ang2.png",
+        "/images/projects/stunting-3d-ai/mas-ang3.png",
+        "/images/projects/stunting-3d-ai/mas-ang4.png"
+      ],
+      "architecture": [
+        "GUI 开发",
+        "串口通信",
+        "Kinect 集成",
+        "机器学习开发",
+        "系统集成",
+        "数据记录与可视化",
+        "测试与验证"
+      ],
+      "stack": [
+        "Kinect",
+        "Machine Learning",
+        "GUI",
+        "Serial Communication"
+      ],
+      "capabilities": [
+        "iot-development",
+        "ai-development"
+      ]
+    },
+    {
+      "id": "reaction-time-iot",
+      "featured": false,
+      "title": "用 IoT 测量人体反应时间",
+      "subtitle": "从简单刺激到实时洞察 ⚡",
+      "theme": "white",
+      "badge": "IoT 测量",
+      "pill": "反应测试",
+      "icon": "telemetry",
+      "year": "2025",
+      "readTime": "阅读约 3 分钟",
+      "category": "IoT 与测量",
+      "status": "已完成",
+      "summary": "从简单刺激到实时洞察 ⚡",
+      "image": "/images/projects/reaction-time-iot/fatigue1.png",
+      "gallery": [
+        "/images/projects/reaction-time-iot/fatigue2.png"
+      ],
+      "architecture": [
+        "硬件组装与接线",
+        "确保电气稳定性",
+        "校准与精度测试",
+        "集成支持",
+        "故障排查与维护"
+      ],
+      "stack": [
+        "Sensors",
+        "Microcontroller",
+        "Wiring",
+        "Calibration"
+      ],
+      "capabilities": [
+        "iot-development",
+        "ai-development"
+      ]
+    },
+    {
+      "id": "underwater-rov",
+      "featured": false,
+      "title": "Drabala：从零打造一台水下无人机",
+      "subtitle": "从 CAD 设计到功能完备的 ROV 🌊",
+      "theme": "yellow",
+      "badge": "水下 ROV",
+      "pill": "机械设计",
+      "icon": "sensor",
+      "year": "2025",
+      "readTime": "阅读约 3 分钟",
+      "category": "机械设计与 ROV",
+      "status": "已完成",
+      "summary": "从 CAD 设计到功能完备的 ROV 🌊",
+      "image": "/images/projects/underwater-rov/drabala3.png",
+      "gallery": [
+        "/images/projects/underwater-rov/drabala1.png",
+        "/images/projects/underwater-rov/drabala2.png",
+        "/images/projects/underwater-rov/drabala4.png",
+        "/images/projects/underwater-rov/drabala5.png",
+        "/images/projects/underwater-rov/drabala6.png",
+        "/images/projects/underwater-rov/drabala7.png",
+        "/images/projects/underwater-rov/drabala8.png"
+      ],
+      "architecture": [
+        "面向制造进行 3D 设计",
+        "制造加工（CNC 与 3D 打印）",
+        "整机系统装配"
+      ],
+      "stack": [
+        "SolidWorks",
+        "CNC",
+        "3D Printing",
+        "Assembly"
+      ],
+      "capabilities": [
+        "electrical-design",
+        "mechanical-design",
+        "automation-development",
+        "iot-development"
+      ]
+    },
+    {
+      "id": "tomatoes-smart-monitoring",
+      "featured": false,
+      "title": "番茄智能监测",
+      "subtitle": "构建自动化植物养护系统",
+      "theme": "pink",
+      "badge": "智慧农业",
+      "pill": "植物养护",
+      "icon": "sensor",
+      "year": "2025",
+      "readTime": "阅读约 3 分钟",
+      "category": "IoT 与农业",
+      "status": "已完成",
+      "summary": "构建自动化植物养护系统",
+      "image": "/images/projects/tomatoes-smart-monitoring/tomat5.jpeg",
+      "gallery": [
+        "/images/projects/tomatoes-smart-monitoring/tomat1.jpeg",
+        "/images/projects/tomatoes-smart-monitoring/tomat2.jpeg",
+        "/images/projects/tomatoes-smart-monitoring/tomat3.jpeg",
+        "/images/projects/tomatoes-smart-monitoring/tomat4.jpeg",
+        "/images/projects/tomatoes-smart-monitoring/tomat6.jpeg"
+      ],
+      "architecture": [
+        "电子设计",
+        "元器件选型",
+        "PCB 装配",
+        "硬件测试与故障排查",
+        "外壳与结构设计"
+      ],
+      "stack": [
+        "PCB Design",
+        "Sensors",
+        "Enclosure Design",
+        "Embedded System"
+      ],
+      "capabilities": [
+        "electrical-design",
+        "automation-development",
+        "iot-development"
+      ]
+    },
+    {
+      "id": "battery-charge-discharge-test",
+      "featured": false,
+      "title": "评估电池性能：72V 25Ah SLA 充放电测试",
+      "subtitle": "了解电池在负载下的真实表现 🔋",
+      "theme": "yellow",
+      "badge": "电池测试",
+      "pill": "72V SLA",
+      "icon": "battery",
+      "year": "2025",
+      "readTime": "阅读约 3 分钟",
+      "category": "电池测试与电气安全",
+      "status": "已完成",
+      "summary": "了解电池在负载下的真实表现 🔋",
+      "image": "/images/projects/battery-charge-discharge-test/sepeda1.png",
+      "gallery": [
+        "/images/projects/battery-charge-discharge-test/sepeda2.png"
+      ],
+      "architecture": [
+        "直流负载操作",
+        "安全电路准备",
+        "测试监测",
+        "硬件搭建与验证"
+      ],
+      "stack": [
+        "72V 25Ah SLA",
+        "Rigol DC Load",
+        "Safety Wiring",
+        "Data Monitoring"
+      ],
+      "capabilities": [
+        "electrical-design",
+        "automation-development",
+        "iot-development"
+      ]
+    },
+    {
+      "id": "pid-ebike-control",
+      "featured": false,
+      "title": "智能控制带来更平顺的骑行：基于 PID 的电动自行车系统",
+      "subtitle": "在不改动控制器的前提下改善电机响应 ⚡",
+      "theme": "white",
+      "badge": "PID + PCB",
+      "pill": "BLDC",
+      "icon": "pid",
+      "year": "2025",
+      "readTime": "阅读约 3 分钟",
+      "category": "PID 控制与电动自行车",
+      "status": "已完成",
+      "summary": "在不改动控制器的前提下改善电机响应 ⚡",
+      "image": "/images/projects/pid-ebike-control/sepeda5.png",
+      "gallery": [
+        "/images/projects/pid-ebike-control/sepeda3.png",
+        "/images/projects/pid-ebike-control/sepeda4.png"
+      ],
+      "architecture": [
+        "PCB 设计",
+        "PCB 装配",
+        "接线与集成",
+        "PID 编程"
+      ],
+      "stack": [
+        "PID",
+        "PCB Design",
+        "BLDC",
+        "Embedded Firmware"
+      ],
+      "capabilities": [
+        "electrical-design",
+        "automation-development",
+        "iot-development"
+      ]
+    },
+    {
+      "id": "robotics-seminar",
+      "featured": false,
+      "title": "启迪下一代：面向高中生的机器人研讨会",
+      "subtitle": "让机器人技术触手可及、引人入胜、面向未来 🤖",
+      "theme": "pink",
+      "badge": "研讨会",
+      "pill": "机器人教育",
+      "icon": "cad",
+      "year": "2025",
+      "readTime": "阅读约 3 分钟",
+      "category": "机器人教育",
+      "status": "已完成",
+      "summary": "让机器人技术触手可及、引人入胜、面向未来 🤖",
+      "image": "/images/projects/robotics-seminar/ngajar2.jpg",
+      "gallery": [
+        "/images/projects/robotics-seminar/ngajar1.jpg",
+        "/images/projects/robotics-seminar/ngajar3.jpg",
+        "/images/projects/robotics-seminar/ngajar4.jpg",
+        "/images/projects/robotics-seminar/ngajar5.JPG"
+      ],
+      "architecture": [
+        "演示内容设计",
+        "担任主讲人",
+        "概念讲解",
+        "讨论与问答"
+      ],
+      "stack": [
+        "Robotics",
+        "Public Speaking",
+        "Presentation",
+        "STEM Education"
+      ],
+      "capabilities": [
+        "automation-development",
+        "iot-development"
+      ]
+    },
+    {
+      "id": "soccer-robot-cad",
+      "featured": false,
+      "title": "在 CAD 中设计 KRSBiB 足球机器人",
+      "subtitle": "从概念到可制造的设计 ⚽",
+      "theme": "yellow",
+      "badge": "CAD 设计",
+      "pill": "SolidWorks",
+      "icon": "cad",
+      "year": "2025",
+      "readTime": "阅读约 3 分钟",
+      "category": "CAD 与机器人设计",
+      "status": "已完成",
+      "summary": "从概念到可制造的设计 ⚽",
+      "image": "/images/projects/soccer-robot-cad/amuros4.png",
+      "gallery": [
+        "/images/projects/soccer-robot-cad/amuros1.jpg",
+        "/images/projects/soccer-robot-cad/amuros2.jpg",
+        "/images/projects/soccer-robot-cad/amuros3.jpg",
+        "/images/projects/soccer-robot-cad/amuros5.png",
+        "/images/projects/soccer-robot-cad/amuros6.png",
+        "/images/projects/soccer-robot-cad/amuros7.png",
+        "/images/projects/soccer-robot-cad/amuros8.png",
+        "/images/projects/soccer-robot-cad/amuros9.png",
+        "/images/projects/soccer-robot-cad/amuros10.png"
+      ],
+      "architecture": [
+        "机械设计与 3D 建模",
+        "装配设计",
+        "技术（工程）图纸"
+      ],
+      "stack": [
+        "SolidWorks",
+        "3D Modeling",
+        "Technical Drawings",
+        "Assembly"
+      ],
+      "capabilities": [
+        "mechanical-design",
+        "cam"
+      ]
+    },
+    {
+      "id": "soccer-robot-yolo",
+      "featured": false,
+      "title": "教足球机器人“看见”：Amuros KRSBi-B 上的 YOLO 应用",
+      "subtitle": "面向自主机器人足球的实时视觉 ⚽🤖",
+      "theme": "pink",
+      "badge": "YOLO 机器人",
+      "pill": "Jetson Nano",
+      "icon": "visiongame",
+      "year": "2025",
+      "readTime": "阅读约 3 分钟",
+      "category": "AI 视觉与机器人",
+      "status": "已完成",
+      "summary": "面向自主机器人足球的实时视觉 ⚽🤖",
+      "image": "/images/projects/soccer-robot-yolo/amuros12.jpg",
+      "gallery": [
+        "/images/projects/soccer-robot-yolo/amuros11.jpg",
+        "/images/projects/soccer-robot-yolo/amuros13.jpg"
+      ],
+      "architecture": [
+        "数据集准备与标注",
+        "模型训练与优化",
+        "Jetson Nano 部署",
+        "Python 视觉流水线",
+        "系统集成"
+      ],
+      "stack": [
+        "YOLO",
+        "Jetson Nano",
+        "Python",
+        "Dataset Annotation"
+      ],
+      "capabilities": [
+        "mechanical-design",
+        "automation-development",
+        "ai-development"
+      ]
+    },
+    {
+      "id": "robotic-arm-learning",
+      "featured": false,
+      "title": "打造用于动手学习的机械臂",
+      "subtitle": "将简单输入转化为真实的机械运动 🤖",
+      "theme": "white",
+      "badge": "机械臂",
+      "pill": "CAD 与装配",
+      "icon": "cad",
+      "year": "2025",
+      "readTime": "阅读约 3 分钟",
+      "category": "机械设计与机器人",
+      "status": "已完成",
+      "summary": "将简单输入转化为真实的机械运动 🤖",
+      "image": "/images/projects/robotic-arm-learning/arm2.jpg",
+      "gallery": [
+        "/images/projects/robotic-arm-learning/arm1.png",
+        "/images/projects/robotic-arm-learning/arm3.jpg",
+        "/images/projects/robotic-arm-learning/arm4.jpg"
+      ],
+      "architecture": [
+        "机械设计（CAD）",
+        "技术图纸",
+        "装配",
+        "设计优化"
+      ],
+      "stack": [
+        "CAD",
+        "Technical Drawings",
+        "Assembly",
+        "Design Optimization"
+      ],
+      "capabilities": [
+        "mechanical-design",
+        "automation-development",
+        "ai-development"
+      ]
+    },
+    {
+      "id": "bod-water-quality-ai",
+      "featured": false,
+      "title": "用 AI 预测水质：BOD 估算系统",
+      "subtitle": "用机器学习将环境数据转化为即时洞察 💧",
+      "theme": "yellow",
+      "badge": "BOD 预测",
+      "pill": "Keras",
+      "icon": "telemetry",
+      "year": "2025",
+      "readTime": "阅读约 3 分钟",
+      "category": "AI 与环境监测",
+      "status": "已完成",
+      "summary": "用机器学习将环境数据转化为即时洞察 💧",
+      "image": "/images/projects/bod-water-quality-ai/bod1.png",
+      "gallery": [
+        "/images/projects/bod-water-quality-ai/bod2.png",
+        "/images/projects/bod-water-quality-ai/bod3.png"
+      ],
+      "architecture": [
+        "数据集准备与预处理",
+        "模型开发（Keras）",
+        "模型评估与优化",
+        "模型部署",
+        "GUI 开发",
+        "系统集成",
+        "测试与验证"
+      ],
+      "stack": [
+        "Keras",
+        "Python",
+        "GUI",
+        "Machine Learning"
+      ],
+      "capabilities": [
+        "iot-development",
+        "ai-development"
+      ]
+    },
+    {
+      "id": "scara-ai-kinematics",
+      "featured": false,
+      "title": "用 AI 学习逆运动学：SCARA 角度预测",
+      "subtitle": "用快速神经网络预测替代复杂数学运算 🤖",
+      "theme": "pink",
+      "badge": "神经网络运动学",
+      "pill": "Keras",
+      "icon": "pid",
+      "year": "2025",
+      "readTime": "阅读约 3 分钟",
+      "category": "AI 与机器人运动学",
+      "status": "已完成",
+      "summary": "用快速神经网络预测替代复杂数学运算 🤖",
+      "image": "/images/projects/scara-ai-kinematics/SCARA3.png",
+      "gallery": [
+        "/images/projects/scara-ai-kinematics/SCARA1.png",
+        "/images/projects/scara-ai-kinematics/SCARA2.png"
+      ],
+      "architecture": [
+        "数据集采集与准备",
+        "数据预处理",
+        "模型开发（Keras）",
+        "模型评估与优化",
+        "模型部署",
+        "系统集成",
+        "测试与验证"
+      ],
+      "stack": [
+        "Keras",
+        "Python",
+        "SCARA",
+        "Model Deployment"
+      ],
+      "capabilities": [
+        "mechanical-design",
+        "automation-development",
+        "ai-development",
+        "cam"
+      ]
+    }
+  ]
+}

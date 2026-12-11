@@ -1,0 +1,62 @@
+Durian—sering dijuluki “raja buah”—terkenal karena aromanya yang kuat dan reputasinya yang memecah pendapat. Bagi sebagian orang, ia adalah hidangan istimewa; bagi yang lain, aromanya terlalu menyengat. Namun satu hal yang semua orang sepakati: menentukan kematangan yang tepat itu sulit. Secara tradisional, hal ini bergantung pada pengalaman—mencium, mengetuk, atau bahkan menggoyang buahnya.
+
+Bagaimana jika kita bisa membuat proses ini lebih konsisten, otomatis, dan andal?
+
+Di situlah proyek ini berperan.
+
+## 🌡️ Mengubah Aroma menjadi Data
+
+Ide di balik sistem ini sederhana namun kuat: gunakan sensor untuk “mencium” durian dan biarkan algoritma yang menentukan kematangannya.
+
+Saat durian matang, ia melepaskan senyawa volatil berbeda yang berubah seiring waktu. Alih-alih bergantung pada penilaian manusia, sistem ini menggunakan kombinasi sensor gas—MQ-3, MQ-4, dan MQ-134—untuk mendeteksi senyawa tersebut. Setiap sensor peka terhadap gas yang berbeda, sehingga menciptakan “profil aroma” buah yang lebih lengkap.
+
+Sensor-sensor ini terus menangkap data, mengubah apa yang biasanya kita rasakan sebagai aroma menjadi sinyal listrik yang terukur.
+
+## 🧠 Mengapa Logika Fuzzy?
+
+Data dunia nyata tidak selalu bersih atau presisi—terutama saat berhadapan dengan proses alami seperti pematangan buah. Itulah sebabnya sistem ini menggunakan logika fuzzy alih-alih metode ambang batas tradisional.
+
+Alih-alih aturan kaku seperti:
+
+“Jika kadar gas &gt; X, maka matang”
+
+Logika fuzzy memungkinkan interpretasi bertahap seperti:
+
+- Agak matang
+- Hampir matang
+
+Dengan menggabungkan pembacaan dari beberapa sensor, sistem mengklasifikasikan durian menjadi:
+
+- Mentah
+- Setengah matang
+- Matang
+
+Hasilnya adalah proses pengambilan keputusan yang lebih alami dan andal—lebih dekat dengan penalaran manusia, tetapi jauh lebih konsisten.
+
+## 🔧 Peran Saya dalam Proyek
+
+### 1. Desain PCB
+
+Saya merancang skematik elektronik dan tata letak PCB secara lengkap, mengintegrasikan mikrokontroler dengan sensor gas seri MQ untuk memastikan akuisisi sinyal yang stabil dan efisien.
+
+### 2. Pengkabelan &amp; Integrasi Perangkat Keras
+
+Saya menangani koneksi sensor, rangkaian pengondisian sinyal, dan distribusi daya untuk menjaga pembacaan yang akurat dan bebas noise.
+
+### 3. Pemrograman Logika Fuzzy
+
+Saya mengembangkan algoritma logika fuzzy, termasuk fungsi keanggotaan dan kumpulan aturan, untuk menerjemahkan data sensor menjadi klasifikasi kematangan yang bermakna.
+
+## 🚀 Mengapa Ini Penting
+
+- ✅ Konsistensi meningkat – tidak ada lagi menebak-nebak
+- ✅ Otomasi menjadi mungkin – ideal untuk skalabilitas
+- ✅ Keputusan berbasis data – kontrol kualitas lebih baik
+
+Pendekatan ini dapat diperluas melampaui durian ke buah dan produk pertanian lain, membuat proses pascapanen lebih cerdas dan efisien.
+
+## 🌱 Penutup
+
+Proyek ini menggabungkan elektronika, sistem embedded, dan kecerdasan buatan menjadi solusi nyata yang praktis. Ini menunjukkan bagaimana engineering dapat meningkatkan bahkan proses tradisional seperti memilih kematangan buah.
+
+Dan siapa tahu? Di masa depan, memilih durian yang matang mungkin sesederhana membaca sensor—tanpa perlu hidung.

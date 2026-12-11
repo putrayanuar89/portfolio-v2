@@ -3,24 +3,28 @@ import { CapabilitiesGrid } from '@/components/CapabilitiesGrid';
 import { ContactForm } from '@/components/ContactForm';
 import { SiteNav } from '@/components/SiteNav';
 import { TitleBar } from '@/components/TitleBar';
+import { getLocale, getMessages } from '@/lib/i18n-server';
 import { getPortfolio } from '@/lib/portfolio';
 
-export const metadata: Metadata = {
-  title: 'ATPY. — About Aditya Trias Putra Yanuar'
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const m = getMessages(await getLocale());
+  return { title: m.about.metaTitle };
+}
 
 export default async function AboutPage() {
-  const { profile, education, experience, skills, tools } = await getPortfolio();
+  const locale = await getLocale();
+  const m = getMessages(locale);
+  const { profile, education, experience, skills, tools } = await getPortfolio(locale);
 
   return (
     <div className="page-backdrop">
-      <main className="os-window" aria-label="About Aditya Window">
+      <main className="os-window" aria-label={m.about.windowAria}>
         <TitleBar label="ABOUT_ADITYA.DOC" />
 
         <div className="window-canvas">
-          <SiteNav back={{ href: '/', label: '← Back' }} />
+          <SiteNav back={{ href: '/', label: m.nav.back }} />
 
-          <section className="hero-minimal" aria-label="About Header">
+          <section className="hero-minimal" aria-label={m.about.headerAria}>
             <div className="hero-minimal-text">
               <div className="blog-meta-row">
                 {profile.availability ? (
@@ -51,13 +55,13 @@ export default async function AboutPage() {
 
           <section className="portfolio-section">
             <div className="section-bar">
-              <h2 className="section-code">01 // BACKGROUND &amp; FOCUS</h2>
-              <span className="section-tag">ENGINEERING PROFILE</span>
+              <h2 className="section-code">{m.about.backgroundTitle}</h2>
+              <span className="section-tag">{m.about.backgroundTag}</span>
             </div>
 
             <div className="about-two-col">
               <div className="about-box theme-white">
-                <h3 className="about-box-title">Who I Am</h3>
+                <h3 className="about-box-title">{m.about.whoAmI}</h3>
                 <div>
                   {(profile.bio ?? []).map((paragraph, index) => (
                     <p className="about-p" key={index}>
@@ -67,7 +71,7 @@ export default async function AboutPage() {
                 </div>
               </div>
               <div className="about-box theme-pink">
-                <h3 className="about-box-title">Key Engineering Focus</h3>
+                <h3 className="about-box-title">{m.about.focus}</h3>
                 <ul className="modal-list" style={{ marginBottom: 0 }}>
                   {(profile.highlights ?? []).map((highlight, index) => (
                     <li key={index}>{highlight}</li>
@@ -79,8 +83,8 @@ export default async function AboutPage() {
 
           <section className="portfolio-section">
             <div className="section-bar">
-              <h2 className="section-code">02 // EDUCATION &amp; TRAINING</h2>
-              <span className="section-tag">ACADEMIC</span>
+              <h2 className="section-code">{m.about.educationTitle}</h2>
+              <span className="section-tag">{m.about.educationTag}</span>
             </div>
             <div className="education-grid">
               {education.map((edu, index) => (
@@ -103,8 +107,8 @@ export default async function AboutPage() {
 
           <section className="portfolio-section">
             <div className="section-bar">
-              <h2 className="section-code">03 // SERVICES</h2>
-              <span className="section-tag">WHAT I DO</span>
+              <h2 className="section-code">{m.about.servicesTitle}</h2>
+              <span className="section-tag">{m.about.servicesTag}</span>
             </div>
             <CapabilitiesGrid skills={skills} tools={tools} />
           </section>
@@ -112,8 +116,8 @@ export default async function AboutPage() {
           {experience.length ? (
             <section className="portfolio-section">
               <div className="section-bar">
-                <h2 className="section-code">04 // EXPERIENCE TIMELINE</h2>
-                <span className="section-tag">FIELD &amp; R&amp;D</span>
+                <h2 className="section-code">{m.about.experienceTitle}</h2>
+                <span className="section-tag">{m.about.experienceTag}</span>
               </div>
               <div className="experience-grid">
                 {experience.map((exp, index) => (
@@ -137,30 +141,30 @@ export default async function AboutPage() {
 
           <section className="portfolio-section" style={{ borderBottom: 'none' }}>
             <div className="section-bar">
-              <h2 className="section-code">04 // DIRECT MESSAGE</h2>
-              <span className="section-tag">CONNECT</span>
+              <h2 className="section-code">{m.about.contactTitle}</h2>
+              <span className="section-tag">{m.about.contactTag}</span>
             </div>
             <div className="about-two-col">
               <div className="about-box theme-yellow">
-                <h3 className="about-box-title">Contact &amp; Links</h3>
+                <h3 className="about-box-title">{m.about.contactBox}</h3>
                 <ul className="contact-list">
                   {profile.email ? (
                     <li>
-                      <span>Email</span>
+                      <span>{m.about.emailLabel}</span>
                       <a href={`mailto:${profile.email}`}>{profile.email}</a>
                     </li>
                   ) : null}
                   {profile.website ? (
                     <li>
-                      <span>Website</span>
+                      <span>{m.about.websiteLabel}</span>
                       <a href={profile.website} target="_blank" rel="noreferrer">
-                        Portfolio Archive
+                        {m.about.portfolioArchive}
                       </a>
                     </li>
                   ) : null}
                   {profile.address ? (
                     <li>
-                      <span>Address</span>
+                      <span>{m.about.addressLabel}</span>
                       <span>{profile.address}</span>
                     </li>
                   ) : null}
@@ -176,26 +180,20 @@ export default async function AboutPage() {
                 ) : null}
               </div>
               <div className="about-box theme-white">
-                <h3 className="about-box-title">Send a Message</h3>
-                <ContactForm
-                  submitLabel="Send Message →"
-                  messageRows={3}
-                  subjectPlaceholder="Engineering Role / Project Collaboration"
-                  messagePlaceholder="Tell me about your engineering project or team..."
-                  networkError="Network error. Please try again."
-                />
+                <h3 className="about-box-title">{m.about.sendMessage}</h3>
+                <ContactForm messageRows={3} />
               </div>
             </div>
           </section>
 
           <footer className="window-footer">
-            <span>© 2026 ATPY. — Aditya Trias Putra Yanuar</span>
+            <span>{m.home.footer}</span>
             <div style={{ display: 'flex', gap: 16 }}>
               <a href="/skills" style={{ textDecoration: 'underline' }}>
-                Services &amp; Tools →
+                {m.about.footerSkills}
               </a>
               <a href="/projects" style={{ textDecoration: 'underline' }}>
-                Project Blog →
+                {m.about.footerProjects}
               </a>
             </div>
           </footer>

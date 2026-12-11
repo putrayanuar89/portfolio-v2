@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import { SkillIcon, ToolLogo } from '@/components/Icon';
+import { useI18n } from '@/components/LocaleProvider';
 import { Modal } from '@/components/Modal';
 import type { Skill, Tool } from '@/lib/types';
 
@@ -12,6 +13,7 @@ export function CapabilitiesGrid({
   skills: Skill[];
   tools: Tool[];
 }) {
+  const { m } = useI18n();
   const [active, setActive] = useState<Skill | null>(null);
 
   const knownTools = new Set(tools.map((tool) => tool.name));
@@ -32,7 +34,7 @@ export function CapabilitiesGrid({
               className={`skill-card theme-${skill.theme}`}
               key={skill.id}
               onClick={() => setActive(skill)}
-              aria-label={`${skill.title} — see all supporting software`}
+              aria-label={`${skill.title} — ${m.capabilities.cardAriaSuffix}`}
             >
               <div className="skill-head">
                 <div>
@@ -44,7 +46,7 @@ export function CapabilitiesGrid({
 
               <p className="skill-desc">{skill.summary}</p>
 
-              <div className="skill-tools" aria-label="Top supporting software">
+              <div className="skill-tools" aria-label={m.capabilities.topToolsAria}>
                 {topTools.map((name) => (
                   <ToolLogo key={name} name={name} className="tool-logo" />
                 ))}
@@ -57,12 +59,12 @@ export function CapabilitiesGrid({
       <Modal
         open={active !== null}
         onClose={() => setActive(null)}
-        barLabel="SERVICE // CAPABILITY"
+        barLabel={m.capabilities.modalBar}
         title={active?.title ?? ''}
         description={active?.description ?? ''}
       >
-        <h4 className="modal-subhead">Software &amp; tools</h4>
-        <div className="skill-tools skill-tools-all" aria-label="All supporting software">
+        <h4 className="modal-subhead">{m.capabilities.softwareTools}</h4>
+        <div className="skill-tools skill-tools-all" aria-label={m.capabilities.allToolsAria}>
           {(active ? supportingTools(active) : []).map((name) => (
             <ToolLogo key={name} name={name} className="tool-logo tool-logo-lg" />
           ))}

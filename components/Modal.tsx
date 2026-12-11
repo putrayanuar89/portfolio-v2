@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, type ReactNode } from 'react';
+import { useI18n } from '@/components/LocaleProvider';
 
 interface ModalProps {
   open: boolean;
@@ -21,6 +22,8 @@ export function Modal({
   description,
   children
 }: ModalProps) {
+  const { m } = useI18n();
+
   useEffect(() => {
     if (!open) return;
 
@@ -52,7 +55,7 @@ export function Modal({
           <button
             type="button"
             className="modal-close"
-            aria-label="Close modal"
+            aria-label={m.modal.close}
             onClick={onClose}
           >
             ✕

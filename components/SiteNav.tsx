@@ -2,6 +2,8 @@
 
 import Link from 'next/link';
 import { useState } from 'react';
+import { SiteControls } from '@/components/SiteControls';
+import { useI18n } from '@/components/LocaleProvider';
 
 interface SiteNavProps {
   /** Show the "Hire Me" button (home page only). */
@@ -16,12 +18,6 @@ interface SiteNavProps {
   introHref?: string;
 }
 
-const NAV_LINKS = [
-  { label: 'About Me', href: '/about' },
-  { label: 'Services & Tools', href: '/skills' },
-  { label: 'Project Blog', href: '/projects' }
-];
-
 export function SiteNav({
   hire = false,
   onHire,
@@ -30,23 +26,33 @@ export function SiteNav({
   introHref = '/'
 }: SiteNavProps) {
   const [menuOpen, setMenuOpen] = useState(false);
+  const { m } = useI18n();
+
+  const navLinks = [
+    { label: m.nav.about, href: '/about' },
+    { label: m.nav.skills, href: '/skills' },
+    { label: m.nav.projects, href: '/projects' }
+  ];
 
   if (minimal) {
     return (
-      <nav className="top-nav" aria-label="Blog Navigation">
+      <nav className="top-nav" aria-label={m.nav.blog}>
         <Link href="/" className="brand-logo">
           ATPY.
         </Link>
-        <Link href={back?.href ?? '/'} className="btn-back">
-          {back?.label ?? '← Back'}
-        </Link>
+        <div className="nav-right">
+          <SiteControls />
+          <Link href={back?.href ?? '/'} className="btn-back">
+            {back?.label ?? m.nav.back}
+          </Link>
+        </div>
       </nav>
     );
   }
 
   return (
     <>
-      <nav className="top-nav" aria-label="Primary Navigation">
+      <nav className="top-nav" aria-label={m.nav.primary}>
         <Link href="/" className="brand-logo">
           ATPY.
         </Link>
@@ -54,18 +60,20 @@ export function SiteNav({
         <div className="nav-right">
           <ul className="nav-links">
             <li>
-              <a href={introHref}>Intro</a>
+              <a href={introHref}>{m.nav.intro}</a>
             </li>
-            {NAV_LINKS.map((link) => (
+            {navLinks.map((link) => (
               <li key={link.href}>
                 <Link href={link.href}>{link.label}</Link>
               </li>
             ))}
           </ul>
 
+          <SiteControls />
+
           {hire ? (
             <button type="button" className="btn-hire" onClick={onHire}>
-              Hire Me
+              {m.nav.hire}
             </button>
           ) : null}
 
@@ -79,7 +87,7 @@ export function SiteNav({
             <button
               type="button"
               className="nav-burger"
-              aria-label="Toggle Menu"
+              aria-label={m.nav.menu}
               aria-expanded={menuOpen}
               onClick={() => setMenuOpen((open) => !open)}
             >
@@ -92,9 +100,9 @@ export function SiteNav({
       {hire ? (
         <div className="mobile-menu" hidden={!menuOpen}>
           <a href={introHref} onClick={() => setMenuOpen(false)}>
-            Intro
+            {m.nav.intro}
           </a>
-          {NAV_LINKS.map((link) => (
+          {navLinks.map((link) => (
             <Link
               key={link.href}
               href={link.href}

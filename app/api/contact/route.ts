@@ -1,28 +1,38 @@
 import { NextResponse } from 'next/server';
 import { validateContact } from '@/lib/contact';
+import { getLocale, getMessages } from '@/lib/i18n-server';
 import { saveMessage } from '@/lib/messages';
 
 export const dynamic = 'force-dynamic';
 
 export async function POST(request: Request) {
+  const locale = await getLocale();
+  const messages = getMessages(locale).contact;
+
   let body: unknown;
 
   try {
     body = await request.json();
   } catch {
-    return NextResponse.json({ error: 'Invalid JSON body.' }, { status: 400 });
+    return NextResponse.json({ error: messages.errors.json }, { status: 400 });
   }
 
   const input = (body ?? {}) as Record<string, unknown>;
-  const result = validateContact({
-    name: input.name,
-    email: input.email,
-    subject: input.subject,
-    message: input.message
-  });
+  const result = validateContact(
+    {
+      name: input.name,
+      email: input.email,
+      subject: input.subject,
+      message: input.message
+    },
+    messages.errors.subjectDefault
+  );
 
   if (!result.ok) {
-    return NextResponse.json({ error: result.error }, { status: 400 });
+    return NextResponse.json(
+      { error: messages.errors[result.error] },
+      { status: 400 }
+    );
   }
 
   try {
@@ -30,14 +40,14 @@ export async function POST(request: Request) {
     return NextResponse.json(
       {
         ok: true,
-        message: 'Thanks! Your inquiry has been received by Aditya.',
+        message: messages.success,
         id: result.record.id
       },
       { status: 201 }
     );
   } catch {
     return NextResponse.json(
-      { error: 'Could not save message. Please try again.' },
+      { error: messages.errors.save },
       { status: 500 }
     );
   }

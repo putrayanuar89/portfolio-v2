@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, type FormEvent } from 'react';
+import { useI18n } from '@/components/LocaleProvider';
 
 interface ContactFormProps {
   submitLabel?: string;
@@ -21,13 +22,15 @@ interface ContactResponse {
 }
 
 export function ContactForm({
-  submitLabel = 'Send Message →',
+  submitLabel,
   messageRows = 3,
-  subjectPlaceholder = 'Engineering Role / Project Collaboration',
-  messagePlaceholder = 'Tell me about your engineering project or team...',
-  networkError = 'Network error. Please try again.',
+  subjectPlaceholder,
+  messagePlaceholder,
+  networkError,
   onSuccess
 }: ContactFormProps) {
+  const { m } = useI18n();
+  const labels = m.contact;
   const [kind, setKind] = useState<FeedbackKind>('');
   const [feedback, setFeedback] = useState('');
 
@@ -35,7 +38,7 @@ export function ContactForm({
     event.preventDefault();
     const form = event.currentTarget;
     setKind('');
-    setFeedback('Sending...');
+    setFeedback(labels.sending);
 
     const fd = new FormData(form);
 
@@ -55,12 +58,12 @@ export function ContactForm({
 
       if (!res.ok) {
         setKind('err');
-        setFeedback(data.error ?? 'Submission failed.');
+        setFeedback(data.error ?? labels.failed);
         return;
       }
 
       setKind('ok');
-      setFeedback(data.message ?? 'Thanks! Your inquiry has been received.');
+      setFeedback(data.message ?? labels.success);
       form.reset();
 
       if (onSuccess) {
@@ -68,7 +71,7 @@ export function ContactForm({
       }
     } catch {
       setKind('err');
-      setFeedback(networkError);
+      setFeedback(networkError ?? labels.networkError);
     }
   }
 
@@ -76,30 +79,44 @@ export function ContactForm({
     <form className="contact-form" onSubmit={handleSubmit}>
       <div className="form-row-2">
         <label>
-          <span>Name</span>
-          <input type="text" name="name" placeholder="Your name" required />
+          <span>{labels.name}</span>
+          <input
+            type="text"
+            name="name"
+            placeholder={labels.namePlaceholder}
+            required
+          />
         </label>
         <label>
-          <span>Email</span>
-          <input type="email" name="email" placeholder="you@company.com" required />
+          <span>{labels.email}</span>
+          <input
+            type="email"
+            name="email"
+            placeholder={labels.emailPlaceholder}
+            required
+          />
         </label>
       </div>
       <label>
-        <span>Subject</span>
-        <input type="text" name="subject" placeholder={subjectPlaceholder} />
+        <span>{labels.subject}</span>
+        <input
+          type="text"
+          name="subject"
+          placeholder={subjectPlaceholder ?? labels.subjectPlaceholder}
+        />
       </label>
       <label>
-        <span>Message</span>
+        <span>{labels.message}</span>
         <textarea
           name="message"
           rows={messageRows}
-          placeholder={messagePlaceholder}
+          placeholder={messagePlaceholder ?? labels.messagePlaceholder}
           required
         />
       </label>
       <div className="form-actions">
         <button type="submit" className="btn-submit">
-          {submitLabel}
+          {submitLabel ?? labels.submit}
         </button>
         <span className={`form-feedback ${kind}`.trim()} role="status">
           {feedback}

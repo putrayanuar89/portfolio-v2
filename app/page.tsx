@@ -1,7 +1,7 @@
 import { HomeView } from '@/components/HomeView';
-import { getPortfolio } from '@/lib/portfolio';
+import { getLocalizedPortfolio } from '@/lib/portfolio';
 
 export default async function HomePage() {
-  const data = await getPortfolio();
+  const data = await getLocalizedPortfolio();
   return <HomeView data={data} />;
 }

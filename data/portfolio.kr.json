@@ -1,0 +1,1596 @@
+{
+  "brand": "ATPY.",
+  "profile": {
+    "name": "ADITYA TRIAS PUTRA YANUAR",
+    "role": "계측 & 제어 엔지니어",
+    "motto": "\"아이디어를 신뢰할 수 있는 실제 엔지니어링 솔루션으로 구현합니다.\"",
+    "photo": "/images/portrait-8bit-trim.png",
+    "location": "인도네시아 동자바 파수루안–수라바야",
+    "availability": "엔지니어링 포지션 지원 가능",
+    "email": "putrayanuar89@gmail.com",
+    "website": "https://nganuneanu.github.io/portfolio/",
+    "address": "인도네시아 동자바 파수루안–수라바야",
+    "bio": [
+      "저는 전기 및 기계 시스템에 집중하는 계측 제어 엔지니어로, 자동화, 임베디드 시스템, CAD 설계 경험을 보유하고 있습니다. 전기 패널 및 PCB 설계, SolidWorks를 활용한 기계 모델링, 마이크로컨트롤러와 PLC를 이용한 시스템 통합을 통해 효율적이고 실제적인 엔지니어링 솔루션을 구축합니다.",
+      "전기 및 제어 시스템 분야에서 탄탄한 실무 경험을 갖추고 있으며, 아이디어를 신뢰할 수 있는 실제 솔루션으로 구현하는 능력을 입증해 왔습니다. 즉시 기여하고, 문제를 효율적으로 해결하며, 팀에 측정 가능한 가치를 더할 준비가 되어 있습니다."
+    ],
+    "highlights": [
+      "전기 설계, 패널 제작, PCB 레이아웃 및 배선",
+      "3D 기계 설계 및 SolidWorks 모델링",
+      "PLC, 마이크로컨트롤러 및 제어 로직을 활용한 자동화",
+      "센서, 통신 및 모니터링을 포함한 IoT 시스템",
+      "컴퓨터 비전 및 예측 모델링을 위한 AI",
+      "3D 프린팅 및 CNC 밀링을 위한 CAM"
+    ],
+    "socials": [
+      {
+        "label": "Email",
+        "href": "mailto:putrayanuar89@gmail.com"
+      },
+      {
+        "label": "LinkedIn",
+        "href": "https://www.linkedin.com/in/aditya-trias-putra/"
+      },
+      {
+        "label": "GitHub",
+        "href": "https://github.com/nganunEanu"
+      },
+      {
+        "label": "Instagram",
+        "href": "https://www.instagram.com/atpy_98/"
+      },
+      {
+        "label": "Spotify",
+        "href": "https://open.spotify.com/user/e18i5923g5mwg591xjto8avxm"
+      },
+      {
+        "label": "포트폴리오 아카이브",
+        "href": "https://nganuneanu.github.io/portfolio/"
+      }
+    ]
+  },
+  "experience": [],
+  "education": [
+    {
+      "period": "학부 과정",
+      "degree": "계측 & 제어 공학",
+      "institution": "학부 졸업 논문 프로젝트",
+      "description": "NFC & IoT를 활용한 캐시리스 배터리 교환 시스템에 관한 학부 졸업 논문을 완료했습니다. 임베디드 하드웨어, CAN bus 통신, HMI 설계, 백엔드 거래 시스템을 통합했습니다.",
+      "highlights": [
+        "NFC & IoT",
+        "임베디드 시스템",
+        "CAN bus",
+        "HMI 설계"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "electrical-design",
+      "title": "전기 설계 & 조립",
+      "theme": "pink",
+      "icon": "instrument",
+      "level": "서비스",
+      "description": "회로도 작성, 부품 선정, PCB 레이아웃, 하드웨어 조립을 통해 전자 회로와 제어 패널을 설계·제작·시험하고, 적절한 배선과 기능 및 안전 규정 준수를 보장하는 능력입니다.",
+      "summary": "안전하고 시험 가능하며 생산 준비가 된 전자 회로, 제어 패널, PCB 레이아웃을 설계하고 제작합니다.",
+      "tools": [
+        "EPLAN",
+        "Eagle",
+        "EasyEDA",
+        "Proteus",
+        "Tinkercad",
+        "Digital Multimeter",
+        "Clamp Meter",
+        "Megger (Insulation Resistance Tester)",
+        "Loop Calibrator",
+        "HART Communicator",
+        "Oscilloscope",
+        "Logic Analyzer",
+        "DC Bench Power Supply",
+        "Soldering / Hot Air Rework Station",
+        "Siemens S7-1200",
+        "Siemens S7-200 SMART",
+        "Omron NJ/NX Series",
+        "SIMATIC TP1200 Comfort",
+        "Smart 700 IE",
+        "Shift Register (74HC595)",
+        "Counter (74LS93)",
+        "I/O Expander (PCF8574)",
+        "LED Driver (MAX7219)",
+        "RFID/NFC Reader",
+        "BMS Module",
+        "Windows"
+      ]
+    },
+    {
+      "id": "mechanical-design",
+      "title": "3D 기계 설계",
+      "theme": "yellow",
+      "icon": "cad",
+      "level": "서비스",
+      "description": "SolidWorks를 사용하여 부품 모델링, 어셈블리 작성, 기술 도면을 포함한 기계 부품과 어셈블리를 설계·모델링·최적화하며, 기능성, 제조 가능성, 구조적 건전성에 유의하는 능력입니다.",
+      "summary": "적합성, 기능, 제조 가능성을 고려하여 기계 부품과 어셈블리를 모델링하고 최적화합니다.",
+      "tools": [
+        "SolidWorks",
+        "Tinkercad"
+      ]
+    },
+    {
+      "id": "automation-development",
+      "title": "자동화 개발",
+      "theme": "white",
+      "icon": "plc",
+      "level": "서비스",
+      "description": "PLC(프로그래머블 로직 컨트롤러)와 마이크로컨트롤러를 사용하여 자동화 시스템을 설계·구현하며, 제어 로직 개발, 하드웨어 인터페이싱, 센서 및 액추에이터 통합, 신뢰성 있고 효율적인 운전을 위한 시스템 시험을 포함하는 능력입니다.",
+      "summary": "제어 로직부터 센서 통합, 시험까지 PLC 및 마이크로컨트롤러 기반 제어 시스템을 구축합니다.",
+      "tools": [
+        "TIA Portal",
+        "GX Works",
+        "CX-One",
+        "EasyBuilder",
+        "Nextion Editor",
+        "Arduino IDE",
+        "VS Code",
+        "Digital Multimeter",
+        "Loop Calibrator",
+        "HART Communicator",
+        "Oscilloscope",
+        "Logic Analyzer",
+        "DC Bench Power Supply",
+        "Siemens S7-1200",
+        "Siemens S7-200 SMART",
+        "Omron NJ/NX Series",
+        "SIMATIC TP1200 Comfort",
+        "Smart 700 IE",
+        "Nextion HMI",
+        "ESP32 / ESP32-S3",
+        "ESP8266 (NodeMCU)",
+        "STM32",
+        "Arduino (Nano, Uno, Mega, Giga)",
+        "Shift Register (74HC595)",
+        "Counter (74LS93)",
+        "I/O Expander (PCF8574)",
+        "LED Driver (MAX7219)",
+        "RFID/NFC Reader",
+        "BMS Module",
+        "Windows",
+        "Ubuntu"
+      ]
+    },
+    {
+      "id": "iot-development",
+      "title": "IoT 개발",
+      "theme": "pink",
+      "icon": "iiot",
+      "level": "서비스",
+      "description": "마이크로컨트롤러, 센서, 통신 프로토콜을 통합하여 데이터를 수집·전송·처리하는 IoT(사물인터넷) 시스템을 설계·개발하며, 하드웨어 인터페이싱, 임베디드 프로그래밍, 모니터링 및 제어를 위한 클라우드/서버 연결을 포함하는 능력입니다.",
+      "summary": "센서, 마이크로컨트롤러, 클라우드 서비스를 연결하여 실제 데이터를 수집하고 활용하는 모니터링 시스템을 만듭니다.",
+      "tools": [
+        "Arduino IDE",
+        "Raspberry Pi",
+        "Firebase",
+        "Nextion Editor",
+        "VS Code",
+        "Python",
+        "C++",
+        "Digital Multimeter",
+        "Oscilloscope",
+        "Logic Analyzer",
+        "DC Bench Power Supply",
+        "Soldering / Hot Air Rework Station",
+        "Siemens S7-1200",
+        "ESP32 / ESP32-S3",
+        "ESP8266 (NodeMCU)",
+        "STM32",
+        "Arduino (Nano, Uno, Mega, Giga)",
+        "Shift Register (74HC595)",
+        "I/O Expander (PCF8574)",
+        "LED Driver (MAX7219)",
+        "RFID/NFC Reader",
+        "BMS Module",
+        "Ubuntu",
+        "Debian",
+        "Red Hat"
+      ]
+    },
+    {
+      "id": "ai-development",
+      "title": "AI 개발",
+      "theme": "yellow",
+      "icon": "vision",
+      "level": "서비스",
+      "description": "컴퓨터 비전과 예측 모델링에 중점을 둔 인공지능 시스템을 개발하며, 이미지 검출, 분류, 데이터 기반 예측과 같은 작업을 위한 데이터 전처리, 모델 학습, 평가, 배포를 포함하는 능력입니다.",
+      "summary": "원시 데이터를 신뢰할 수 있는 의사결정으로 전환하는 컴퓨터 비전 및 예측 모델을 학습·배포합니다.",
+      "tools": [
+        "Python",
+        "OpenCV",
+        "PyTorch",
+        "TensorFlow",
+        "Keras",
+        "Ultralytics",
+        "Google Colab",
+        "Jupyter",
+        "Windows",
+        "Ubuntu",
+        "Debian"
+      ]
+    },
+    {
+      "id": "cam",
+      "title": "CAM",
+      "theme": "white",
+      "icon": "cad",
+      "level": "서비스",
+      "description": "3D 프린팅과 CNC 밀링 모두에 대해 CAM 소프트웨어를 사용하여 제조 공정을 준비·생성하며, 슬라이싱, 공구 경로 생성, 장비 설정, 파라미터 최적화를 통해 정확하고 효율적이며 고품질의 생산을 보장하는 능력입니다.",
+      "summary": "최적화된 공구 경로, 장비 설정, 제조 파라미터로 3D 프린팅 및 CNC 작업을 준비합니다.",
+      "tools": [
+        "SolidWorks",
+        "Tinkercad"
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "name": "Arduino IDE",
+      "category": "Embedded",
+      "icon": "arduino",
+      "note": "마이크로컨트롤러 프로토타이핑 및 센서 테스트",
+      "theme": "pink",
+      "kind": "Software"
+    },
+    {
+      "name": "C++",
+      "category": "Embedded",
+      "icon": "cpp",
+      "note": "임베디드 및 객체지향 프로그래밍",
+      "theme": "yellow",
+      "kind": "Programming Language"
+    },
+    {
+      "name": "Android",
+      "category": "Software & AI",
+      "icon": "android",
+      "note": "연결 기기를 위한 Android 앱 개발",
+      "theme": "white",
+      "kind": "Software"
+    },
+    {
+      "name": "Google Colab",
+      "category": "AI & Vision",
+      "icon": "colab",
+      "note": "머신러닝 실험을 위한 클라우드 노트북",
+      "theme": "pink",
+      "kind": "Software"
+    },
+    {
+      "name": "Eagle",
+      "category": "PCB Design",
+      "icon": "eagle",
+      "note": "회로도 캡처 및 PCB 레이아웃",
+      "theme": "yellow",
+      "kind": "Software"
+    },
+    {
+      "name": "EasyEDA",
+      "category": "PCB Design",
+      "icon": "easyeda",
+      "note": "신속한 PCB 설계 및 프로토타이핑",
+      "theme": "white",
+      "kind": "Software"
+    },
+    {
+      "name": "EasyBuilder",
+      "category": "PLC / SCADA",
+      "icon": "easybuilder",
+      "note": "HMI 화면 설계 및 구성",
+      "theme": "pink",
+      "kind": "Software"
+    },
+    {
+      "name": "Firebase",
+      "category": "Backend / IIoT",
+      "icon": "firebase",
+      "note": "실시간 데이터베이스 및 클라우드 백엔드",
+      "theme": "yellow",
+      "kind": "Software"
+    },
+    {
+      "name": "GX Works",
+      "category": "PLC / SCADA",
+      "icon": "gxworks",
+      "note": "Mitsubishi PLC 프로그래밍",
+      "theme": "white",
+      "kind": "Software"
+    },
+    {
+      "name": "Jupyter",
+      "category": "AI & Vision",
+      "icon": "jupyter",
+      "note": "Python 데이터 분석 및 노트북",
+      "theme": "pink",
+      "kind": "Software"
+    },
+    {
+      "name": "VS Code",
+      "category": "Dev IDE",
+      "icon": "vscode",
+      "note": "임베디드, 웹 및 Python 개발",
+      "theme": "yellow",
+      "kind": "Software"
+    },
+    {
+      "name": "EPLAN",
+      "category": "P&ID / Wiring",
+      "icon": "eplan",
+      "note": "전기 패널 및 배선 설계",
+      "theme": "white",
+      "kind": "Software"
+    },
+    {
+      "name": "SolidWorks",
+      "category": "CAD / 3D",
+      "icon": "solidworks",
+      "note": "3D 기계 모델링 및 어셈블리",
+      "theme": "pink",
+      "kind": "Software"
+    },
+    {
+      "name": "Kotlin",
+      "category": "Software & AI",
+      "icon": "kotlin",
+      "note": "Kotlin 기반 Android 개발",
+      "theme": "yellow",
+      "kind": "Programming Language"
+    },
+    {
+      "name": "Nextion Editor",
+      "category": "Embedded",
+      "icon": "nextion",
+      "note": "HMI 디스플레이 인터페이스 설계",
+      "theme": "white",
+      "kind": "Software"
+    },
+    {
+      "name": "OpenCV",
+      "category": "AI & Vision",
+      "icon": "opencv",
+      "note": "컴퓨터 비전 및 이미지 처리",
+      "theme": "pink",
+      "kind": "Software"
+    },
+    {
+      "name": "TIA Portal",
+      "category": "PLC / SCADA",
+      "icon": "tia",
+      "note": "Siemens PLC, HMI 및 드라이브 구성",
+      "theme": "yellow",
+      "kind": "Software"
+    },
+    {
+      "name": "Raspberry Pi",
+      "category": "Embedded",
+      "icon": "raspberrypi",
+      "note": "Linux 기반 임베디드 컴퓨팅",
+      "theme": "white",
+      "kind": "Hardware",
+      "group": "Microcontrollers & Embedded"
+    },
+    {
+      "name": "Tinkercad",
+      "category": "CAD / 3D",
+      "icon": "tinkercad",
+      "note": "3D 설계 및 회로 시뮬레이션",
+      "theme": "pink",
+      "kind": "Software"
+    },
+    {
+      "name": "Ultralytics",
+      "category": "AI & Vision",
+      "icon": "ultralytics",
+      "note": "YOLO 모델 학습 및 배포",
+      "theme": "yellow",
+      "kind": "Software"
+    },
+    {
+      "name": "Keras",
+      "category": "AI & Vision",
+      "icon": "keras",
+      "note": "딥러닝 모델 개발",
+      "theme": "white",
+      "kind": "Software"
+    },
+    {
+      "name": "PyTorch",
+      "category": "AI & Vision",
+      "icon": "pytorch",
+      "note": "딥러닝 실험",
+      "theme": "pink",
+      "kind": "Software"
+    },
+    {
+      "name": "TensorFlow",
+      "category": "AI & Vision",
+      "icon": "tensorflow",
+      "note": "머신러닝 모델 배포",
+      "theme": "yellow",
+      "kind": "Software"
+    },
+    {
+      "name": "CX-One",
+      "category": "PLC / SCADA",
+      "icon": "cxone",
+      "note": "Omron PLC 및 자동화 소프트웨어",
+      "theme": "white",
+      "kind": "Software"
+    },
+    {
+      "name": "Python",
+      "category": "AI & Vision",
+      "icon": "python",
+      "note": "자동화, 데이터 및 컴퓨터 비전",
+      "theme": "pink",
+      "kind": "Programming Language"
+    },
+    {
+      "name": "Proteus",
+      "category": "Embedded",
+      "icon": "proteus",
+      "note": "회로 시뮬레이션 및 PCB 검증",
+      "theme": "yellow",
+      "kind": "Software"
+    },
+    {
+      "name": "Digital Multimeter",
+      "category": "Field & Panel Diagnostics",
+      "kind": "Equipment",
+      "group": "Field & Panel Diagnostics",
+      "icon": "generic",
+      "note": "전압, 전류, 통전 및 부품 테스트",
+      "theme": "pink"
+    },
+    {
+      "name": "Clamp Meter",
+      "category": "Field & Panel Diagnostics",
+      "kind": "Equipment",
+      "group": "Field & Panel Diagnostics",
+      "icon": "generic",
+      "note": "패널 및 모터용 비접촉 전류 측정",
+      "theme": "yellow"
+    },
+    {
+      "name": "Megger (Insulation Resistance Tester)",
+      "category": "Field & Panel Diagnostics",
+      "kind": "Equipment",
+      "group": "Field & Panel Diagnostics",
+      "icon": "generic",
+      "note": "모터, 케이블, 패널의 절연 저항 테스트",
+      "theme": "white"
+    },
+    {
+      "name": "Loop Calibrator",
+      "category": "Field & Panel Diagnostics",
+      "kind": "Equipment",
+      "group": "Field & Panel Diagnostics",
+      "icon": "generic",
+      "note": "4–20 mA 신호 주입 및 루프 검증",
+      "theme": "pink"
+    },
+    {
+      "name": "HART Communicator",
+      "category": "Field & Panel Diagnostics",
+      "kind": "Equipment",
+      "group": "Field & Panel Diagnostics",
+      "icon": "generic",
+      "note": "트랜스미터 구성 및 현장 진단",
+      "theme": "yellow"
+    },
+    {
+      "name": "Oscilloscope",
+      "category": "Electronics Workbench",
+      "kind": "Equipment",
+      "group": "Electronics Workbench",
+      "icon": "generic",
+      "note": "파형 캡처 및 신호 무결성 확인",
+      "theme": "white"
+    },
+    {
+      "name": "Logic Analyzer",
+      "category": "Electronics Workbench",
+      "kind": "Equipment",
+      "group": "Electronics Workbench",
+      "icon": "generic",
+      "note": "디지털 버스 및 프로토콜 디버깅",
+      "theme": "pink"
+    },
+    {
+      "name": "DC Bench Power Supply",
+      "category": "Electronics Workbench",
+      "kind": "Equipment",
+      "group": "Electronics Workbench",
+      "icon": "generic",
+      "note": "프로토타이핑 및 벤치 테스트용 안정된 전원",
+      "theme": "yellow"
+    },
+    {
+      "name": "Soldering / Hot Air Rework Station",
+      "category": "Electronics Workbench",
+      "kind": "Equipment",
+      "group": "Electronics Workbench",
+      "icon": "generic",
+      "note": "수작업 납땜, SMD 리워크 및 리플로우",
+      "theme": "white"
+    },
+    {
+      "name": "Siemens S7-1200",
+      "category": "PLCs & HMIs",
+      "kind": "Hardware",
+      "group": "PLCs & HMIs",
+      "icon": "generic",
+      "note": "기계 및 공정 제어용 컴팩트 PLC",
+      "theme": "pink"
+    },
+    {
+      "name": "Siemens S7-200 SMART",
+      "category": "PLCs & HMIs",
+      "kind": "Hardware",
+      "group": "PLCs & HMIs",
+      "icon": "generic",
+      "note": "소규모 자동화 시스템용 엔트리 레벨 PLC",
+      "theme": "yellow"
+    },
+    {
+      "name": "Omron NJ/NX Series",
+      "category": "PLCs & HMIs",
+      "kind": "Hardware",
+      "group": "PLCs & HMIs",
+      "icon": "generic",
+      "note": "머신 자동화 컨트롤러 및 모션 제어",
+      "theme": "white"
+    },
+    {
+      "name": "SIMATIC TP1200 Comfort",
+      "category": "PLCs & HMIs",
+      "kind": "Hardware",
+      "group": "PLCs & HMIs",
+      "icon": "generic",
+      "note": "운전 조작 및 모니터링용 패널 HMI",
+      "theme": "pink"
+    },
+    {
+      "name": "Smart 700 IE",
+      "category": "PLCs & HMIs",
+      "kind": "Hardware",
+      "group": "PLCs & HMIs",
+      "icon": "generic",
+      "note": "기본 기계 조작용 컴팩트 HMI",
+      "theme": "yellow"
+    },
+    {
+      "name": "Nextion HMI",
+      "category": "PLCs & HMIs",
+      "kind": "Hardware",
+      "group": "PLCs & HMIs",
+      "icon": "generic",
+      "note": "임베디드 제어 인터페이스용 시리얼 HMI",
+      "theme": "white"
+    },
+    {
+      "name": "ESP32 / ESP32-S3",
+      "category": "Microcontrollers & Embedded",
+      "kind": "Hardware",
+      "group": "Microcontrollers & Embedded",
+      "icon": "generic",
+      "note": "연결 기기용 WiFi/BLE 마이크로컨트롤러",
+      "theme": "pink"
+    },
+    {
+      "name": "ESP8266 (NodeMCU)",
+      "category": "Microcontrollers & Embedded",
+      "kind": "Hardware",
+      "group": "Microcontrollers & Embedded",
+      "icon": "generic",
+      "note": "IoT 노드용 저가 WiFi 모듈",
+      "theme": "yellow"
+    },
+    {
+      "name": "STM32",
+      "category": "Microcontrollers & Embedded",
+      "kind": "Hardware",
+      "group": "Microcontrollers & Embedded",
+      "icon": "generic",
+      "note": "실시간 제어용 ARM Cortex-M 마이크로컨트롤러",
+      "theme": "white"
+    },
+    {
+      "name": "Arduino (Nano, Uno, Mega, Giga)",
+      "category": "Microcontrollers & Embedded",
+      "kind": "Hardware",
+      "group": "Microcontrollers & Embedded",
+      "icon": "generic",
+      "note": "센서 및 액추에이터용 프로토타이핑 보드",
+      "theme": "pink"
+    },
+    {
+      "name": "Shift Register (74HC595)",
+      "category": "Discrete & Interface ICs",
+      "kind": "Hardware",
+      "group": "Discrete & Interface ICs",
+      "icon": "generic",
+      "note": "직렬-병렬 출력 확장",
+      "theme": "yellow"
+    },
+    {
+      "name": "Counter (74LS93)",
+      "category": "Discrete & Interface ICs",
+      "kind": "Hardware",
+      "group": "Discrete & Interface ICs",
+      "icon": "generic",
+      "note": "로직 회로용 4비트 이진 카운터",
+      "theme": "white"
+    },
+    {
+      "name": "I/O Expander (PCF8574)",
+      "category": "Discrete & Interface ICs",
+      "kind": "Hardware",
+      "group": "Discrete & Interface ICs",
+      "icon": "generic",
+      "note": "I2C 기반 디지털 I/O 확장",
+      "theme": "pink"
+    },
+    {
+      "name": "LED Driver (MAX7219)",
+      "category": "Discrete & Interface ICs",
+      "kind": "Hardware",
+      "group": "Discrete & Interface ICs",
+      "icon": "generic",
+      "note": "멀티플렉싱 LED 및 7세그먼트 디스플레이 드라이버",
+      "theme": "yellow"
+    },
+    {
+      "name": "RFID/NFC Reader",
+      "category": "Discrete & Interface ICs",
+      "kind": "Hardware",
+      "group": "Discrete & Interface ICs",
+      "icon": "generic",
+      "note": "MFRC522/PN532 카드 및 태그 인터페이스",
+      "theme": "white"
+    },
+    {
+      "name": "BMS Module",
+      "category": "Discrete & Interface ICs",
+      "kind": "Hardware",
+      "group": "Discrete & Interface ICs",
+      "icon": "generic",
+      "note": "배터리 모니터링, 밸런싱 및 보호",
+      "theme": "pink"
+    },
+    {
+      "name": "Windows",
+      "category": "Operating Systems",
+      "kind": "Operating System",
+      "group": "Operating Systems",
+      "icon": "generic",
+      "note": "엔지니어링 소프트웨어, PLC IDE 및 CAD 워크스테이션",
+      "theme": "yellow"
+    },
+    {
+      "name": "Ubuntu",
+      "category": "Operating Systems",
+      "kind": "Operating System",
+      "group": "Operating Systems",
+      "icon": "generic",
+      "note": "개발, AI 학습 및 임베디드 툴체인",
+      "theme": "white"
+    },
+    {
+      "name": "Debian",
+      "category": "Operating Systems",
+      "kind": "Operating System",
+      "group": "Operating Systems",
+      "icon": "generic",
+      "note": "서버 및 엣지 기기를 위한 안정적인 Linux",
+      "theme": "pink"
+    },
+    {
+      "name": "Red Hat",
+      "category": "Operating Systems",
+      "kind": "Operating System",
+      "group": "Operating Systems",
+      "icon": "generic",
+      "note": "엔터프라이즈 Linux 관리 및 배포",
+      "theme": "yellow"
+    }
+  ],
+  "projects": [
+    {
+      "id": "cashless-battery-exchange",
+      "featured": true,
+      "title": "NFC & IoT를 활용한 캐시리스 배터리 교환 시스템",
+      "subtitle": "학부 졸업 논문을 위한 스마트 에너지 거래 시스템 구축 🔋",
+      "theme": "yellow",
+      "badge": "스마트 에너지",
+      "pill": "NFC & IoT",
+      "icon": "battery",
+      "year": "2025",
+      "readTime": "3분 읽기",
+      "category": "임베디드 & 스마트 에너지",
+      "status": "완료",
+      "summary": "학부 졸업 논문을 위한 스마트 에너지 거래 시스템 구축 🔋",
+      "image": "/images/projects/cashless-battery-exchange/skripsi26.png",
+      "gallery": [
+        "/images/projects/cashless-battery-exchange/skripsi1.jpg",
+        "/images/projects/cashless-battery-exchange/skripsi2.jpg",
+        "/images/projects/cashless-battery-exchange/skripsi3.jpg",
+        "/images/projects/cashless-battery-exchange/skripsi4.jpg",
+        "/images/projects/cashless-battery-exchange/skripsi5.png",
+        "/images/projects/cashless-battery-exchange/skripsi6.png",
+        "/images/projects/cashless-battery-exchange/skripsi7.png",
+        "/images/projects/cashless-battery-exchange/skripsi8.png",
+        "/images/projects/cashless-battery-exchange/skripsi9.png",
+        "/images/projects/cashless-battery-exchange/skripsi10.png",
+        "/images/projects/cashless-battery-exchange/skripsi11.png",
+        "/images/projects/cashless-battery-exchange/skripsi12.png",
+        "/images/projects/cashless-battery-exchange/skripsi13.jpg",
+        "/images/projects/cashless-battery-exchange/skripsi14.jpg",
+        "/images/projects/cashless-battery-exchange/skripsi15.jpg",
+        "/images/projects/cashless-battery-exchange/skripsi16.jpg",
+        "/images/projects/cashless-battery-exchange/skripsi17.jpg",
+        "/images/projects/cashless-battery-exchange/skripsi18.jpeg",
+        "/images/projects/cashless-battery-exchange/skripsi19.jpeg",
+        "/images/projects/cashless-battery-exchange/skripsi20.jpeg",
+        "/images/projects/cashless-battery-exchange/skripsi21.jpeg",
+        "/images/projects/cashless-battery-exchange/skripsi22.jpeg",
+        "/images/projects/cashless-battery-exchange/skripsi23.jpeg",
+        "/images/projects/cashless-battery-exchange/skripsi24.jpeg",
+        "/images/projects/cashless-battery-exchange/skripsi25.jpeg"
+      ],
+      "architecture": [
+        "ESP32 시스템 프로그래밍",
+        "NFC 거래 시스템",
+        "CAN bus 통신",
+        "HMI 설계 (Nextion)",
+        "백엔드 연동"
+      ],
+      "stack": [
+        "ESP32",
+        "MFRC522 NFC",
+        "Nextion HMI",
+        "CAN Bus",
+        "PHP Backend"
+      ],
+      "capabilities": [
+        "electrical-design",
+        "automation-development",
+        "iot-development"
+      ]
+    },
+    {
+      "id": "reyrolle-relay-demo",
+      "featured": true,
+      "title": "Reyrolle 계전기 보호 시연 모듈",
+      "subtitle": "전력 보호 시스템을 더 직관적으로 설명하기 ⚡",
+      "theme": "pink",
+      "badge": "패널 시연",
+      "pill": "보호 계전기",
+      "icon": "pid",
+      "year": "2025",
+      "readTime": "3분 읽기",
+      "category": "전기 보호 & 패널 설계",
+      "status": "완료",
+      "summary": "전력 보호 시스템을 더 직관적으로 설명하기 ⚡",
+      "image": "/images/projects/reyrolle-relay-demo/reyrole-2.png",
+      "gallery": [
+        "/images/projects/reyrolle-relay-demo/reyrole-1.png",
+        "/images/projects/reyrolle-relay-demo/reyrole1.png",
+        "/images/projects/reyrolle-relay-demo/reyrole2.jpg",
+        "/images/projects/reyrolle-relay-demo/reyrole3.jpg",
+        "/images/projects/reyrolle-relay-demo/reyrole4.png",
+        "/images/projects/reyrolle-relay-demo/reyrole5.png",
+        "/images/projects/reyrolle-relay-demo/reyrole6.png",
+        "/images/projects/reyrolle-relay-demo/reyrole7.png",
+        "/images/projects/reyrolle-relay-demo/reyrole8.png",
+        "/images/projects/reyrolle-relay-demo/reyrole9.png",
+        "/images/projects/reyrolle-relay-demo/reyrole10.png",
+        "/images/projects/reyrolle-relay-demo/reyrole11.png",
+        "/images/projects/reyrolle-relay-demo/reyrole12.png"
+      ],
+      "architecture": [
+        "배선 설계 (EPLAN)",
+        "모듈 제작",
+        "시스템 시험 & 검증"
+      ],
+      "stack": [
+        "EPLAN Electric P8",
+        "Reyrolle Relay",
+        "Overcurrent 50/51",
+        "Panel Wiring"
+      ],
+      "capabilities": [
+        "electrical-design",
+        "automation-development"
+      ]
+    },
+    {
+      "id": "siemens-s7-1500-demo",
+      "featured": false,
+      "title": "PLC로 산업 자동화를 실제 데모로 구현하기",
+      "subtitle": "Siemens S7-1500을 활용한 실시간 제어 시스템 시각화 🤖",
+      "theme": "white",
+      "badge": "PLC 시연",
+      "pill": "Siemens PLC",
+      "icon": "pid",
+      "year": "2025",
+      "readTime": "3분 읽기",
+      "category": "PLC & 산업 자동화",
+      "status": "완료",
+      "summary": "Siemens S7-1500을 활용한 실시간 제어 시스템 시각화 🤖",
+      "image": "/images/projects/siemens-s7-1500-demo/s7-15006.jpeg",
+      "gallery": [
+        "/images/projects/siemens-s7-1500-demo/s7-15001.png",
+        "/images/projects/siemens-s7-1500-demo/s7-15002.jpg",
+        "/images/projects/siemens-s7-1500-demo/s7-15003.jpg",
+        "/images/projects/siemens-s7-1500-demo/s7-15004.jpg",
+        "/images/projects/siemens-s7-1500-demo/s7-15005.jpg",
+        "/images/projects/siemens-s7-1500-demo/s7-15007.jpeg",
+        "/images/projects/siemens-s7-1500-demo/s7-15008.jpeg"
+      ],
+      "architecture": [
+        "배선 설계 (EPLAN)",
+        "모듈 제작",
+        "시스템 시험 & 검증"
+      ],
+      "stack": [
+        "Siemens S7-1500",
+        "EPLAN",
+        "TIA Portal",
+        "Panel Wiring"
+      ],
+      "capabilities": [
+        "electrical-design",
+        "automation-development"
+      ]
+    },
+    {
+      "id": "simocode-motor-control",
+      "featured": false,
+      "title": "배선에서 지능으로: SIMOCODE 기반 모터 제어 데모",
+      "subtitle": "실습 데모로 산업용 모터 제어 시각화 ⚙️",
+      "theme": "pink",
+      "badge": "모터 제어",
+      "pill": "SIMOCODE",
+      "icon": "pid",
+      "year": "2025",
+      "readTime": "3분 읽기",
+      "category": "모터 제어 & 자동화",
+      "status": "완료",
+      "summary": "실습 데모로 산업용 모터 제어 시각화 ⚙️",
+      "image": "/images/projects/simocode-motor-control/simocode7.png",
+      "gallery": [
+        "/images/projects/simocode-motor-control/simocode1.png",
+        "/images/projects/simocode-motor-control/simocode2.png",
+        "/images/projects/simocode-motor-control/simocode3.png",
+        "/images/projects/simocode-motor-control/simocode4.png",
+        "/images/projects/simocode-motor-control/simocode5.png",
+        "/images/projects/simocode-motor-control/simocode6.png"
+      ],
+      "architecture": [
+        "전기 설계 & 3D 패널 모델링",
+        "조립 & 배선",
+        "SIMOCODE 통합",
+        "시험, 트러블슈팅 & 검증"
+      ],
+      "stack": [
+        "SIMOCODE",
+        "EPLAN",
+        "3D Panel Design",
+        "Motor Control"
+      ],
+      "capabilities": [
+        "electrical-design",
+        "automation-development"
+      ]
+    },
+    {
+      "id": "smelling-durian",
+      "featured": true,
+      "title": "기계로 두리안 냄새 맡기",
+      "subtitle": "숙도 판별을 위한 더 스마트한 방법 🍃",
+      "theme": "pink",
+      "badge": "센서 어레이",
+      "pill": "퍼지 로직",
+      "icon": "sensor",
+      "year": "2025",
+      "readTime": "3분 읽기",
+      "category": "전자 코 & 퍼지 로직",
+      "status": "완료",
+      "summary": "숙도 판별을 위한 더 스마트한 방법 🍃",
+      "image": "/images/projects/smelling-durian/dian1.png",
+      "gallery": [
+        "/images/projects/smelling-durian/dian2.png",
+        "/images/projects/smelling-durian/dian3.jpeg",
+        "/images/projects/smelling-durian/dian4.jpeg",
+        "/images/projects/smelling-durian/dian5.jpeg"
+      ],
+      "architecture": [
+        "PCB 설계",
+        "배선 & 하드웨어 통합",
+        "퍼지 로직 프로그래밍"
+      ],
+      "stack": [
+        "MQ-3 / MQ-4 / MQ-134",
+        "Fuzzy Logic",
+        "PCB Design",
+        "Embedded System"
+      ],
+      "capabilities": [
+        "electrical-design",
+        "iot-development",
+        "ai-development"
+      ]
+    },
+    {
+      "id": "smart-ebike-assist",
+      "featured": false,
+      "title": "ESP32 기반 스마트 전동 자전거 어시스트 키트",
+      "subtitle": "더 부드러운 주행을 위한 지능형 페달 보조 🚴‍♂️",
+      "theme": "yellow",
+      "badge": "ESP32 E-BIKE",
+      "pill": "PID 제어",
+      "icon": "battery",
+      "year": "2025",
+      "readTime": "3분 읽기",
+      "category": "임베디드 & 전동 자전거",
+      "status": "완료",
+      "summary": "더 부드러운 주행을 위한 지능형 페달 보조 🚴‍♂️",
+      "image": "/images/projects/smart-ebike-assist/nina5.png",
+      "gallery": [
+        "/images/projects/smart-ebike-assist/nina1.png",
+        "/images/projects/smart-ebike-assist/nina2.png",
+        "/images/projects/smart-ebike-assist/nina3.png",
+        "/images/projects/smart-ebike-assist/nina4.png"
+      ],
+      "architecture": [
+        "기계 설계 (CAD)",
+        "제작 & 조립",
+        "임베디드 시스템 개발",
+        "시스템 통합 & 시험"
+      ],
+      "stack": [
+        "ESP32",
+        "PID Control",
+        "CAD",
+        "Embedded Firmware"
+      ],
+      "capabilities": [
+        "electrical-design",
+        "automation-development",
+        "iot-development"
+      ]
+    },
+    {
+      "id": "shoe-drying-pid",
+      "featured": false,
+      "title": "더 스마트한 신발 관리: PID 제어 기반 항균 건조 시스템",
+      "subtitle": "위생 향상을 위한 제어 가열과 오존 살균의 결합 👟",
+      "theme": "white",
+      "badge": "PID 제어",
+      "pill": "위생 시스템",
+      "icon": "pid",
+      "year": "2025",
+      "readTime": "3분 읽기",
+      "category": "PID 제어 & 위생",
+      "status": "완료",
+      "summary": "위생 향상을 위한 제어 가열과 오존 살균의 결합 👟",
+      "image": "/images/projects/shoe-drying-pid/shoes1.png",
+      "gallery": [
+        "/images/projects/shoe-drying-pid/shoes2.png",
+        "/images/projects/shoe-drying-pid/shoes3.png",
+        "/images/projects/shoe-drying-pid/shoes4.png",
+        "/images/projects/shoe-drying-pid/shoes5.png"
+      ],
+      "architecture": [
+        "PID 제어 프로그래밍",
+        "전기 설계 & 배선",
+        "하드웨어 통합",
+        "시험 & 캘리브레이션"
+      ],
+      "stack": [
+        "PID Control",
+        "Ozone Sterilization",
+        "Heating Control",
+        "Electrical Wiring"
+      ],
+      "capabilities": [
+        "automation-development",
+        "iot-development"
+      ]
+    },
+    {
+      "id": "sensor-vision-game",
+      "featured": true,
+      "title": "센서 & 컴퓨터 비전 기반 인터랙티브 게임 만들기",
+      "subtitle": "신체 동작에서 실시간 게임플레이로 🎮",
+      "theme": "white",
+      "badge": "컴퓨터 비전",
+      "pill": "OpenCV",
+      "icon": "visiongame",
+      "year": "2025",
+      "readTime": "3분 읽기",
+      "category": "컴퓨터 비전 & HCI",
+      "status": "완료",
+      "summary": "신체 동작에서 실시간 게임플레이로 🎮",
+      "image": "/images/projects/sensor-vision-game/urban-sport9.jpg",
+      "gallery": [
+        "/images/projects/sensor-vision-game/urban-sport1.jpg",
+        "/images/projects/sensor-vision-game/urban-sport2.jpg",
+        "/images/projects/sensor-vision-game/urban-sport3.jpg",
+        "/images/projects/sensor-vision-game/urban-sport4.jpg",
+        "/images/projects/sensor-vision-game/urban-sport5.jpg",
+        "/images/projects/sensor-vision-game/urban-sport6.jpg",
+        "/images/projects/sensor-vision-game/urban-sport7.jpg",
+        "/images/projects/sensor-vision-game/urban-sport8.jpg"
+      ],
+      "architecture": [
+        "공 검출 프로그램",
+        "검출과 게임 간 통신"
+      ],
+      "stack": [
+        "Python",
+        "OpenCV",
+        "Object Detection",
+        "Game Integration"
+      ],
+      "capabilities": [
+        "iot-development",
+        "ai-development"
+      ]
+    },
+    {
+      "id": "iot-flexible-pv",
+      "featured": false,
+      "title": "더 스마트한 태양광: IoT 기반 플렉서블 PV 시스템 구축",
+      "subtitle": "트래킹과 실시간 모니터링으로 태양광 에너지 최적화 ☀️",
+      "theme": "yellow",
+      "badge": "IoT 태양광",
+      "pill": "태양광 트래킹",
+      "icon": "sensor",
+      "year": "2025",
+      "readTime": "3분 읽기",
+      "category": "IoT & 태양광 에너지",
+      "status": "완료",
+      "summary": "트래킹과 실시간 모니터링으로 태양광 에너지 최적화 ☀️",
+      "image": "/images/projects/iot-flexible-pv/pv6.jpeg",
+      "gallery": [
+        "/images/projects/iot-flexible-pv/pv1.png",
+        "/images/projects/iot-flexible-pv/pv2.jpg",
+        "/images/projects/iot-flexible-pv/pv3.jpg",
+        "/images/projects/iot-flexible-pv/pv4.jpeg",
+        "/images/projects/iot-flexible-pv/pv5.jpeg",
+        "/images/projects/iot-flexible-pv/pv7.jpeg",
+        "/images/projects/iot-flexible-pv/pv8.jpeg",
+        "/images/projects/iot-flexible-pv/pv9.jpeg",
+        "/images/projects/iot-flexible-pv/pv10.jpeg",
+        "/images/projects/iot-flexible-pv/pv11.jpeg",
+        "/images/projects/iot-flexible-pv/pv12.jpeg"
+      ],
+      "architecture": [
+        "전기 & 배선 설계",
+        "ADC와 센서 통합",
+        "마이크로컨트롤러 통신"
+      ],
+      "stack": [
+        "Solar Tracking",
+        "Sensors",
+        "ADC",
+        "Microcontroller"
+      ],
+      "capabilities": [
+        "electrical-design",
+        "automation-development",
+        "iot-development"
+      ]
+    },
+    {
+      "id": "swallow-nest-ai-vision",
+      "featured": false,
+      "title": "AI 비전으로 제비집 품질 자동화하기",
+      "subtitle": "컴퓨터 비전으로 전통적 검사에 일관성 부여 🐦",
+      "theme": "pink",
+      "badge": "YOLO 비전",
+      "pill": "Jetson Nano",
+      "icon": "visiongame",
+      "year": "2025",
+      "readTime": "3분 읽기",
+      "category": "AI 비전 & 엣지 컴퓨팅",
+      "status": "완료",
+      "summary": "컴퓨터 비전으로 전통적 검사에 일관성 부여 🐦",
+      "image": "/images/projects/swallow-nest-ai-vision/walet2.png",
+      "gallery": [
+        "/images/projects/swallow-nest-ai-vision/walet1.png"
+      ],
+      "architecture": [
+        "컴퓨터 비전 개발 (YOLO)",
+        "Jetson Nano 시스템 설정",
+        "인간-기계 인터페이스 (HMI)"
+      ],
+      "stack": [
+        "YOLO",
+        "Jetson Nano",
+        "Python",
+        "HMI"
+      ],
+      "capabilities": [
+        "iot-development",
+        "ai-development"
+      ]
+    },
+    {
+      "id": "stunting-3d-ai",
+      "featured": false,
+      "title": "3D 스캔 & AI를 활용한 스마트 스턴팅 판별",
+      "subtitle": "컴퓨터 비전과 머신러닝으로 건강 검진 혁신 🧍‍♂️",
+      "theme": "yellow",
+      "badge": "3D 스캔 + AI",
+      "pill": "Kinect",
+      "icon": "visiongame",
+      "year": "2025",
+      "readTime": "3분 읽기",
+      "category": "AI & 건강 검진",
+      "status": "완료",
+      "summary": "컴퓨터 비전과 머신러닝으로 건강 검진 혁신 🧍‍♂️",
+      "image": "/images/projects/stunting-3d-ai/mas-ang1.png",
+      "gallery": [
+        "/images/projects/stunting-3d-ai/mas-ang2.png",
+        "/images/projects/stunting-3d-ai/mas-ang3.png",
+        "/images/projects/stunting-3d-ai/mas-ang4.png"
+      ],
+      "architecture": [
+        "GUI 개발",
+        "시리얼 통신",
+        "Kinect 통합",
+        "머신러닝 개발",
+        "시스템 통합",
+        "데이터 로깅 & 시각화",
+        "시험 & 검증"
+      ],
+      "stack": [
+        "Kinect",
+        "Machine Learning",
+        "GUI",
+        "Serial Communication"
+      ],
+      "capabilities": [
+        "iot-development",
+        "ai-development"
+      ]
+    },
+    {
+      "id": "reaction-time-iot",
+      "featured": false,
+      "title": "IoT로 인간 반응 시간 측정하기",
+      "subtitle": "단순한 자극에서 실시간 인사이트로 ⚡",
+      "theme": "white",
+      "badge": "IoT 측정",
+      "pill": "반응 테스트",
+      "icon": "telemetry",
+      "year": "2025",
+      "readTime": "3분 읽기",
+      "category": "IoT & 측정",
+      "status": "완료",
+      "summary": "단순한 자극에서 실시간 인사이트로 ⚡",
+      "image": "/images/projects/reaction-time-iot/fatigue1.png",
+      "gallery": [
+        "/images/projects/reaction-time-iot/fatigue2.png"
+      ],
+      "architecture": [
+        "하드웨어 조립 & 배선",
+        "전기적 안정성 확보",
+        "캘리브레이션 & 정확도 시험",
+        "통합 지원",
+        "트러블슈팅 & 유지보수"
+      ],
+      "stack": [
+        "Sensors",
+        "Microcontroller",
+        "Wiring",
+        "Calibration"
+      ],
+      "capabilities": [
+        "iot-development",
+        "ai-development"
+      ]
+    },
+    {
+      "id": "underwater-rov",
+      "featured": false,
+      "title": "Drabala: 수중 드론을 처음부터 설계하기",
+      "subtitle": "CAD 설계에서 완전히 작동하는 ROV까지 🌊",
+      "theme": "yellow",
+      "badge": "수중 ROV",
+      "pill": "기계 설계",
+      "icon": "sensor",
+      "year": "2025",
+      "readTime": "3분 읽기",
+      "category": "기계 설계 & ROV",
+      "status": "완료",
+      "summary": "CAD 설계에서 완전히 작동하는 ROV까지 🌊",
+      "image": "/images/projects/underwater-rov/drabala3.png",
+      "gallery": [
+        "/images/projects/underwater-rov/drabala1.png",
+        "/images/projects/underwater-rov/drabala2.png",
+        "/images/projects/underwater-rov/drabala4.png",
+        "/images/projects/underwater-rov/drabala5.png",
+        "/images/projects/underwater-rov/drabala6.png",
+        "/images/projects/underwater-rov/drabala7.png",
+        "/images/projects/underwater-rov/drabala8.png"
+      ],
+      "architecture": [
+        "제조를 위한 3D 설계",
+        "제작 (CNC & 3D 프린팅)",
+        "전체 시스템 조립"
+      ],
+      "stack": [
+        "SolidWorks",
+        "CNC",
+        "3D Printing",
+        "Assembly"
+      ],
+      "capabilities": [
+        "electrical-design",
+        "mechanical-design",
+        "automation-development",
+        "iot-development"
+      ]
+    },
+    {
+      "id": "tomatoes-smart-monitoring",
+      "featured": false,
+      "title": "토마토 스마트 모니터링",
+      "subtitle": "자동화된 식물 관리 시스템 구축",
+      "theme": "pink",
+      "badge": "스마트 팜",
+      "pill": "식물 관리",
+      "icon": "sensor",
+      "year": "2025",
+      "readTime": "3분 읽기",
+      "category": "IoT & 농업",
+      "status": "완료",
+      "summary": "자동화된 식물 관리 시스템 구축",
+      "image": "/images/projects/tomatoes-smart-monitoring/tomat5.jpeg",
+      "gallery": [
+        "/images/projects/tomatoes-smart-monitoring/tomat1.jpeg",
+        "/images/projects/tomatoes-smart-monitoring/tomat2.jpeg",
+        "/images/projects/tomatoes-smart-monitoring/tomat3.jpeg",
+        "/images/projects/tomatoes-smart-monitoring/tomat4.jpeg",
+        "/images/projects/tomatoes-smart-monitoring/tomat6.jpeg"
+      ],
+      "architecture": [
+        "전자 설계",
+        "부품 선정",
+        "PCB 조립",
+        "하드웨어 시험 및 트러블슈팅",
+        "케이싱 및 인클로저 설계"
+      ],
+      "stack": [
+        "PCB Design",
+        "Sensors",
+        "Enclosure Design",
+        "Embedded System"
+      ],
+      "capabilities": [
+        "electrical-design",
+        "automation-development",
+        "iot-development"
+      ]
+    },
+    {
+      "id": "battery-charge-discharge-test",
+      "featured": false,
+      "title": "배터리 성능 평가: 72V 25Ah SLA 충·방전 시험",
+      "subtitle": "부하 조건에서 실제 배터리 거동 이해하기 🔋",
+      "theme": "yellow",
+      "badge": "배터리 시험",
+      "pill": "72V SLA",
+      "icon": "battery",
+      "year": "2025",
+      "readTime": "3분 읽기",
+      "category": "배터리 시험 & 전기 안전",
+      "status": "완료",
+      "summary": "부하 조건에서 실제 배터리 거동 이해하기 🔋",
+      "image": "/images/projects/battery-charge-discharge-test/sepeda1.png",
+      "gallery": [
+        "/images/projects/battery-charge-discharge-test/sepeda2.png"
+      ],
+      "architecture": [
+        "DC 부하 운전",
+        "안전 회로 준비",
+        "시험 모니터링",
+        "하드웨어 설정 & 검증"
+      ],
+      "stack": [
+        "72V 25Ah SLA",
+        "Rigol DC Load",
+        "Safety Wiring",
+        "Data Monitoring"
+      ],
+      "capabilities": [
+        "electrical-design",
+        "automation-development",
+        "iot-development"
+      ]
+    },
+    {
+      "id": "pid-ebike-control",
+      "featured": false,
+      "title": "스마트 제어로 더 부드러운 주행: PID 기반 전동 자전거 시스템",
+      "subtitle": "컨트롤러를 개조하지 않고 모터 응답 개선 ⚡",
+      "theme": "white",
+      "badge": "PID + PCB",
+      "pill": "BLDC",
+      "icon": "pid",
+      "year": "2025",
+      "readTime": "3분 읽기",
+      "category": "PID 제어 & 전동 자전거",
+      "status": "완료",
+      "summary": "컨트롤러를 개조하지 않고 모터 응답 개선 ⚡",
+      "image": "/images/projects/pid-ebike-control/sepeda5.png",
+      "gallery": [
+        "/images/projects/pid-ebike-control/sepeda3.png",
+        "/images/projects/pid-ebike-control/sepeda4.png"
+      ],
+      "architecture": [
+        "PCB 설계",
+        "PCB 조립",
+        "배선 & 통합",
+        "PID 프로그래밍"
+      ],
+      "stack": [
+        "PID",
+        "PCB Design",
+        "BLDC",
+        "Embedded Firmware"
+      ],
+      "capabilities": [
+        "electrical-design",
+        "automation-development",
+        "iot-development"
+      ]
+    },
+    {
+      "id": "robotics-seminar",
+      "featured": false,
+      "title": "다음 세대에 영감을: 고등학생 대상 로보틱스 세미나",
+      "subtitle": "로보틱스를 친근하고 흥미롭고 미래지향적으로 🤖",
+      "theme": "pink",
+      "badge": "세미나",
+      "pill": "로보틱스 교육",
+      "icon": "cad",
+      "year": "2025",
+      "readTime": "3분 읽기",
+      "category": "로보틱스 교육",
+      "status": "완료",
+      "summary": "로보틱스를 친근하고 흥미롭고 미래지향적으로 🤖",
+      "image": "/images/projects/robotics-seminar/ngajar2.jpg",
+      "gallery": [
+        "/images/projects/robotics-seminar/ngajar1.jpg",
+        "/images/projects/robotics-seminar/ngajar3.jpg",
+        "/images/projects/robotics-seminar/ngajar4.jpg",
+        "/images/projects/robotics-seminar/ngajar5.JPG"
+      ],
+      "architecture": [
+        "발표 자료 설계",
+        "메인 발표자",
+        "개념 설명",
+        "토론 & Q&A"
+      ],
+      "stack": [
+        "Robotics",
+        "Public Speaking",
+        "Presentation",
+        "STEM Education"
+      ],
+      "capabilities": [
+        "automation-development",
+        "iot-development"
+      ]
+    },
+    {
+      "id": "soccer-robot-cad",
+      "featured": false,
+      "title": "CAD로 KRSBiB 축구 로봇 설계하기",
+      "subtitle": "개념에서 제조 준비 완료 설계까지 ⚽",
+      "theme": "yellow",
+      "badge": "CAD 설계",
+      "pill": "SolidWorks",
+      "icon": "cad",
+      "year": "2025",
+      "readTime": "3분 읽기",
+      "category": "CAD & 로봇 설계",
+      "status": "완료",
+      "summary": "개념에서 제조 준비 완료 설계까지 ⚽",
+      "image": "/images/projects/soccer-robot-cad/amuros4.png",
+      "gallery": [
+        "/images/projects/soccer-robot-cad/amuros1.jpg",
+        "/images/projects/soccer-robot-cad/amuros2.jpg",
+        "/images/projects/soccer-robot-cad/amuros3.jpg",
+        "/images/projects/soccer-robot-cad/amuros5.png",
+        "/images/projects/soccer-robot-cad/amuros6.png",
+        "/images/projects/soccer-robot-cad/amuros7.png",
+        "/images/projects/soccer-robot-cad/amuros8.png",
+        "/images/projects/soccer-robot-cad/amuros9.png",
+        "/images/projects/soccer-robot-cad/amuros10.png"
+      ],
+      "architecture": [
+        "기계 설계 & 3D 모델링",
+        "어셈블리 설계",
+        "기술(엔지니어링) 도면"
+      ],
+      "stack": [
+        "SolidWorks",
+        "3D Modeling",
+        "Technical Drawings",
+        "Assembly"
+      ],
+      "capabilities": [
+        "mechanical-design",
+        "cam"
+      ]
+    },
+    {
+      "id": "soccer-robot-yolo",
+      "featured": false,
+      "title": "축구 로봇에게 시각을 가르치기: Amuros KRSBi-B의 YOLO",
+      "subtitle": "자율 축구 로봇을 위한 실시간 비전 ⚽🤖",
+      "theme": "pink",
+      "badge": "YOLO 로보틱스",
+      "pill": "Jetson Nano",
+      "icon": "visiongame",
+      "year": "2025",
+      "readTime": "3분 읽기",
+      "category": "AI 비전 & 로보틱스",
+      "status": "완료",
+      "summary": "자율 축구 로봇을 위한 실시간 비전 ⚽🤖",
+      "image": "/images/projects/soccer-robot-yolo/amuros12.jpg",
+      "gallery": [
+        "/images/projects/soccer-robot-yolo/amuros11.jpg",
+        "/images/projects/soccer-robot-yolo/amuros13.jpg"
+      ],
+      "architecture": [
+        "데이터셋 준비 & 어노테이션",
+        "모델 학습 & 최적화",
+        "Jetson Nano 배포",
+        "Python 비전 파이프라인",
+        "시스템 통합"
+      ],
+      "stack": [
+        "YOLO",
+        "Jetson Nano",
+        "Python",
+        "Dataset Annotation"
+      ],
+      "capabilities": [
+        "mechanical-design",
+        "automation-development",
+        "ai-development"
+      ]
+    },
+    {
+      "id": "robotic-arm-learning",
+      "featured": false,
+      "title": "실습 학습을 위한 로봇 팔 제작",
+      "subtitle": "단순한 입력을 실제 기계 동작으로 🤖",
+      "theme": "white",
+      "badge": "로봇 팔",
+      "pill": "CAD & 조립",
+      "icon": "cad",
+      "year": "2025",
+      "readTime": "3분 읽기",
+      "category": "기계 설계 & 로보틱스",
+      "status": "완료",
+      "summary": "단순한 입력을 실제 기계 동작으로 🤖",
+      "image": "/images/projects/robotic-arm-learning/arm2.jpg",
+      "gallery": [
+        "/images/projects/robotic-arm-learning/arm1.png",
+        "/images/projects/robotic-arm-learning/arm3.jpg",
+        "/images/projects/robotic-arm-learning/arm4.jpg"
+      ],
+      "architecture": [
+        "기계 설계 (CAD)",
+        "기술 도면",
+        "조립",
+        "설계 최적화"
+      ],
+      "stack": [
+        "CAD",
+        "Technical Drawings",
+        "Assembly",
+        "Design Optimization"
+      ],
+      "capabilities": [
+        "mechanical-design",
+        "automation-development",
+        "ai-development"
+      ]
+    },
+    {
+      "id": "bod-water-quality-ai",
+      "featured": false,
+      "title": "AI로 수질 예측하기: BOD 추정 시스템",
+      "subtitle": "머신러닝으로 환경 데이터를 즉각적인 인사이트로 💧",
+      "theme": "yellow",
+      "badge": "BOD 예측",
+      "pill": "Keras",
+      "icon": "telemetry",
+      "year": "2025",
+      "readTime": "3분 읽기",
+      "category": "AI & 환경 모니터링",
+      "status": "완료",
+      "summary": "머신러닝으로 환경 데이터를 즉각적인 인사이트로 💧",
+      "image": "/images/projects/bod-water-quality-ai/bod1.png",
+      "gallery": [
+        "/images/projects/bod-water-quality-ai/bod2.png",
+        "/images/projects/bod-water-quality-ai/bod3.png"
+      ],
+      "architecture": [
+        "데이터셋 준비 & 전처리",
+        "모델 개발 (Keras)",
+        "모델 평가 & 최적화",
+        "모델 배포",
+        "GUI 개발",
+        "시스템 통합",
+        "시험 & 검증"
+      ],
+      "stack": [
+        "Keras",
+        "Python",
+        "GUI",
+        "Machine Learning"
+      ],
+      "capabilities": [
+        "iot-development",
+        "ai-development"
+      ]
+    },
+    {
+      "id": "scara-ai-kinematics",
+      "featured": false,
+      "title": "AI로 역기구학 배우기: SCARA 각도 예측",
+      "subtitle": "복잡한 수학을 빠른 신경망 예측으로 대체 🤖",
+      "theme": "pink",
+      "badge": "신경망 기구학",
+      "pill": "Keras",
+      "icon": "pid",
+      "year": "2025",
+      "readTime": "3분 읽기",
+      "category": "AI & 로보틱스 기구학",
+      "status": "완료",
+      "summary": "복잡한 수학을 빠른 신경망 예측으로 대체 🤖",
+      "image": "/images/projects/scara-ai-kinematics/SCARA3.png",
+      "gallery": [
+        "/images/projects/scara-ai-kinematics/SCARA1.png",
+        "/images/projects/scara-ai-kinematics/SCARA2.png"
+      ],
+      "architecture": [
+        "데이터셋 수집 & 준비",
+        "데이터 전처리",
+        "모델 개발 (Keras)",
+        "모델 평가 & 최적화",
+        "모델 배포",
+        "시스템 통합",
+        "시험 & 검증"
+      ],
+      "stack": [
+        "Keras",
+        "Python",
+        "SCARA",
+        "Model Deployment"
+      ],
+      "capabilities": [
+        "mechanical-design",
+        "automation-development",
+        "ai-development",
+        "cam"
+      ]
+    }
+  ]
+}

@@ -4,8 +4,10 @@ import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { useEffect, useMemo, useState } from 'react';
 import { ProjectIllustration } from '@/components/Icon';
+import { useI18n } from '@/components/LocaleProvider';
 import { SiteNav } from '@/components/SiteNav';
 import { TitleBar } from '@/components/TitleBar';
+import { format } from '@/lib/i18n';
 import type { Portfolio, Project } from '@/lib/types';
 
 function ProjectImage({
@@ -33,6 +35,7 @@ function ProjectImage({
 }
 
 export function ProjectsView({ data }: { data: Portfolio }) {
+  const { m } = useI18n();
   const projects = data.projects ?? [];
   const skills = data.skills ?? [];
   const [search, setSearch] = useState('');
@@ -66,23 +69,23 @@ export function ProjectsView({ data }: { data: Portfolio }) {
 
   return (
     <div className="page-backdrop">
-      <main className="os-window" aria-label="Engineering Project Blog Window">
+      <main className="os-window" aria-label={m.projects.windowAria}>
         <TitleBar label="ENGINEERING_BLOG.MD" />
 
         <div className="window-canvas">
-          <SiteNav minimal back={{ href: '/', label: '← Back to Portfolio' }} />
+          <SiteNav minimal back={{ href: '/', label: m.nav.backToPortfolio }} />
 
           <section className="blog-section">
             <div className="section-bar">
               <div>
-                <h1 className="blog-main-heading">ENGINEERING PROJECT BLOG</h1>
-                <p className="blog-sub">
-                  Build logs, instrumentation notes, PLC control architectures, and
-                  hardware write-ups.
-                </p>
+                <h1 className="blog-main-heading">{m.projects.heading}</h1>
+                <p className="blog-sub">{m.projects.sub}</p>
               </div>
               <span className="section-tag">
-                {filtered.length} OF {projects.length} POSTS
+                {format(m.projects.count, {
+                  shown: filtered.length,
+                  total: projects.length
+                })}
               </span>
             </div>
 
@@ -90,22 +93,22 @@ export function ProjectsView({ data }: { data: Portfolio }) {
               <input
                 type="search"
                 className="search-box"
-                placeholder="Search articles by title, stack, or topic..."
-                aria-label="Search blog posts"
+                placeholder={m.projects.searchPlaceholder}
+                aria-label={m.projects.searchAria}
                 value={search}
                 onChange={(event) => setSearch(event.target.value)}
               />
               <div
                 className="filter-pills"
                 role="tablist"
-                aria-label="Filter projects by supporting capability"
+                aria-label={m.projects.filterAria}
               >
                 <button
                   type="button"
                   className={`filter-pill ${activeCapability === 'All' ? 'active' : ''}`.trim()}
                   onClick={() => setActiveCapability('All')}
                 >
-                  All
+                  {m.projects.all}
                 </button>
                 {skills.map((skill) => (
                   <button
@@ -123,7 +126,7 @@ export function ProjectsView({ data }: { data: Portfolio }) {
             {filtered.length === 0 ? (
               <div className="blog-grid">
                 <div className="blog-empty">
-                  No project articles match &quot;{search}&quot;.
+                  {format(m.projects.empty, { query: search })}
                 </div>
               </div>
             ) : (
@@ -144,14 +147,14 @@ export function ProjectsView({ data }: { data: Portfolio }) {
                           <div className="blog-meta-row">
                             <span className="project-badge">
                               {lead.featured
-                                ? 'FEATURED POST'
+                                ? m.projects.featured
                                 : lead.badge || lead.category}
                             </span>
                             <span className="blog-meta-text">
                               {lead.publishedDate || lead.year}
                             </span>
                             <span className="blog-meta-text">
-                              · {lead.readTime || '5 min read'}
+                              · {lead.readTime || m.projects.readTimeFallback}
                             </span>
                             <span className="blog-meta-text">
                               ·{' '}
@@ -170,7 +173,7 @@ export function ProjectsView({ data }: { data: Portfolio }) {
                                 </span>
                               ))}
                             </div>
-                            <span className="blog-read-btn">Read Article →</span>
+                            <span className="blog-read-btn">{m.projects.readArticle}</span>
                           </div>
                         </div>
                       </Link>
@@ -192,7 +195,7 @@ export function ProjectsView({ data }: { data: Portfolio }) {
                                   {project.publishedDate || project.year}
                                 </span>
                                 <span className="blog-meta-text">
-                                  · {project.readTime || '4 min read'}
+                                  · {project.readTime || m.projects.readTimeFallback}
                                 </span>
                               </div>
                               <div className="blog-thumb">
@@ -219,7 +222,7 @@ export function ProjectsView({ data }: { data: Portfolio }) {
                                   </span>
                                 ))}
                               </div>
-                              <span className="blog-read-btn">Read Post →</span>
+                              <span className="blog-read-btn">{m.projects.readPost}</span>
                             </div>
                           </Link>
                         ))}
@@ -232,9 +235,9 @@ export function ProjectsView({ data }: { data: Portfolio }) {
           </section>
 
           <footer className="window-footer">
-            <span>© 2026 ATPY. — Aditya Trias Putra Yanuar</span>
+            <span>{m.home.footer}</span>
             <Link href="/" style={{ textDecoration: 'underline' }}>
-              Return to Main Portfolio
+              {m.projects.footerReturn}
             </Link>
           </footer>
         </div>

@@ -1,0 +1,62 @@
+Sepeda listrik memang efisien—tetapi kualitas berkendara sangat bergantung pada seberapa mulus motor merespons input throttle. Akselerasi mendadak, sinyal berisik, atau perilaku yang tidak stabil dapat membuat pengalaman berkendara terasa tidak natural.
+
+Proyek ini menghadirkan sistem kontrol berbasis PID yang meningkatkan respons motor dengan menambahkan lapisan pemrosesan sinyal cerdas—tanpa memodifikasi controller motor aslinya.
+
+## 🔄 Meninjau Ulang Kontrol Throttle
+
+Alih-alih mengirim sinyal throttle langsung ke controller motor, sistem ini memprosesnya melalui loop kontrol:
+
+- Input throttle dibaca menggunakan ADC eksternal
+- Sinyal diproses menggunakan algoritma PID
+- Output dikonversi kembali ke analog melalui DAC
+- Controller motor menerima sinyal throttle yang telah disempurnakan
+
+Pendekatan ini memungkinkan akselerasi yang lebih mulus, noise berkurang, dan stabilitas sistem yang lebih baik.
+
+## 🧠 Mengapa PID?
+
+Controller PID (Proportional–Integral–Derivative) terus menyesuaikan output berdasarkan error sistem:
+
+- Membandingkan input yang diinginkan (throttle) dengan feedback
+- Menghitung error secara real-time
+- Menyesuaikan output untuk meminimalkan penyimpangan
+
+Hasilnya:
+
+- 👉 Akselerasi lebih mulus
+- 👉 Osilasi berkurang
+- 👉 Respons motor lebih dapat diprediksi
+
+## 🛠️ Peran Saya dalam Proyek
+
+Saya menangani pengembangan sistem secara penuh—dari desain perangkat keras hingga implementasi firmware.
+
+### 📐 Desain PCB
+
+Merancang skematik dan tata letak PCB yang mengintegrasikan mikrokontroler, ADC, DAC, pengondisian sinyal, dan regulasi daya, dengan fokus pada integritas sinyal analog dan pengurangan noise.
+
+### 🔧 Perakitan PCB
+
+Merakit dan menyolder semua komponen, memasang konektor, dan memverifikasi fungsionalitas elektrikal.
+
+### 🔌 Pengkabelan &amp; Integrasi
+
+Menghubungkan input throttle, sinyal feedback, dan output DAC ke controller motor, memastikan operasi yang stabil dan aman.
+
+### 💻 Pemrograman PID
+
+Mengembangkan algoritma kontrol PID, menyetel parameter, dan mengoptimalkan performa untuk perilaku motor yang mulus dan stabil.
+
+## 🚀 Apa yang Membuat Pendekatan Ini Kuat?
+
+- ✅ Tidak ada modifikasi pada controller motor asli
+- ✅ Kenyamanan dan kehalusan berkendara meningkat
+- ✅ Noise dan fluktuasi sinyal berkurang
+- ✅ Kontrol resolusi tinggi melalui ADC &amp; DAC
+- ✅ Penyetelan fleksibel melalui perangkat lunak
+
+## 🌟 Penutup
+
+Proyek ini menunjukkan bagaimana menambahkan lapisan kontrol cerdas dapat meningkatkan performa sistem secara signifikan tanpa merancang ulang perangkat keras yang ada. Dengan menggabungkan sistem embedded, desain analog, dan teori kontrol, hasilnya adalah pengalaman berkendara yang lebih halus dan responsif.
+
+Terkadang, upgrade terbaik bukanlah mengganti sistem—melainkan membuatnya lebih cerdas.

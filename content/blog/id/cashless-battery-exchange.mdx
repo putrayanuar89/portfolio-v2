@@ -1,0 +1,61 @@
+Seiring berkembangnya sistem energi, kebutuhan akan infrastruktur yang lebih cerdas, cepat, dan ramah pengguna semakin meningkat. Proyek ini—dikembangkan sebagai skripsi sarjana saya—menghadirkan sistem penukaran baterai yang menghilangkan pembayaran tunai dengan mengintegrasikan transaksi digital berbasis NFC.
+
+Tujuannya sederhana: menciptakan solusi yang mulus, efisien, dan skalabel untuk operasi penukaran baterai dalam ekosistem energi modern.
+
+## ⚙️ Cara Kerja Sistem
+
+Sistem ini mengelola seluruh alur transaksi penukaran baterai:
+
+- Pengguna menempelkan kartu NFC
+- Sistem membaca data pengguna dan saldo
+- Data diverifikasi melalui server backend
+- Proses penukaran baterai dijalankan
+- Transaksi dicatat secara real-time
+
+Inti dari sistem ini adalah ESP32, yang mengelola komunikasi, logika kontrol, dan koordinasi sistem.
+
+## 🔌 Teknologi Utama yang Digunakan
+
+- Pembaca NFC → MFRC522 untuk membaca kartu pengguna
+- Layar HMI → display Nextion untuk interaksi pengguna
+- Bus Komunikasi → MCP2515 (CAN bus) untuk komunikasi antar-modul
+- Server Backend → sistem berbasis PHP untuk pengelolaan transaksi dan saldo
+
+Sistem ini menggabungkan WiFi untuk komunikasi cloud dan CAN bus untuk pertukaran data internal yang andal antar modul.
+
+## 🛠️ Peran Saya dalam Proyek
+
+Saya menangani integrasi perangkat keras sekaligus pengembangan perangkat lunak, menjadikan ini proyek sistem embedded full-stack.
+
+### 💻 Pemrograman Sistem ESP32
+
+Saya mengembangkan logika kontrol utama, termasuk pembacaan NFC, penanganan status sistem, dan koordinasi antar semua modul.
+
+### 📡 Sistem Transaksi NFC
+
+Dengan MFRC522, saya mengimplementasikan deteksi kartu, pembacaan UID, dan validasi backend untuk memungkinkan transaksi yang aman dan mulus.
+
+### 🔗 Komunikasi CAN Bus
+
+Saya mengonfigurasi MCP2515 untuk komunikasi real-time yang andal antar subsistem, termasuk penyusunan dan parsing pesan.
+
+### 🖥️ Desain HMI (Nextion)
+
+Saya merancang antarmuka pengguna untuk memberikan instruksi yang jelas, navigasi yang mulus, dan umpan balik real-time selama transaksi.
+
+### 🌐 Integrasi Backend
+
+Saya mengimplementasikan komunikasi WiFi dengan backend PHP untuk memvalidasi saldo, memperbarui transaksi, dan menjaga konsistensi data.
+
+## 🚀 Mengapa Proyek Ini Penting
+
+- ✅ Menghilangkan penanganan uang tunai dalam sistem penukaran baterai
+- ✅ Memungkinkan transaksi yang cepat dan ramah pengguna
+- ✅ Mengintegrasikan IoT dengan infrastruktur energi
+- ✅ Menyediakan pemantauan real-time dan pengelolaan data
+
+## 🌟 Penutup
+
+Sebagai skripsi sarjana saya, proyek ini merepresentasikan integrasi berbagai disiplin—dari sistem embedded dan protokol komunikasi hingga desain antarmuka pengguna dan pengembangan backend.
+
+Ini bukan sekadar soal menukar baterai—ini tentang membangun solusi energi yang cerdas, terhubung, dan berpusat pada pengguna yang siap diimplementasikan di dunia nyata.

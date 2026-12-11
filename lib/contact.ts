@@ -7,33 +7,36 @@ export interface ContactInput {
   message: unknown;
 }
 
+export type ContactErrorCode = 'name' | 'email' | 'message';
+
 export type ValidationResult =
   | { ok: true; record: ContactMessage }
-  | { ok: false; error: string };
+  | { ok: false; error: ContactErrorCode };
 
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 /**
  * Trim, validate, and normalise a contact form submission.
+ * Returns an error code so callers can localise the message.
  */
-export function validateContact(input: ContactInput): ValidationResult {
+export function validateContact(
+  input: ContactInput,
+  defaultSubject = 'Engineering Inquiry'
+): ValidationResult {
   const cleanName = typeof input.name === 'string' ? input.name.trim() : '';
   const cleanEmail = typeof input.email === 'string' ? input.email.trim() : '';
   const cleanSubject =
-    typeof input.subject === 'string' ? input.subject.trim() : 'Engineering Inquiry';
+    typeof input.subject === 'string' ? input.subject.trim() : defaultSubject;
   const cleanMessage = typeof input.message === 'string' ? input.message.trim() : '';
 
   if (cleanName.length < 2) {
-    return { ok: false, error: 'Please enter your name (at least 2 characters).' };
+    return { ok: false, error: 'name' };
   }
   if (!EMAIL_PATTERN.test(cleanEmail)) {
-    return { ok: false, error: 'Please provide a valid email address.' };
+    return { ok: false, error: 'email' };
   }
   if (cleanMessage.length < 10) {
-    return {
-      ok: false,
-      error: 'Please include a short message (at least 10 characters).'
-    };
+    return { ok: false, error: 'message' };
   }
 
   return {
@@ -42,7 +45,7 @@ export function validateContact(input: ContactInput): ValidationResult {
       id: `msg_${Date.now()}`,
       name: cleanName.slice(0, 120),
       email: cleanEmail.slice(0, 160),
-      subject: cleanSubject.slice(0, 160) || 'Engineering Inquiry',
+      subject: cleanSubject.slice(0, 160) || defaultSubject,
       message: cleanMessage.slice(0, 2000),
       receivedAt: new Date().toISOString()
     }
